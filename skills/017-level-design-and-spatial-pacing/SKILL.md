@@ -65,7 +65,7 @@ Use for level blockouts, mission flow, player navigation, sightline design, enco
 
 Capture both quantitative and qualitative observations:
 - Completion time and objective completion rate.
-- Wrong turns, idle/hestitation windows, and backtracking.
+- Wrong turns, idle/hesitation windows, and backtracking.
 - Damage/failure clusters and whether players understood the cause.
 - Optional content discovery and route choice.
 - Player explanation of the intended goal without prompting.
