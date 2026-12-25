@@ -2,7 +2,7 @@
 
 This is the canonical scope list. Each entry owns a different primary outcome. Engine-specific implementations belong inside the corresponding skill, not in duplicate copies of the same skill.
 
-Status key: **Authored** = the specialist file exists and passed structural checks; it is not yet outcome-tested across engines. **Planned** = its specialist file has not been authored.
+Status key: **Authored · structural checks passed** = the skill file and discovery metadata exist and passed the repository's documented structural review; this does not mean runtime-tested in an engine. The original IDs 001–010 use some legacy heading names and still need alignment with the current template. **Planned** = its specialist file has not been authored.
 
 | ID | Skill | Exclusive primary responsibility | Status |
 |---:|---|---|
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–020 are authored and passed structural checks (frontmatter/name match, required sections, metadata files, and under-500-line limit). Their task outcomes have not yet been benchmarked across all engines. IDs 021–100 remain planned.
+IDs 001–020 have authored SKILL.md files and agents/openai.yaml discovery metadata; their names, file presence, and line limits have been checked. IDs 011–020 also match the current template's required section headings. IDs 001–010 need a heading-normalization pass because some use legacy labels. None of the 20 skills has been runtime-benchmarked across all target engines. IDs 021–100 remain planned.
