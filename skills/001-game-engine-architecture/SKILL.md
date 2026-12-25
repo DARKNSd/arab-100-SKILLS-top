@@ -147,7 +147,7 @@ A passing architecture review means the boundaries are evidenced by code and a w
 - Roblox: [Client-server runtime](https://create.roblox.com/docs/projects/client-server) — read when drawing server/client ownership boundaries.
 - Godot: [Nodes and scene instances](https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scene_instances.html) — read when mapping scene composition and node lifetimes.
 - Unreal: [Programming subsystems](https://dev.epicgames.com/documentation/en-us/unreal-engine/programming-subsystems-in-unreal-engine) — read when a service needs an engine-defined lifetime.
-- Three.js: [Scene graph](https://threejs.org/manual/#en/scenegraph) — read when separating scene hierarchy from application/system ownership.
+- Three.js: [Scene graph](https://threejs.org/manual/pages/scenegraph.html) — read when separating scene hierarchy from application/system ownership.
 
 ## Related skills
 
