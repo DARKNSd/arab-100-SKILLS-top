@@ -44,6 +44,11 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Fix player walking, jumping, slopes, grounding, or movement collision | `003-character-controller-engineering` | Player locomotion only |
 | Tune car handling, suspension, steering, traction, or braking | `004-vehicle-simulation` | Vehicle dynamics only |
 | Fix props, collisions, triggers, forces, joints, or physical interactions | `005-physics-interaction-engineering` | General physical interactions, not specialist solvers |
+| Breakable walls/props, fragment budgets, damage thresholds, resettable destruction | `006-destruction-simulation` | Virtual game-world destruction |
+| Clothing, flags, capes, deformable meshes, soft props | `007-cloth-and-soft-body-simulation` | Deformable surfaces and soft bodies |
+| Ragdolls, physical character rigs, animation/physics handoff, get-up recovery | `008-ragdoll-and-procedural-rig-physics` | Physical skeleton simulation |
+| Water volumes, currents, buoyancy, splashes, fluid state | `009-fluid-simulation` | Fluid behavior; not surface shading alone |
+| Editable block worlds, voxel chunks, meshing, block edits, chunk seams | `010-voxel-and-block-world-engineering` | Voxel storage and rendering pipeline |
 
 ## Selection rules
 
