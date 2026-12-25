@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluid Simulation"
+  short_description: "Build game fluids, flow, buoyancy, and splashes"
+  default_prompt: "Use $009-fluid-simulation to design or debug this fluid simulation."
