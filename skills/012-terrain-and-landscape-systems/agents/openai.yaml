@@ -1,0 +1,4 @@
+interface:
+  display_name: "Terrain and Landscape Systems"
+  short_description: "Build terrain data, LOD, materials and collision"
+  default_prompt: "Use $012-terrain-and-landscape-systems to inspect, build, or optimize the terrain system."
