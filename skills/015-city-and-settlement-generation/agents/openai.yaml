@@ -1,0 +1,4 @@
+interface:
+  display_name: "City and Settlement Generation"
+  short_description: "Generate roads, districts, parcels and settlements"
+  default_prompt: "Use $015-city-and-settlement-generation to design or validate a procedural settlement layout."
