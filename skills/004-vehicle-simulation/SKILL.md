@@ -106,10 +106,10 @@ Record repeatable measurements and a short capture. A subjective "feels good" ch
 ## Resources
 
 - Unity: [Wheel Collider manual](https://docs.unity3d.com/Manual/class-WheelCollider.html) — read when using the built-in wheel collider workflow.
-- Roblox: [Constraint documentation](https://create.roblox.com/docs/physics/constraints) — read when the chassis is assembled from constraints.
+- Roblox: [Constraint documentation](https://create.roblox.com/docs/physics) — read when the chassis is assembled from constraints.
 - Godot: [Physics introduction](https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html) — read for the project's physics-body and force integration model.
 - Unreal: [Chaos Vehicles](https://dev.epicgames.com/documentation/en-us/unreal-engine/vehicles-in-unreal-engine) — read when using Unreal's vehicle framework.
-- Web: [Three.js physics guidance](https://threejs.org/manual/#en/physics) — read to understand the separation between Three.js rendering and external physics simulation.
+- Web: [Three.js physics guidance](https://threejs.org/manual/pages/physics.html) — read to understand the separation between Three.js rendering and external physics simulation.
 
 ## Related skills
 
