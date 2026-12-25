@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ragdoll and Physical Rig Physics"
+  short_description: "Build stable ragdolls and animation physics handoffs"
+  default_prompt: "Use $008-ragdoll-and-procedural-rig-physics to inspect this physical character rig."
