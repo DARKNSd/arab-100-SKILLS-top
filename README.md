@@ -36,7 +36,17 @@ This repository is being built as a set of independent specialist skills for age
     ├── 008-ragdoll-and-procedural-rig-physics/
     ├── 009-fluid-simulation/
     ├── 010-voxel-and-block-world-engineering/
-    └── ... (remaining specialists)
+    ├── 011-procedural-world-generation/
+    ├── 012-terrain-and-landscape-systems/
+    ├── 013-cave-and-underground-generation/
+    ├── 014-biome-and-ecology-design/
+    ├── 015-city-and-settlement-generation/
+    ├── 016-dungeon-and-interior-generation/
+    ├── 017-level-design-and-spatial-pacing/
+    ├── 018-open-world-streaming/
+    ├── 019-world-state-simulation/
+    ├── 020-weather-and-climate-systems/
+    └── ... (remaining planned specialists)
 ```
 
 ## Supported environments
@@ -64,7 +74,9 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
 - [x] Author 20 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Perform structural checks on skills 001–020 (frontmatter, names, required sections, metadata files, and line limits).
+- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–020.
+- [x] Apply the current required section structure to newly authored IDs 011–020.
+- [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
 - [ ] Author and review the remaining 80 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
