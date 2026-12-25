@@ -1,78 +1,62 @@
 ---
-name: specialist-skill-name
-description: A concise description of the distinct task this skill handles and the situations that should activate it.
+name: skill-name-matching-directory
+description: >
+  Describe the exact work this specialist performs, concrete user phrases or project
+  symptoms that should activate it, supported environments where verified, and the
+  adjacent task it does not own. End with a Not for clause naming the neighbouring owner.
 ---
 
 # Specialist Skill Name
 
-## Purpose
+## Outcome
 
-State the single primary responsibility of this skill and the concrete outcome it produces.
+State the specific result this specialist owns. Describe the boundary between this skill and adjacent specialties.
 
-## Scope
+## When to use
 
-### Handles
+List concrete triggers: task phrases, files, API names, symptoms, or project situations.
 
-- Specific task class 1.
-- Specific task class 2.
+### Not for
 
-### Does not handle
-
-- Neighboring task owned by another specialist.
-- Broad tasks outside this skill's responsibility.
-
-## Activation signals
-
-Describe user requests, project symptoms, files, or technical conditions that should trigger this skill.
+Name adjacent responsibilities and the exact neighboring skill that owns them. Avoid broad overlap.
 
 ## Required inputs
 
-- Engine/framework and version, if relevant.
-- Relevant project files or scene structure.
-- Desired behavior and constraints.
-- Existing errors, logs, or reproduction steps when debugging.
-
-If an input is unavailable, state a reasonable assumption or ask for the smallest missing detail.
-
-## Supported environments
-
-| Environment | Supported versions | Notes |
-|---|---|---|
-| Add only verified environments | Exact range or "not yet verified" | Known limitations |
+List project evidence and constraints needed for a correct implementation. Say what to inspect when the user does not provide the information.
 
 ## Workflow
 
-1. Inspect the current implementation and constraints.
-2. Establish a minimal, testable plan.
-3. Implement one coherent change at a time.
-4. Preserve existing behavior outside the requested scope.
-5. Validate using the checks below.
-6. Summarize changed files, results, and remaining risks.
+1. Inspect project structure, engine version, existing implementation, and constraints.
+2. Define observable behavior, ownership, and invariants before editing.
+3. Choose the smallest implementation consistent with the engine's idioms.
+4. Implement in reviewable steps and preserve unrelated behavior.
+5. Add or update focused automated tests and engine-level checks.
+6. Run the checks available in the environment; state clearly what could not be run.
 
 ## Technical guidance
 
-Document the specialist's core concepts, decision rules, implementation patterns, and important edge cases. Separate engine-specific instructions into clearly labeled subsections.
+Document the specialist's core decisions, implementation patterns, edge cases, and exact engine-specific guidance. Clearly label pseudocode. Do not invent API names or version support.
 
 ## Examples
 
-Provide concise examples that are correct for the stated environment. Mark pseudocode explicitly.
+Include only examples that are useful and correct for a stated environment. Mark pseudocode explicitly and explain the expected result.
 
 ## Validation
 
-List concrete checks that can be performed. Distinguish static inspection, automated tests, editor validation, build validation, and runtime testing.
+Give reproducible checks with expected pass conditions. Distinguish static checks, automated tests, editor validation, builds, and device/runtime checks.
 
-## Acceptance criteria
+## Gotchas
 
-- [ ] The requested outcome is met.
-- [ ] Existing unrelated behavior is preserved.
-- [ ] Edge cases and failure paths are considered.
-- [ ] Relevant checks are run and their actual results recorded.
-- [ ] Documentation matches the implementation.
+Use symptom → likely cause → remedy entries. Add failures discovered during real use; do not invent claims that a behavior was observed.
 
-## Risks and rollback
+## Resources
 
-Describe likely failure modes, safe rollback steps, and any destructive operations that require approval.
+Link official documentation and explain when each link should be read. Keep long reference material in this skill's own `references/` directory and link it directly here.
 
-## References
+## Related skills
 
-- Link official documentation and repository-local references.
+Link neighboring specialists and explain the handoff boundary.
+
+## Version notes
+
+Add a dated last-reviewed line. State the versions actually checked and any API or behavior that may vary; never claim support that has not been verified.
