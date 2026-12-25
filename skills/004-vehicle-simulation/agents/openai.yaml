@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vehicle Simulation"
+  short_description: "Build and tune game vehicle handling physics"
+  default_prompt: "Use $004-vehicle-simulation to inspect or tune this game's vehicle handling."
