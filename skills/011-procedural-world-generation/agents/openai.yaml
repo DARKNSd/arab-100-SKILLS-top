@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procedural World Generation"
+  short_description: "Generate reproducible worlds from rules and seeds"
+  default_prompt: "Use $011-procedural-world-generation to design or debug a deterministic world-generation pipeline."
