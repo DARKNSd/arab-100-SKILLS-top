@@ -120,10 +120,10 @@ Do not begin by increasing force magnitude. First verify the interaction path.
 ## Resources
 
 - Unity: [Rigidbody manual](https://docs.unity3d.com/Manual/class-Rigidbody.html) — read for body modes, interpolation, and collision settings.
-- Roblox: [Physics constraints](https://create.roblox.com/docs/physics/constraints) — read for assembly and constraint behavior.
+- Roblox: [Physics constraints](https://create.roblox.com/docs/physics) — read for assembly and constraint behavior.
 - Godot: [Physics introduction](https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html) — read for body types and force application.
 - Unreal: [Physics simulation](https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine) — read for component-level physics behavior.
-- Web: [Three.js physics](https://threejs.org/manual/#en/physics) — read before choosing or integrating an external physics engine.
+- Web: [Three.js physics](https://threejs.org/manual/pages/physics.html) — read before choosing or integrating an external physics engine.
 
 ## Related skills
 
