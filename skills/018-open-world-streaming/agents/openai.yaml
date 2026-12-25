@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open-World Streaming"
+  short_description: "Stream world regions with safe runtime lifecycles"
+  default_prompt: "Use $018-open-world-streaming to design, debug, or profile large-world region streaming."
