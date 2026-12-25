@@ -1,0 +1,4 @@
+interface:
+  display_name: "World-State Simulation"
+  short_description: "Model persistent world facts and state transitions"
+  default_prompt: "Use $019-world-state-simulation to design, debug, or validate evolving world-state rules."
