@@ -1,0 +1,4 @@
+interface:
+  display_name: "Destruction Simulation"
+  short_description: "Build controlled, scalable breakable game environments"
+  default_prompt: "Use $006-destruction-simulation to design or debug game-world destruction."
