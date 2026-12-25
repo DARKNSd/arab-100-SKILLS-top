@@ -104,7 +104,7 @@ Do not let a rain particle system determine whether the ground is slippery. The 
 
 ## Resources
 
-- Unity: [Visual Environment](https://docs.unity3d.com/Manual/GlobalIllumination.html) — use the render-pipeline-specific environment/volume documentation for the pinned version.
+- Unity: [Particle systems](https://docs.unity3d.com/Manual/ParticleSystems.html) — for presentation-side precipitation effects; gameplay weather state remains separate.
 - Roblox: [Atmosphere](https://create.roblox.com/docs/reference/engine/classes/Atmosphere) — presentation-side atmospheric controls; gameplay weather state remains separate.
 - Godot: [WorldEnvironment](https://docs.godotengine.org/en/stable/classes/class_worldenvironment.html) — environment presentation driven by weather state.
 - Unreal: [Sky Atmosphere](https://dev.epicgames.com/documentation/en-us/unreal-engine/sky-atmosphere-component-in-unreal-engine) — atmospheric rendering, distinct from weather simulation.
