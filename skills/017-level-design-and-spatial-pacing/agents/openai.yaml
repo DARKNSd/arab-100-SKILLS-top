@@ -1,0 +1,4 @@
+interface:
+  display_name: "Level Design and Spatial Pacing"
+  short_description: "Shape player flow, navigation and challenge rhythm"
+  default_prompt: "Use $017-level-design-and-spatial-pacing to block out, review, or improve a level's player flow."
