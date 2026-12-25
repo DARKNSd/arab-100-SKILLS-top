@@ -24,9 +24,14 @@ This repository is being built as a set of independent specialist skills for age
 ├── catalog/
 │   └── 100-skills-index.md
 └── skills/
-    ├── 001-.../
-    │   └── SKILL.md
-    └── ...
+    ├── 001-game-engine-architecture/
+    │   ├── SKILL.md
+    │   └── agents/openai.yaml
+    ├── 002-gameplay-systems-engineering/
+    ├── 003-character-controller-engineering/
+    ├── 004-vehicle-simulation/
+    ├── 005-physics-interaction-engineering/
+    └── ... (remaining specialists)
 ```
 
 ## Supported environments
@@ -40,6 +45,10 @@ The library targets compatible Agent Skills clients and coding agents. Engine-sp
 3. Open the selected skill's `SKILL.md`.
 4. Follow its workflow and acceptance checks. Read referenced files only when needed.
 
+## Skill format
+
+Each skill lives in `skills/<skill-name>/SKILL.md`; its frontmatter name matches the directory. The body is an operational playbook with activation boundaries, an inspection-first workflow, validation, `Gotchas`, version notes, official resources, and related skills. Optional `agents/openai.yaml` files improve discovery in compatible clients.
+
 ## Quality standard
 
 A skill is not considered complete merely because its folder exists. It must have a precise scope, useful instructions, supported-engine notes, safe and reversible workflows, examples where appropriate, and explicit validation criteria.
@@ -48,9 +57,11 @@ A skill is not considered complete merely because its folder exists. It must hav
 
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
-- [ ] Finalize and review the 100-skill catalog.
-- [ ] Implement and validate all 100 specialist skills.
-- [ ] Add cross-skill consistency checks and usage examples.
+- [x] Define and review the 100-specialty catalog.
+- [x] Author the first 5 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Perform structural checks on the first 5 skills (frontmatter, names, required sections, and line limits).
+- [ ] Author and review the remaining 95 specialist skills.
+- [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
 
