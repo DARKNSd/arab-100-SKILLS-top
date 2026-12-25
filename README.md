@@ -31,6 +31,11 @@ This repository is being built as a set of independent specialist skills for age
     ├── 003-character-controller-engineering/
     ├── 004-vehicle-simulation/
     ├── 005-physics-interaction-engineering/
+    ├── 006-destruction-simulation/
+    ├── 007-cloth-and-soft-body-simulation/
+    ├── 008-ragdoll-and-procedural-rig-physics/
+    ├── 009-fluid-simulation/
+    ├── 010-voxel-and-block-world-engineering/
     └── ... (remaining specialists)
 ```
 
@@ -58,9 +63,9 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author the first 5 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Perform structural checks on the first 5 skills (frontmatter, names, required sections, and line limits).
-- [ ] Author and review the remaining 95 specialist skills.
+- [x] Author the first 10 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Perform structural checks on the first 10 skills (frontmatter, names, required sections, and line limits).
+- [ ] Author and review the remaining 90 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
