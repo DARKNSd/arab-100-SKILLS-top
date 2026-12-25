@@ -63,9 +63,9 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author the first 10 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Perform structural checks on the first 10 skills (frontmatter, names, required sections, and line limits).
-- [ ] Author and review the remaining 90 specialist skills.
+- [x] Author 20 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Perform structural checks on skills 001–020 (frontmatter, names, required sections, metadata files, and line limits).
+- [ ] Author and review the remaining 80 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
