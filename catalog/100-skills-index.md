@@ -16,16 +16,16 @@ Status key: **Authored** = the specialist file exists and passed structural chec
 | 008 | Ragdoll and Procedural Rig Physics | Coordinate physical rigs, joint limits, recovery, and animation-to-physics transitions. | Authored · structural checks passed |
 | 009 | Fluid Simulation | Create stylized or physically motivated liquid behavior and fluid interactions. | Authored · structural checks passed |
 | 010 | Voxel and Block-World Engineering | Build voxel data models, chunk meshes, edits, and block-world persistence. | Authored · structural checks passed |
-| 011 | Procedural World Generation | Generate large world layouts from rules, seeds, and reusable generation stages. | Planned |
-| 012 | Terrain and Landscape Systems | Create terrain representations, sculpting workflows, terrain LOD, and terrain collision. | Planned |
-| 013 | Cave and Underground Generation | Generate navigable cave networks, tunnels, chambers, and underground connections. | Planned |
-| 014 | Biome and Ecology Design | Define biome identity, environmental rules, resource distribution, and ecological transitions. | Planned |
-| 015 | City and Settlement Generation | Generate streets, districts, buildings, and settlement layouts. | Planned |
-| 016 | Dungeon and Interior Generation | Generate readable interior spaces, room graphs, corridors, and encounter spaces. | Planned |
-| 017 | Level Design and Spatial Pacing | Structure playable spaces around navigation, challenge, readability, and pacing. | Planned |
-| 018 | Open-World Streaming | Stream world regions, assets, and simulation state around the active play area. | Planned |
-| 019 | World-State Simulation | Model persistent world changes, schedules, ownership, and systemic state transitions. | Planned |
-| 020 | Weather and Climate Systems | Simulate weather states, transitions, environmental effects, and climate-driven gameplay. | Planned |
+| 011 | Procedural World Generation | Generate large world layouts from rules, seeds, and reusable generation stages. | Authored · structural checks passed |
+| 012 | Terrain and Landscape Systems | Create terrain representations, sculpting workflows, terrain LOD, and terrain collision. | Authored · structural checks passed |
+| 013 | Cave and Underground Generation | Generate navigable cave networks, tunnels, chambers, and underground connections. | Authored · structural checks passed |
+| 014 | Biome and Ecology Design | Define biome identity, environmental rules, resource distribution, and ecological transitions. | Authored · structural checks passed |
+| 015 | City and Settlement Generation | Generate streets, districts, buildings, and settlement layouts. | Authored · structural checks passed |
+| 016 | Dungeon and Interior Generation | Generate readable interior spaces, room graphs, corridors, and encounter spaces. | Authored · structural checks passed |
+| 017 | Level Design and Spatial Pacing | Structure playable spaces around navigation, challenge, readability, and pacing. | Authored · structural checks passed |
+| 018 | Open-World Streaming | Stream world regions, assets, and simulation state around the active play area. | Authored · structural checks passed |
+| 019 | World-State Simulation | Model persistent world changes, schedules, ownership, and systemic state transitions. | Authored · structural checks passed |
+| 020 | Weather and Climate Systems | Simulate weather states, transitions, environmental effects, and climate-driven gameplay. | Authored · structural checks passed |
 | 021 | NPC Behavior Architecture | Design reusable behavior architectures and decision models for non-player characters. | Planned |
 | 022 | Enemy Encounter AI | Build enemy decision loops, combat encounter roles, and difficulty-aware behaviors. | Planned |
 | 023 | Boss Encounter Design | Structure multi-phase boss encounters, telegraphs, transitions, and fair challenge. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–010 are authored and passed structural checks (frontmatter/name match, required sections, descriptions within the metadata limit, and under-500-line limit). Their task outcomes have not yet been benchmarked across all engines. IDs 011–100 remain planned.
+IDs 001–020 are authored and passed structural checks (frontmatter/name match, required sections, metadata files, and under-500-line limit). Their task outcomes have not yet been benchmarked across all engines. IDs 021–100 remain planned.
