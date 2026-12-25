@@ -6,16 +6,16 @@ Status key: **Authored** = the specialist file exists and passed structural chec
  | Planned |
 | ID | Skill | Exclusive primary responsibility | Status | | Planned |
 |---:|---|---| | Planned |
-| 001 | Game Engine Architecture | Design the high-level runtime architecture, module boundaries, and engine subsystems. | | Planned |
-| 002 | Gameplay Systems Engineering | Turn game rules and player-facing mechanics into maintainable gameplay systems. | | Planned |
-| 003 | Character Controller Engineering | Implement player movement, grounding, slopes, steps, and movement state transitions. | | Planned |
-| 004 | Vehicle Simulation | Build vehicle handling, suspension models, traction, and driving feel. | | Planned |
-| 005 | Physics Interaction Engineering | Design general-purpose physical interactions, constraints, and collision responses. | | Planned |
-| 006 | Destruction Simulation | Create controlled breakage, damage states, debris lifecycles, and structural collapse effects. | | Planned |
-| 007 | Cloth and Soft-Body Simulation | Implement cloth, ropes, deformable objects, and soft-body behavior. | | Planned |
-| 008 | Ragdoll and Procedural Rig Physics | Coordinate physical rigs, joint limits, recovery, and animation-to-physics transitions. | | Planned |
-| 009 | Fluid Simulation | Create stylized or physically motivated liquid behavior and fluid interactions. | | Planned |
-| 010 | Voxel and Block-World Engineering | Build voxel data models, chunk meshes, edits, and block-world persistence. | | Planned |
+| 001 | Game Engine Architecture | Design the high-level runtime architecture, module boundaries, and engine subsystems. | | Authored · structural checks passed |
+| 002 | Gameplay Systems Engineering | Turn game rules and player-facing mechanics into maintainable gameplay systems. | | Authored · structural checks passed |
+| 003 | Character Controller Engineering | Implement player movement, grounding, slopes, steps, and movement state transitions. | | Authored · structural checks passed |
+| 004 | Vehicle Simulation | Build vehicle handling, suspension models, traction, and driving feel. | | Authored · structural checks passed |
+| 005 | Physics Interaction Engineering | Design general-purpose physical interactions, constraints, and collision responses. | | Authored · structural checks passed |
+| 006 | Destruction Simulation | Create controlled breakage, damage states, debris lifecycles, and structural collapse effects. | | Authored · structural checks passed |
+| 007 | Cloth and Soft-Body Simulation | Implement cloth, ropes, deformable objects, and soft-body behavior. | | Authored · structural checks passed |
+| 008 | Ragdoll and Procedural Rig Physics | Coordinate physical rigs, joint limits, recovery, and animation-to-physics transitions. | | Authored · structural checks passed |
+| 009 | Fluid Simulation | Create stylized or physically motivated liquid behavior and fluid interactions. | | Authored · structural checks passed |
+| 010 | Voxel and Block-World Engineering | Build voxel data models, chunk meshes, edits, and block-world persistence. | | Authored · structural checks passed |
 | 011 | Procedural World Generation | Generate large world layouts from rules, seeds, and reusable generation stages. | | Planned |
 | 012 | Terrain and Landscape Systems | Create terrain representations, sculpting workflows, terrain LOD, and terrain collision. | | Planned |
 | 013 | Cave and Underground Generation | Generate navigable cave networks, tunnels, chambers, and underground connections. | | Planned |
@@ -113,5 +113,5 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
  | Planned |
 ## Implementation status | Planned |
  | Planned |
-IDs 001–005 are authored and passed structural checks (frontmatter/name match, required sections, and under-500-line limit). Their task outcomes have not yet been benchmarked across all engines. IDs 006–100 remain planned. | Planned |
+IDs 001–010 are authored and passed structural checks (frontmatter/name match, required sections, and under-500-line limit). Their task outcomes have not yet been benchmarked across all engines. IDs 011–100 remain planned. | Planned |
  | Planned |
