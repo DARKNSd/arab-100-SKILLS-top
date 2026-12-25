@@ -49,6 +49,16 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Ragdolls, physical character rigs, animation/physics handoff, get-up recovery | `008-ragdoll-and-procedural-rig-physics` | Physical skeleton simulation |
 | Water volumes, currents, buoyancy, splashes, fluid state | `009-fluid-simulation` | Fluid behavior; not surface shading alone |
 | Editable block worlds, voxel chunks, meshing, block edits, chunk seams | `010-voxel-and-block-world-engineering` | Voxel storage and rendering pipeline |
+| Generate deterministic world layouts, seeded regions, and generation stages | `011-procedural-world-generation` | Macro generation plan and constraints; not specialist geometry or runtime streaming |
+| Build heightfields, terrain chunks, sculpting, LOD, and ground collision | `012-terrain-and-landscape-systems` | Ground representation and terrain queries |
+| Generate connected natural caves, tunnels, shafts, and chambers | `013-cave-and-underground-generation` | Natural underground topology and traversal constraints |
+| Define biome profiles, climate suitability, transitions, and resource/vegetation rules | `014-biome-and-ecology-design` | Biome identity and placement rules; not weather or population simulation |
+| Generate settlements, street graphs, blocks, parcels, and building footprints | `015-city-and-settlement-generation` | Exterior urban structure; not interior rooms |
+| Assemble modular dungeons, interiors, room graphs, doors, and progression gates | `016-dungeon-and-interior-generation` | Artificial interior topology and room grammar |
+| Improve player-facing route flow, landmarks, challenge rhythm, blockouts, and playtests | `017-level-design-and-spatial-pacing` | Whole-level player experience, not generation algorithms |
+| Load/unload large-world regions, prioritize requests, and manage residency safely | `018-open-world-streaming` | Runtime region lifecycle, not durable saves or world generation |
+| Model evolving world facts, schedules, ownership, and idempotent state transitions | `019-world-state-simulation` | Domain-level world state, not save storage or network transport |
+| Simulate regional weather, seasons, forecasts, transitions, and gameplay modifiers | `020-weather-and-climate-systems` | Weather state and gameplay contract, not sky/water/audio rendering |
 
 ## Selection rules
 
