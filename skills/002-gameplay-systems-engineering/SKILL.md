@@ -143,7 +143,7 @@ Prefer deterministic clocks and seeded inputs in tests. Avoid waiting real secon
 - Roblox: [Client-server runtime](https://create.roblox.com/docs/projects/client-server) — read when a gameplay result must be server-owned.
 - Godot: [Signals](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html) — read when connecting presentation observers to accepted gameplay events.
 - Unreal: [Gameplay Framework](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine) — read to locate the engine owner that should host a rule.
-- Web: [Three.js fundamentals](https://threejs.org/manual/#en/fundamentals) — read when integrating a game state model into a Three.js application.
+- Web: [Three.js fundamentals](https://threejs.org/manual/pages/fundamentals.html) — read when integrating a game state model into a Three.js application.
 
 ## Related skills
 
