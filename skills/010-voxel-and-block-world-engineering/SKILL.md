@@ -11,11 +11,15 @@ description: >
 
 # Voxel and Block-World Engineering
 
+## Outcome
+
 Build a block-world data model that can be edited, rendered, saved, and streamed without making the visible mesh the source of truth. Keep voxel data, chunk generation, mesh building, collision, and persistence as separate stages.
 
 ## When to use
 
 Use for block grids, voxel terrain, editable cubes, chunked worlds, block placement/removal, chunk meshing, and persistent block changes.
+
+### Not for
 
 Do not own generic heightmap terrain, cave/dungeon layout design, asset import, or open-world service streaming. Use the relevant specialists for those separate deliverables.
 
@@ -76,6 +80,15 @@ Greedy meshing is not automatically correct for every material. Do not merge fac
 - **Godot:** inspect ArrayMesh/SurfaceTool and thread-safety rules for the pinned version. Create render resources only through the supported engine path and keep voxel data independent.
 - **Unreal Engine:** verify the project's chosen runtime mesh component/plugin and collision cooking constraints. Separate chunk data generation from component updates and asynchronous collision work.
 - **Three.js/web:** use BufferGeometry or the chosen voxel library for rendering, and keep typed block data in ordinary arrays/buffers. If workers build mesh buffers, transfer or copy results using a version token and update GPU attributes on the main thread as required by the renderer.
+
+## Technical guidance
+
+Keep voxel data as the source of truth and treat render/collision meshes as rebuildable outputs. Centralize world-to-chunk conversion, define negative-coordinate behavior, version edit data, dirty neighboring chunks after border edits, and reject stale asynchronous mesh results with revision tokens.
+
+## Examples
+
+- Removing a boundary block marks its owning chunk and adjacent chunk dirty so both sides rebuild the shared face correctly.
+- A background mesher returns a revision-tagged buffer; the main thread applies it only if no newer block edit has occurred.
 
 ## Validation
 
