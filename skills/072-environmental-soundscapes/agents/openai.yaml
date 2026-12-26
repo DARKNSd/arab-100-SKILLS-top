@@ -1,0 +1,4 @@
+interface:
+  display_name: "Environmental Soundscapes"
+  short_description: "Compose and operate layered ambient environments, biome/region beds, transitions, and reactive environmental l"
+  default_prompt: "Apply Environmental Soundscapes to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
