@@ -1,5 +1,5 @@
 ---
-name: state-replication-and-synchronization
+name: 059-state-replication-and-synchronization
 description: >
   Designs authoritative state distribution: network identities, snapshots, deltas,
   serialization, relevancy, update cadence, ordering, late-join baselines, and
