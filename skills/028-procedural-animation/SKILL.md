@@ -73,6 +73,10 @@ Procedural layers should output deltas where possible, rather than becoming a se
 - Avoid feeding output transforms back as the next frame's target without separating reference pose from final pose.
 - Reset state on teleport/respawn rather than letting springs pull a character toward an obsolete position.
 
+## Technical guidance
+
+Keep procedural pose offsets separate from the authored base pose and define a single evaluation order. Clamp offsets, use stable damping/time sources, and provide reset behavior for teleports, animation changes, and missing targets.
+
 ## Engine integration
 
 - **Unity:** inspect Animator update mode, rigging package order, animation jobs, and root-motion settings. Verify execution order and avoid modifying transforms concurrently with Animator/physics.
@@ -81,7 +85,12 @@ Procedural layers should output deltas where possible, rather than becoming a se
 - **Unreal Engine:** inspect Anim Blueprint update/evaluate, Control Rig, layered blend per bone, and thread-safety constraints. Keep game-thread data collection separate from animation-thread evaluation as required.
 - **Three.js/web:** use the selected skeleton/bone API and update matrices after pose changes. Keep procedural state outside the render loop when it needs fixed-step simulation; interpolate to display time deliberately.
 
-## Validation and acceptance
+## Examples
+
+- A character adds foot placement and secondary motion after the authored locomotion pose, then fades those offsets when entering a rigid animation state.
+- A procedural look-at layer returns to neutral when its target disappears.
+
+## Validation
 
 - Procedural layers do not fight authored animation, IK, or physics ownership.
 - Outputs remain within documented joint and motion limits.
