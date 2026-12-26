@@ -1,0 +1,4 @@
+interface:
+  display_name: "Survival and Needs Simulation"
+  short_description: "Own fictional player needs, resource pressure, environmental comfort, recovery loops, and survival pacing"
+  default_prompt: "Apply Survival and Needs Simulation to the provided game project. Inspect constraints, define simulation rules, and validate acceptance criteria with repeatable evidence."
