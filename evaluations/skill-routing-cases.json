@@ -9,7 +9,7 @@
       "prompt": "Review my game project and propose clean module boundaries, state ownership, and dependency direction.",
       "expected_primary_skill": {
         "id": "001",
-        "slug": "game-engine-architecture"
+        "slug": "001-game-engine-architecture"
       },
       "confusing_neighbor_ids": [
         "002",
@@ -22,7 +22,7 @@
       "prompt": "Implement a checkpoint interaction with explicit eligibility rules, state transitions, cooldowns, and tests.",
       "expected_primary_skill": {
         "id": "002",
-        "slug": "gameplay-systems-engineering"
+        "slug": "002-gameplay-systems-engineering"
       },
       "confusing_neighbor_ids": [
         "001",
@@ -35,7 +35,7 @@
       "prompt": "My player controller jitters on slopes and misses jumps; diagnose grounding, step handling, and air control.",
       "expected_primary_skill": {
         "id": "003",
-        "slug": "character-controller-engineering"
+        "slug": "003-character-controller-engineering"
       },
       "confusing_neighbor_ids": [
         "024",
@@ -48,7 +48,7 @@
       "prompt": "Tune my arcade car's suspension, steering, traction, and braking so handling stays stable over bumps.",
       "expected_primary_skill": {
         "id": "004",
-        "slug": "vehicle-simulation"
+        "slug": "004-vehicle-simulation"
       },
       "confusing_neighbor_ids": [
         "003",
@@ -61,7 +61,7 @@
       "prompt": "A pushable crate jitters, trigger plates double-fire, and physical constraints detach; inspect interaction physics.",
       "expected_primary_skill": {
         "id": "005",
-        "slug": "physics-interaction-engineering"
+        "slug": "005-physics-interaction-engineering"
       },
       "confusing_neighbor_ids": [
         "004",
@@ -74,7 +74,7 @@
       "prompt": "Design a breakable game wall with one authoritative break event, bounded debris, and reset behavior.",
       "expected_primary_skill": {
         "id": "006",
-        "slug": "destruction-simulation"
+        "slug": "006-destruction-simulation"
       },
       "confusing_neighbor_ids": [
         "005",
@@ -87,7 +87,7 @@
       "prompt": "Make a character cape deform with wind and movement while keeping stable anchors and low-cost distant simulation.",
       "expected_primary_skill": {
         "id": "007",
-        "slug": "cloth-and-soft-body-simulation"
+        "slug": "007-cloth-and-soft-body-simulation"
       },
       "confusing_neighbor_ids": [
         "008",
@@ -100,7 +100,7 @@
       "prompt": "Build a character ragdoll that blends from animation into physics and safely recovers to standing.",
       "expected_primary_skill": {
         "id": "008",
-        "slug": "ragdoll-and-procedural-rig-physics"
+        "slug": "008-ragdoll-and-procedural-rig-physics"
       },
       "confusing_neighbor_ids": [
         "007",
@@ -113,7 +113,7 @@
       "prompt": "Create a gameplay water volume with currents, buoyancy, splashes, and explicit fluid state.",
       "expected_primary_skill": {
         "id": "009",
-        "slug": "fluid-simulation"
+        "slug": "009-fluid-simulation"
       },
       "confusing_neighbor_ids": [
         "036",
@@ -126,7 +126,7 @@
       "prompt": "Build editable block terrain with chunk storage, face meshing, negative coordinates, and persistent edits.",
       "expected_primary_skill": {
         "id": "010",
-        "slug": "voxel-and-block-world-engineering"
+        "slug": "010-voxel-and-block-world-engineering"
       },
       "confusing_neighbor_ids": [
         "011",
@@ -139,7 +139,7 @@
       "prompt": "Generate a deterministic overworld from a seed with region placement, connectivity constraints, and reproducible retries.",
       "expected_primary_skill": {
         "id": "011",
-        "slug": "procedural-world-generation"
+        "slug": "011-procedural-world-generation"
       },
       "confusing_neighbor_ids": [
         "012",
@@ -152,7 +152,7 @@
       "prompt": "Create heightmap terrain chunks with sculpting, terrain LOD, ground sampling, and collision updates.",
       "expected_primary_skill": {
         "id": "012",
-        "slug": "terrain-and-landscape-systems"
+        "slug": "012-terrain-and-landscape-systems"
       },
       "confusing_neighbor_ids": [
         "010",
@@ -165,7 +165,7 @@
       "prompt": "Generate a connected cave network with shafts, chambers, traversable passages, and guaranteed entrances.",
       "expected_primary_skill": {
         "id": "013",
-        "slug": "cave-and-underground-generation"
+        "slug": "013-cave-and-underground-generation"
       },
       "confusing_neighbor_ids": [
         "016",
@@ -178,7 +178,7 @@
       "prompt": "Define forest, desert, tundra, and marsh profiles with resource suitability and gradual biome transitions.",
       "expected_primary_skill": {
         "id": "014",
-        "slug": "biome-and-ecology-design"
+        "slug": "014-biome-and-ecology-design"
       },
       "confusing_neighbor_ids": [
         "020",
@@ -191,7 +191,7 @@
       "prompt": "Generate a town layout with connected roads, blocks, parcels, and building footprints fitted to terrain.",
       "expected_primary_skill": {
         "id": "015",
-        "slug": "city-and-settlement-generation"
+        "slug": "015-city-and-settlement-generation"
       },
       "confusing_neighbor_ids": [
         "016",
@@ -204,7 +204,7 @@
       "prompt": "Generate a dungeon room graph with corridors, doors, keys, locks, and reachable exits.",
       "expected_primary_skill": {
         "id": "016",
-        "slug": "dungeon-and-interior-generation"
+        "slug": "016-dungeon-and-interior-generation"
       },
       "confusing_neighbor_ids": [
         "013",
@@ -217,7 +217,7 @@
       "prompt": "Improve this level's player route, landmarks, challenge rhythm, optional detours, and checkpoint placement.",
       "expected_primary_skill": {
         "id": "017",
-        "slug": "level-design-and-spatial-pacing"
+        "slug": "017-level-design-and-spatial-pacing"
       },
       "confusing_neighbor_ids": [
         "016",
@@ -230,7 +230,7 @@
       "prompt": "Stream world regions around multiple players, prioritize nearby cells, cancel stale loads, and unload safely.",
       "expected_primary_skill": {
         "id": "018",
-        "slug": "open-world-streaming"
+        "slug": "018-open-world-streaming"
       },
       "confusing_neighbor_ids": [
         "080",
@@ -243,7 +243,7 @@
       "prompt": "Model persistent settlement ownership, resource depletion, scheduled changes, and world-state transitions.",
       "expected_primary_skill": {
         "id": "019",
-        "slug": "world-state-simulation"
+        "slug": "019-world-state-simulation"
       },
       "confusing_neighbor_ids": [
         "054",
@@ -256,7 +256,7 @@
       "prompt": "Implement regional weather states, seasonal transitions, forecasts, and gameplay-facing weather modifiers.",
       "expected_primary_skill": {
         "id": "020",
-        "slug": "weather-and-climate-systems"
+        "slug": "020-weather-and-climate-systems"
       },
       "confusing_neighbor_ids": [
         "014",
@@ -269,7 +269,7 @@
       "prompt": "Design a reusable NPC decision framework for perception, memory, tasks, action selection, and interruption recovery.",
       "expected_primary_skill": {
         "id": "021",
-        "slug": "npc-behavior-architecture"
+        "slug": "021-npc-behavior-architecture"
       },
       "confusing_neighbor_ids": [
         "022",
@@ -282,7 +282,7 @@
       "prompt": "Create fair ordinary enemy behavior with readable attack telegraphs, cooldowns, target changes, and recovery.",
       "expected_primary_skill": {
         "id": "022",
-        "slug": "enemy-encounter-ai"
+        "slug": "022-enemy-encounter-ai"
       },
       "confusing_neighbor_ids": [
         "021",
@@ -295,7 +295,7 @@
       "prompt": "Design a multi-phase boss fight with clear phase triggers, fair tells, checkpoints, and transition rules.",
       "expected_primary_skill": {
         "id": "023",
-        "slug": "boss-encounter-design"
+        "slug": "023-boss-encounter-design"
       },
       "confusing_neighbor_ids": [
         "022",
@@ -308,7 +308,7 @@
       "prompt": "My NPCs get stuck when doors close; inspect navigation data, path queries, and unreachable-route recovery.",
       "expected_primary_skill": {
         "id": "024",
-        "slug": "navigation-and-pathfinding"
+        "slug": "024-navigation-and-pathfinding"
       },
       "confusing_neighbor_ids": [
         "021",
@@ -321,7 +321,7 @@
       "prompt": "Coordinate hundreds of civilians through a station with local avoidance, density control, and group flow.",
       "expected_primary_skill": {
         "id": "025",
-        "slug": "crowd-simulation"
+        "slug": "025-crowd-simulation"
       },
       "confusing_neighbor_ids": [
         "024",
@@ -334,7 +334,7 @@
       "prompt": "Coordinate a fictional game squad around objectives, role slots, priorities, and reassignment when goals change.",
       "expected_primary_skill": {
         "id": "026",
-        "slug": "tactical-decision-systems"
+        "slug": "026-tactical-decision-systems"
       },
       "confusing_neighbor_ids": [
         "021",
@@ -347,7 +347,7 @@
       "prompt": "Make a pet follow its owner, accept recall and stay commands, and recover when it loses the path.",
       "expected_primary_skill": {
         "id": "027",
-        "slug": "companion-and-pet-ai"
+        "slug": "027-companion-and-pet-ai"
       },
       "confusing_neighbor_ids": [
         "021",
@@ -360,7 +360,7 @@
       "prompt": "Add procedural foot placement and secondary body motion over authored locomotion without pose conflicts.",
       "expected_primary_skill": {
         "id": "028",
-        "slug": "procedural-animation"
+        "slug": "028-procedural-animation"
       },
       "confusing_neighbor_ids": [
         "032",
@@ -373,7 +373,7 @@
       "prompt": "Build an animation pose database and runtime search using current pose and predicted movement trajectory.",
       "expected_primary_skill": {
         "id": "029",
-        "slug": "motion-matching-systems"
+        "slug": "029-motion-matching-systems"
       },
       "confusing_neighbor_ids": [
         "028",
@@ -386,7 +386,7 @@
       "prompt": "Connect visemes, gaze, and facial expressions to dialogue playback with reliable neutral reset on interruption.",
       "expected_primary_skill": {
         "id": "030",
-        "slug": "facial-animation-and-expression"
+        "slug": "030-facial-animation-and-expression"
       },
       "confusing_neighbor_ids": [
         "046",
@@ -399,7 +399,7 @@
       "prompt": "Refactor my character animation graph so locomotion, actions, interruptions, and transitions have explicit states.",
       "expected_primary_skill": {
         "id": "031",
-        "slug": "animation-state-machine-design"
+        "slug": "031-animation-state-machine-design"
       },
       "confusing_neighbor_ids": [
         "028",
@@ -412,7 +412,7 @@
       "prompt": "Keep a character's feet planted on uneven ground using leg-chain IK and joint constraints.",
       "expected_primary_skill": {
         "id": "032",
-        "slug": "inverse-kinematics"
+        "slug": "032-inverse-kinematics"
       },
       "confusing_neighbor_ids": [
         "028",
@@ -425,7 +425,7 @@
       "prompt": "Review the renderer's pass order, render targets, camera composition, and GPU resource ownership.",
       "expected_primary_skill": {
         "id": "033",
-        "slug": "rendering-architecture"
+        "slug": "033-rendering-architecture"
       },
       "confusing_neighbor_ids": [
         "035",
@@ -438,7 +438,7 @@
       "prompt": "Tune scene lighting, exposure adaptation, and environment contribution for a day-to-night level.",
       "expected_primary_skill": {
         "id": "034",
-        "slug": "lighting-and-exposure"
+        "slug": "034-lighting-and-exposure"
       },
       "confusing_neighbor_ids": [
         "039",
@@ -451,7 +451,7 @@
       "prompt": "Write and debug a custom shader/material with stable coordinate spaces, parameters, and render states.",
       "expected_primary_skill": {
         "id": "035",
-        "slug": "shader-and-material-programming"
+        "slug": "035-shader-and-material-programming"
       },
       "confusing_neighbor_ids": [
         "033",
@@ -464,7 +464,7 @@
       "prompt": "Improve water surface appearance with reflections, refraction, depth tint, waves, and shoreline foam.",
       "expected_primary_skill": {
         "id": "036",
-        "slug": "water-rendering"
+        "slug": "036-water-rendering"
       },
       "confusing_neighbor_ids": [
         "009",
@@ -477,7 +477,7 @@
       "prompt": "Render volumetric fog and light shafts with controlled density, scattering, and temporal stability.",
       "expected_primary_skill": {
         "id": "037",
-        "slug": "volumetric-rendering"
+        "slug": "037-volumetric-rendering"
       },
       "confusing_neighbor_ids": [
         "034",
@@ -490,7 +490,7 @@
       "prompt": "Fix shadow cascade seams, acne, bias, filtering, and shadow-map performance in my scene.",
       "expected_primary_skill": {
         "id": "038",
-        "slug": "shadow-systems"
+        "slug": "038-shadow-systems"
       },
       "confusing_neighbor_ids": [
         "039",
@@ -503,7 +503,7 @@
       "prompt": "Choose between baked and real-time indirect lighting, probes, and lightmaps for my environments.",
       "expected_primary_skill": {
         "id": "039",
-        "slug": "global-illumination"
+        "slug": "039-global-illumination"
       },
       "confusing_neighbor_ids": [
         "034",
@@ -516,7 +516,7 @@
       "prompt": "Build pooled impact bursts, trails, and particle effects with LOD and maximum active-effect budgets.",
       "expected_primary_skill": {
         "id": "040",
-        "slug": "particle-and-vfx-systems"
+        "slug": "040-particle-and-vfx-systems"
       },
       "confusing_neighbor_ids": [
         "006",
@@ -529,7 +529,7 @@
       "prompt": "Implement a third-person follow camera with collision avoidance, orbit input, and cutscene handoff.",
       "expected_primary_skill": {
         "id": "041",
-        "slug": "cinematic-camera-systems"
+        "slug": "041-cinematic-camera-systems"
       },
       "confusing_neighbor_ids": [
         "042",
@@ -542,7 +542,7 @@
       "prompt": "Tune bloom, color grading, tone mapping, and depth-of-field order in the final image pipeline.",
       "expected_primary_skill": {
         "id": "042",
-        "slug": "post-processing-and-color-pipeline"
+        "slug": "042-post-processing-and-color-pipeline"
       },
       "confusing_neighbor_ids": [
         "034",
@@ -555,7 +555,7 @@
       "prompt": "Import a character model and verify transforms, hierarchy, materials, colliders, LODs, and stable references.",
       "expected_primary_skill": {
         "id": "043",
-        "slug": "3d-asset-integration"
+        "slug": "043-3d-asset-integration"
       },
       "confusing_neighbor_ids": [
         "044",
@@ -568,7 +568,7 @@
       "prompt": "Create a modular game-ready mesh and review topology, silhouette, pivots, and geometric LOD.",
       "expected_primary_skill": {
         "id": "044",
-        "slug": "3d-modeling-pipeline"
+        "slug": "044-3d-modeling-pipeline"
       },
       "confusing_neighbor_ids": [
         "043",
@@ -581,7 +581,7 @@
       "prompt": "Create UV layouts and PBR texture maps, bake details, and pack surface channels consistently.",
       "expected_primary_skill": {
         "id": "045",
-        "slug": "texture-and-surface-authoring"
+        "slug": "045-texture-and-surface-authoring"
       },
       "confusing_neighbor_ids": [
         "044",
@@ -594,7 +594,7 @@
       "prompt": "Prepare a character skeleton, bind pose, skin weights, deformation, and retarget profiles.",
       "expected_primary_skill": {
         "id": "046",
-        "slug": "character-rigging-pipeline"
+        "slug": "046-character-rigging-pipeline"
       },
       "confusing_neighbor_ids": [
         "030",
@@ -607,7 +607,7 @@
       "prompt": "Build a responsive HUD and menu flow with focus navigation, input states, and readable layout.",
       "expected_primary_skill": {
         "id": "047",
-        "slug": "ui-and-hud-engineering"
+        "slug": "047-ui-and-hud-engineering"
       },
       "confusing_neighbor_ids": [
         "074",
@@ -620,7 +620,7 @@
       "prompt": "Implement item instances, stacks, containers, equipment slots, and atomic inventory transfers.",
       "expected_primary_skill": {
         "id": "048",
-        "slug": "inventory-architecture"
+        "slug": "048-inventory-architecture"
       },
       "confusing_neighbor_ids": [
         "049",
@@ -633,7 +633,7 @@
       "prompt": "Create recipe definitions, ingredient allocation, station requirements, and safe crafting transactions.",
       "expected_primary_skill": {
         "id": "049",
-        "slug": "crafting-and-recipe-systems"
+        "slug": "049-crafting-and-recipe-systems"
       },
       "confusing_neighbor_ids": [
         "048",
@@ -646,7 +646,7 @@
       "prompt": "Balance currency sources, sinks, progression prices, and economic inflation across game modes.",
       "expected_primary_skill": {
         "id": "050",
-        "slug": "in-game-economy-simulation"
+        "slug": "050-in-game-economy-simulation"
       },
       "confusing_neighbor_ids": [
         "098",
@@ -659,7 +659,7 @@
       "prompt": "Implement a player-to-player trade session with reservations, mutual confirmation, and atomic item ownership transfer.",
       "expected_primary_skill": {
         "id": "051",
-        "slug": "trading-and-ownership-systems"
+        "slug": "051-trading-and-ownership-systems"
       },
       "confusing_neighbor_ids": [
         "048",
@@ -672,7 +672,7 @@
       "prompt": "Build quest prerequisites, objective progress events, completion, cancellation, and idempotent reward handoff.",
       "expected_primary_skill": {
         "id": "052",
-        "slug": "quest-and-objective-frameworks"
+        "slug": "052-quest-and-objective-frameworks"
       },
       "confusing_neighbor_ids": [
         "053",
@@ -685,7 +685,7 @@
       "prompt": "Create branching conversations with speaker sessions, conditional choices, and interruption cleanup.",
       "expected_primary_skill": {
         "id": "053",
-        "slug": "dialogue-and-conversation-systems"
+        "slug": "053-dialogue-and-conversation-systems"
       },
       "confusing_neighbor_ids": [
         "095",
@@ -698,7 +698,7 @@
       "prompt": "Design durable save slots, snapshots, asynchronous writes, schema migration, and corruption recovery.",
       "expected_primary_skill": {
         "id": "054",
-        "slug": "save-and-load-architecture"
+        "slug": "054-save-and-load-architecture"
       },
       "confusing_neighbor_ids": [
         "099",
@@ -711,7 +711,7 @@
       "prompt": "Define reward eligibility and loot tables with deterministic tests and protection against duplicate grants.",
       "expected_primary_skill": {
         "id": "055",
-        "slug": "loot-and-reward-distribution"
+        "slug": "055-loot-and-reward-distribution"
       },
       "confusing_neighbor_ids": [
         "050",
@@ -724,7 +724,7 @@
       "prompt": "Create XP curves, skill nodes, unlock prerequisites, upgrade ranks, and respec rules.",
       "expected_primary_skill": {
         "id": "056",
-        "slug": "progression-and-skill-trees"
+        "slug": "056-progression-and-skill-trees"
       },
       "confusing_neighbor_ids": [
         "050",
@@ -737,7 +737,7 @@
       "prompt": "Design an interactive first-session tutorial that teaches controls, supports skip/replay, and measures completion.",
       "expected_primary_skill": {
         "id": "057",
-        "slug": "tutorial-and-onboarding-design"
+        "slug": "057-tutorial-and-onboarding-design"
       },
       "confusing_neighbor_ids": [
         "074",
@@ -750,7 +750,7 @@
       "prompt": "Choose client-server topology, authority boundaries, transport, session lifecycle, and message contracts.",
       "expected_primary_skill": {
         "id": "058",
-        "slug": "multiplayer-networking-architecture"
+        "slug": "058-multiplayer-networking-architecture"
       },
       "confusing_neighbor_ids": [
         "059",
@@ -763,7 +763,7 @@
       "prompt": "Replicate authoritative entity snapshots and deltas so two clients converge on the same world state.",
       "expected_primary_skill": {
         "id": "059",
-        "slug": "state-replication-and-synchronization"
+        "slug": "059-state-replication-and-synchronization"
       },
       "confusing_neighbor_ids": [
         "058",
@@ -776,7 +776,7 @@
       "prompt": "Implement client input prediction, server correction, replay, and smoothing for latency-sensitive movement.",
       "expected_primary_skill": {
         "id": "060",
-        "slug": "multiplayer-prediction-and-reconciliation"
+        "slug": "060-multiplayer-prediction-and-reconciliation"
       },
       "confusing_neighbor_ids": [
         "059",
@@ -789,7 +789,7 @@
       "prompt": "Build ranked queues that expand matching constraints and allocate a dedicated server for each formed match.",
       "expected_primary_skill": {
         "id": "061",
-        "slug": "matchmaking-and-session-allocation"
+        "slug": "061-matchmaking-and-session-allocation"
       },
       "confusing_neighbor_ids": [
         "062",
@@ -802,7 +802,7 @@
       "prompt": "Implement party invites, ready checks, leader transfer, lobby state, and handoff into a match.",
       "expected_primary_skill": {
         "id": "062",
-        "slug": "lobby-and-party-systems"
+        "slug": "062-lobby-and-party-systems"
       },
       "confusing_neighbor_ids": [
         "061",
@@ -815,7 +815,7 @@
       "prompt": "Operate headless authoritative game servers with readiness, health checks, graceful drain, and fleet rollout.",
       "expected_primary_skill": {
         "id": "063",
-        "slug": "dedicated-server-operations"
+        "slug": "063-dedicated-server-operations"
       },
       "confusing_neighbor_ids": [
         "084",
@@ -828,7 +828,7 @@
       "prompt": "Design a shared online world that persists region ownership, scheduled simulation, and state across server restarts.",
       "expected_primary_skill": {
         "id": "064",
-        "slug": "persistent-online-world-architecture"
+        "slug": "064-persistent-online-world-architecture"
       },
       "confusing_neighbor_ids": [
         "019",
@@ -841,7 +841,7 @@
       "prompt": "Review untrusted client requests to prevent forged rewards, replayed actions, invalid ownership, and unauthorized state changes.",
       "expected_primary_skill": {
         "id": "065",
-        "slug": "multiplayer-security-and-trust-boundaries"
+        "slug": "065-multiplayer-security-and-trust-boundaries"
       },
       "confusing_neighbor_ids": [
         "058",
@@ -854,7 +854,7 @@
       "prompt": "Correlate disconnects and desync reports with server logs, metrics, traces, network health, and build identity.",
       "expected_primary_skill": {
         "id": "066",
-        "slug": "multiplayer-observability"
+        "slug": "066-multiplayer-observability"
       },
       "confusing_neighbor_ids": [
         "092",
@@ -867,7 +867,7 @@
       "prompt": "Design audio buses, event routing, mixer ownership, voice budgets, and sound-source cleanup.",
       "expected_primary_skill": {
         "id": "067",
-        "slug": "game-audio-architecture"
+        "slug": "067-game-audio-architecture"
       },
       "confusing_neighbor_ids": [
         "068",
@@ -880,7 +880,7 @@
       "prompt": "Implement positional emitters, distance attenuation, occlusion, room portals, and reverberation zones.",
       "expected_primary_skill": {
         "id": "068",
-        "slug": "spatial-audio-and-acoustics"
+        "slug": "068-spatial-audio-and-acoustics"
       },
       "confusing_neighbor_ids": [
         "067",
@@ -893,7 +893,7 @@
       "prompt": "Make the music transition between exploration, combat, and boss layers on beat with interruption recovery.",
       "expected_primary_skill": {
         "id": "069",
-        "slug": "interactive-music-systems"
+        "slug": "069-interactive-music-systems"
       },
       "confusing_neighbor_ids": [
         "067",
@@ -906,7 +906,7 @@
       "prompt": "Trigger footstep and landing sounds from character contacts using surface-specific variants and movement context.",
       "expected_primary_skill": {
         "id": "070",
-        "slug": "footstep-and-surface-audio"
+        "slug": "070-footstep-and-surface-audio"
       },
       "confusing_neighbor_ids": [
         "067",
@@ -919,7 +919,7 @@
       "prompt": "Organize recorded voice lines, editing quality checks, locale-specific voice banks, cue manifests, and subtitle timing.",
       "expected_primary_skill": {
         "id": "071",
-        "slug": "voice-and-dialogue-audio-pipeline"
+        "slug": "071-voice-and-dialogue-audio-pipeline"
       },
       "confusing_neighbor_ids": [
         "053",
@@ -932,7 +932,7 @@
       "prompt": "Compose forest, cave, and city ambience with reactive layers and smooth transitions between world zones.",
       "expected_primary_skill": {
         "id": "072",
-        "slug": "environmental-soundscapes"
+        "slug": "072-environmental-soundscapes"
       },
       "confusing_neighbor_ids": [
         "068",
@@ -945,7 +945,7 @@
       "prompt": "Profile audio CPU usage, decoding, concurrent voices, buffer latency, streaming, and audio memory.",
       "expected_primary_skill": {
         "id": "073",
-        "slug": "audio-performance-optimization"
+        "slug": "073-audio-performance-optimization"
       },
       "confusing_neighbor_ids": [
         "067",
@@ -958,7 +958,7 @@
       "prompt": "Audit my game for access barriers and implement alternative input, captions, sensory options, and assistive support.",
       "expected_primary_skill": {
         "id": "074",
-        "slug": "accessibility-engineering"
+        "slug": "074-accessibility-engineering"
       },
       "confusing_neighbor_ids": [
         "047",
@@ -971,7 +971,7 @@
       "prompt": "Add configurable vibration patterns for impacts and interactions with device capability detection and user controls.",
       "expected_primary_skill": {
         "id": "075",
-        "slug": "haptics-and-controller-feedback"
+        "slug": "075-haptics-and-controller-feedback"
       },
       "confusing_neighbor_ids": [
         "048",
@@ -984,7 +984,7 @@
       "prompt": "Profile main-thread spikes from simulation, scripts, physics, animation, and job scheduling.",
       "expected_primary_skill": {
         "id": "076",
-        "slug": "cpu-performance-optimization"
+        "slug": "076-cpu-performance-optimization"
       },
       "confusing_neighbor_ids": [
         "077",
@@ -997,7 +997,7 @@
       "prompt": "Reduce GPU frame time by profiling shader cost, overdraw, geometry, shadows, and render bandwidth.",
       "expected_primary_skill": {
         "id": "077",
-        "slug": "gpu-performance-optimization"
+        "slug": "077-gpu-performance-optimization"
       },
       "confusing_neighbor_ids": [
         "076",
@@ -1010,7 +1010,7 @@
       "prompt": "Find retained objects and resource leaks, bound pools and caches, and manage CPU/GPU lifetimes.",
       "expected_primary_skill": {
         "id": "078",
-        "slug": "memory-and-resource-optimization"
+        "slug": "078-memory-and-resource-optimization"
       },
       "confusing_neighbor_ids": [
         "080",
@@ -1023,7 +1023,7 @@
       "prompt": "Optimize sustained frame pacing, thermals, battery, touch, and app pause/resume across low-end phones.",
       "expected_primary_skill": {
         "id": "079",
-        "slug": "mobile-game-optimization"
+        "slug": "079-mobile-game-optimization"
       },
       "confusing_neighbor_ids": [
         "076",
@@ -1036,7 +1036,7 @@
       "prompt": "Reduce startup and scene-transition stalls with dependency-aware async loading, prefetch, cancellation, and unload.",
       "expected_primary_skill": {
         "id": "080",
-        "slug": "loading-and-asset-streaming-optimization"
+        "slug": "080-loading-and-asset-streaming-optimization"
       },
       "confusing_neighbor_ids": [
         "018",
@@ -1049,7 +1049,7 @@
       "prompt": "Write deterministic automated gameplay tests for an inventory transfer, including edge cases and assertions.",
       "expected_primary_skill": {
         "id": "081",
-        "slug": "automated-gameplay-testing"
+        "slug": "081-automated-gameplay-testing"
       },
       "confusing_neighbor_ids": [
         "082",
@@ -1062,7 +1062,7 @@
       "prompt": "A game crashes only after the second scene entry; reproduce it, isolate the first bad state, and verify a minimal fix.",
       "expected_primary_skill": {
         "id": "082",
-        "slug": "debugging-and-root-cause-analysis"
+        "slug": "082-debugging-and-root-cause-analysis"
       },
       "confusing_neighbor_ids": [
         "081",
@@ -1075,7 +1075,7 @@
       "prompt": "Create a release test matrix across engine versions, devices, operating systems, graphics backends, and controllers.",
       "expected_primary_skill": {
         "id": "083",
-        "slug": "regression-and-compatibility-testing"
+        "slug": "083-regression-and-compatibility-testing"
       },
       "confusing_neighbor_ids": [
         "081",
@@ -1088,7 +1088,7 @@
       "prompt": "Set up reproducible CI builds, artifact validation, build numbering, signing coordination, and rollback readiness.",
       "expected_primary_skill": {
         "id": "084",
-        "slug": "build-and-release-engineering"
+        "slug": "084-build-and-release-engineering"
       },
       "confusing_neighbor_ids": [
         "083",
@@ -1101,7 +1101,7 @@
       "prompt": "Port my desktop game to mobile while adapting touch input, storage, lifecycle, rendering, and platform services.",
       "expected_primary_skill": {
         "id": "085",
-        "slug": "cross-platform-porting"
+        "slug": "085-cross-platform-porting"
       },
       "confusing_neighbor_ids": [
         "079",
@@ -1114,7 +1114,7 @@
       "prompt": "Build a custom editor window that audits scenes and safely fixes missing spawn markers with preview and undo.",
       "expected_primary_skill": {
         "id": "086",
-        "slug": "editor-and-developer-tooling"
+        "slug": "086-editor-and-developer-tooling"
       },
       "confusing_neighbor_ids": [
         "087",
@@ -1127,7 +1127,7 @@
       "prompt": "Refactor a visual scripting graph into reusable nodes with clear execution flow, typed data, and debug paths.",
       "expected_primary_skill": {
         "id": "087",
-        "slug": "visual-scripting-and-node-graphs"
+        "slug": "087-visual-scripting-and-node-graphs"
       },
       "confusing_neighbor_ids": [
         "086",
@@ -1140,7 +1140,7 @@
       "prompt": "Automate model and texture import validation, naming, conversion settings, metadata checks, and repeatable outputs.",
       "expected_primary_skill": {
         "id": "088",
-        "slug": "asset-pipeline-automation"
+        "slug": "088-asset-pipeline-automation"
       },
       "confusing_neighbor_ids": [
         "043",
@@ -1153,7 +1153,7 @@
       "prompt": "Design a safe custom-map package format with dependency checks, content validation, and capability restrictions.",
       "expected_primary_skill": {
         "id": "089",
-        "slug": "modding-and-user-generated-content"
+        "slug": "089-modding-and-user-generated-content"
       },
       "confusing_neighbor_ids": [
         "090",
@@ -1166,7 +1166,7 @@
       "prompt": "Design a trusted plugin API with registration, dependency versions, initialization, teardown, and compatibility contracts.",
       "expected_primary_skill": {
         "id": "090",
-        "slug": "plugin-and-extension-architecture"
+        "slug": "090-plugin-and-extension-architecture"
       },
       "confusing_neighbor_ids": [
         "089",
@@ -1179,7 +1179,7 @@
       "prompt": "Prepare my game for Arabic, English, and Japanese with locale-aware formatting, RTL layout, font coverage, and translation keys.",
       "expected_primary_skill": {
         "id": "091",
-        "slug": "localization-and-internationalization"
+        "slug": "091-localization-and-internationalization"
       },
       "confusing_neighbor_ids": [
         "074",
@@ -1192,7 +1192,7 @@
       "prompt": "Define privacy-aware gameplay events and dashboards for onboarding completion, retention cohorts, and progression funnels.",
       "expected_primary_skill": {
         "id": "092",
-        "slug": "game-analytics-and-telemetry"
+        "slug": "092-game-analytics-and-telemetry"
       },
       "confusing_neighbor_ids": [
         "066",
@@ -1205,7 +1205,7 @@
       "prompt": "Break our game roadmap into milestones, task owners, dependencies, risk reviews, and measurable acceptance gates.",
       "expected_primary_skill": {
         "id": "093",
-        "slug": "game-production-and-task-planning"
+        "slug": "093-game-production-and-task-planning"
       },
       "confusing_neighbor_ids": [
         "094",
@@ -1218,7 +1218,7 @@
       "prompt": "Compare three current reference games' extraction loops using consistent criteria and turn findings into prototype hypotheses.",
       "expected_primary_skill": {
         "id": "094",
-        "slug": "game-design-research-and-benchmarking"
+        "slug": "094-game-design-research-and-benchmarking"
       },
       "confusing_neighbor_ids": [
         "093",
@@ -1231,7 +1231,7 @@
       "prompt": "Generate replayable mission premises and world rumors from authored story fragments, faction state, and deterministic seeds.",
       "expected_primary_skill": {
         "id": "095",
-        "slug": "procedural-narrative-systems"
+        "slug": "095-procedural-narrative-systems"
       },
       "confusing_neighbor_ids": [
         "053",
@@ -1244,7 +1244,7 @@
       "prompt": "Create fictional hunger, warmth, rest, and shelter gameplay variables with bounded decay and recoverable thresholds.",
       "expected_primary_skill": {
         "id": "096",
-        "slug": "survival-and-needs-simulation"
+        "slug": "096-survival-and-needs-simulation"
       },
       "confusing_neighbor_ids": [
         "097",
@@ -1257,7 +1257,7 @@
       "prompt": "Simulate regional creature populations, migration, habitats, resource cycles, and spawn handoff to active NPCs.",
       "expected_primary_skill": {
         "id": "097",
-        "slug": "ecosystem-and-creature-simulation"
+        "slug": "097-ecosystem-and-creature-simulation"
       },
       "confusing_neighbor_ids": [
         "014",
@@ -1270,7 +1270,7 @@
       "prompt": "Review cosmetic offers and premium expansions for clear pricing, transparent entitlements, and fair core progression.",
       "expected_primary_skill": {
         "id": "098",
-        "slug": "game-monetization-design"
+        "slug": "098-game-monetization-design"
       },
       "confusing_neighbor_ids": [
         "050",
@@ -1283,7 +1283,7 @@
       "prompt": "Design versioned schemas for item and enemy definitions, stable IDs, validation, and platform configuration overrides.",
       "expected_primary_skill": {
         "id": "099",
-        "slug": "game-data-and-configuration-architecture"
+        "slug": "099-game-data-and-configuration-architecture"
       },
       "confusing_neighbor_ids": [
         "054",
@@ -1296,7 +1296,7 @@
       "prompt": "Recover my broken game repository safely, compare backups, restore dependencies, and plan an engine-version migration.",
       "expected_primary_skill": {
         "id": "100",
-        "slug": "game-project-recovery-and-migration"
+        "slug": "100-game-project-recovery-and-migration"
       },
       "confusing_neighbor_ids": [
         "082",
