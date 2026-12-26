@@ -1,0 +1,4 @@
+interface:
+  display_name: "Localization and Internationalization"
+  short_description: "Own locale-ready content architecture, translation workflows, language fallback, formatting, and RTL layout"
+  default_prompt: "Apply Localization and Internationalization to the provided game project. Inspect constraints, define the approach, and validate acceptance criteria with clear evidence."
