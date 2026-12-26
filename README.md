@@ -76,6 +76,16 @@ This repository is being built as a set of independent specialist skills for age
     ├── 048-inventory-architecture/
     ├── 049-crafting-and-recipe-systems/
     ├── 050-in-game-economy-simulation/
+    ├── 051-trading-and-ownership-systems/
+    ├── 052-quest-and-objective-frameworks/
+    ├── 053-dialogue-and-conversation-systems/
+    ├── 054-save-and-load-architecture/
+    ├── 055-loot-and-reward-distribution/
+    ├── 056-progression-and-skill-trees/
+    ├── 057-tutorial-and-onboarding-design/
+    ├── 058-multiplayer-networking-architecture/
+    ├── 059-state-replication-and-synchronization/
+    ├── 060-multiplayer-prediction-and-reconciliation/
     └── ... (remaining planned specialists)
 ```
 
@@ -103,11 +113,11 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author 50 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–050.
-- [x] Apply the current required section structure to newly authored IDs 011–050.
+- [x] Author 60 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–060.
+- [x] Apply the current required section structure to newly authored IDs 011–060.
 - [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
-- [ ] Author and review the remaining 50 specialist skills.
+- [ ] Author and review the remaining 40 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
