@@ -115,7 +115,7 @@ The system must reject stale updates and re-evaluate when prerequisites or objec
 - Unity: [AI Navigation](https://docs.unity3d.com/Manual/com.unity.ai.navigation.html) — movement infrastructure after objective selection.
 - Roblox: [Attributes](https://create.roblox.com/docs/scripting/attributes) — lightweight replicated state/read models where appropriate.
 - Godot: [Resources](https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html) — data-driven objective and role definitions.
-- Unreal: [Gameplay Tags](https://dev.epicgames.com/documentation/en-us/unreal-engine/ gameplay-tags-in-unreal-engine) — tag-based capability and eligibility modeling; confirm current official URL/version.
+- Unreal: [Gameplay Tags](https://dev.epicgames.com/documentation/unreal-engine/using-gameplay-tags-in-unreal-engine?lang=en-US) — tag-based capability and eligibility modeling; confirm current official URL/version.
 - Three.js: [Object3D](https://threejs.org/docs/#api/en/core/Object3D) — presentation transforms only; team decisions belong in application logic.
 
 ## Related skills
