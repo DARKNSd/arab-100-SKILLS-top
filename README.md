@@ -25,8 +25,12 @@ This repository is being built as a set of independent specialist skills for age
 │   └── SKILL_TEMPLATE.md
 ├── catalog/
 │   └── 100-skills-index.md
+├── evaluations/
+│   ├── skill-routing-cases.json
+│   └── README.md
 ├── scripts/
 │   ├── validate_skills.py
+│   ├── validate_routing_cases.py
 │   └── README.md
 └── skills/
     ├── 001-game-engine-architecture/
@@ -162,6 +166,18 @@ python scripts/validate_skills.py
 
 The same script is configured in GitHub Actions for relevant pushes and pull requests. It checks skill folders, frontmatter names, required headings, discovery metadata, line limits, and cross-references in the catalog, router, and README. It does not execute or benchmark any game engine and does not measure semantic routing quality.
 
+## Skill-routing evaluation
+
+The repository includes 100 golden routing prompts, one for each skill, with the expected primary skill and nearby confusion candidates. See [the evaluation guide](evaluations/README.md) and [the 100-case dataset](evaluations/skill-routing-cases.json).
+
+Validate dataset structure with:
+
+~~~bash
+python scripts/validate_routing_cases.py
+~~~
+
+The dataset has not yet been run against a target agent. Its expected routes are test fixtures, not measured accuracy.
+
 ## Project status
 
 - [x] Repository initialized.
@@ -173,7 +189,9 @@ The same script is configured in GitHub Actions for relevant pushes and pull req
 - [x] Normalize legacy heading labels in IDs 001–010 to the current template.
 - [x] Author and complete the first-pass structural review of all 100 specialist skills.
 - [x] Add a dependency-free static validator and GitHub Actions workflow for repository structure.
-- [ ] Add agent trigger/outcome evaluations for semantic skill selection and task results.
+- [x] Author 100 golden routing prompts with expected primary skills and confusion candidates.
+- [x] Add static validation for the routing evaluation dataset and include it in GitHub Actions.
+- [ ] Run semantic routing/outcome evaluations against the target agent and record measured accuracy.
 
 ## Language
 
