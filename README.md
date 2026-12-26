@@ -191,6 +191,7 @@ The dataset has not yet been run against a target agent. Its expected routes are
 - [x] Add a dependency-free static validator and GitHub Actions workflow for repository structure.
 - [x] Author 100 golden routing prompts with expected primary skills and confusion candidates.
 - [x] Add static validation for the routing evaluation dataset and include it in GitHub Actions.
+- [x] Run the same routing-fixture validation on both pushes and pull requests.
 - [ ] Run semantic routing/outcome evaluations against the target agent and record measured accuracy.
 
 ## Language
