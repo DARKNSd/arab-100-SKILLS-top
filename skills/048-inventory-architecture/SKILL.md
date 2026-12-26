@@ -1,5 +1,5 @@
 ---
-name: inventory-architecture
+name: 048-inventory-architecture
 description: >
   Designs game item identity and inventory state: item definitions, instances,
   stacks, slots, containers, equipment, transfers, capacity, and operation results.
