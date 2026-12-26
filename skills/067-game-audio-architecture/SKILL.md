@@ -13,6 +13,8 @@ Create a scalable audio runtime that routes sound events predictably, manages vo
 - Design sound-event APIs and audio ownership/lifecycle.
 - Manage voice limits, priority stealing, streaming, pooling, and asynchronous loading.
 - Integrate music, dialogue, ambience, UI, and spatial audio.
+### Not for
+
 Do not use this skill for interactive music composition, detailed acoustic propagation, or footsteps alone.
 
 ## Required inputs
