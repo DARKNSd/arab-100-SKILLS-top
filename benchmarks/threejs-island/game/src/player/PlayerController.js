@@ -50,12 +50,12 @@ export class PlayerController {
   bindInput() {
     this.onKeyDown = (event) => {
       if (["KeyW", "KeyA", "KeyS", "KeyD", "Space", "ShiftLeft", "ShiftRight"].includes(event.code)) event.preventDefault();
-      this.keys.add(event.code);
+      if (this.inputEnabled) this.keys.add(event.code);
     };
     this.onKeyUp = (event) => this.keys.delete(event.code);
     this.onBlur = () => this.keys.clear();
     this.onMouseMove = (event) => {
-      if (document.pointerLockElement === this.domElement) {
+      if (this.inputEnabled && document.pointerLockElement === this.domElement) {
         this.yaw -= event.movementX * 0.0024;
         this.pitch = THREE.MathUtils.clamp(this.pitch + event.movementY * 0.0018, 0.12, 0.95);
       }
@@ -66,11 +66,11 @@ export class PlayerController {
       }
     };
     this.onTouchStart = (event) => {
-      if (event.pointerType !== "touch") return;
+      if (!this.inputEnabled || event.pointerType !== "touch") return;
       this.touchLook = { id: event.pointerId, x: event.clientX, y: event.clientY };
     };
     this.onTouchMove = (event) => {
-      if (!this.touchLook || event.pointerId !== this.touchLook.id) return;
+      if (!this.inputEnabled || !this.touchLook || event.pointerId !== this.touchLook.id) return;
       const dx = event.clientX - this.touchLook.x;
       const dy = event.clientY - this.touchLook.y;
       this.touchLook.x = event.clientX;
@@ -105,7 +105,7 @@ export class PlayerController {
   }
 
   jump() {
-    if (!this.grounded) return false;
+    if (!this.inputEnabled || !this.grounded) return false;
     this.velocityY = this.jumpSpeed;
     this.grounded = false;
     return true;
