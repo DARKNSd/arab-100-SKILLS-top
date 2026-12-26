@@ -135,7 +135,7 @@ This is a sample manifest, not an engine serialization format.
 
 - [Roblox Studio Importer](https://create.roblox.com/docs/studio/importer) — preview, format support, rig/geometry settings, and asset import flow.
 - [Godot 4.5 import configuration](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.html) — import dock and non-destructive scene configuration.
-- [Godot available 3D formats](https://docs.godotengine.org/en/latest/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) — glTF and other formats with limitations.
+- [Godot available 3D formats](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) — glTF and other formats with limitations.
 - [Unity asset importing](https://docs.unity3d.com/6000.0/Documentation/Manual/ImportingAssets.html) — general import workflow; use the model-specific manual section for detailed options.
 - [Unreal Engine static mesh FBX import](https://dev.epicgames.com/documentation/en-us/unreal-engine/importing-static-meshes-using-fbx-in-unreal-engine) — static mesh import options.
 - [Three.js GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html) — loading glTF/GLB content.
