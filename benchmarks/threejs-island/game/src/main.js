@@ -100,6 +100,8 @@ function interact() {
   if (!result.ok) return;
   node.userData.gathered = true;
   node.visible = false;
+  world.solidColliders = world.solidColliders.filter((collider) => collider.id !== id);
+  player.solidColliders = world.solidColliders;
   state.save();
   ui.setState(state);
   ui.toast(`+${result.amount} ${result.resourceType}`);
