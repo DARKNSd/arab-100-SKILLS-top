@@ -1,0 +1,4 @@
+interface:
+  display_name: "Matchmaking and Session Allocation"
+  short_description: "Design skill- and latency-aware matchmaking, queue lifecycle, party constraints, region selection, allocation, and "
+  default_prompt: "Apply Matchmaking and Session Allocation to the provided game project. Inspect constraints, define the design, implement a reviewable plan, and validate the stated acceptance criteria."
