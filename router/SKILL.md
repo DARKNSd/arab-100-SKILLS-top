@@ -81,6 +81,17 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Choose baked/realtime GI, lightmaps, probes, and dynamic indirect-light strategy | `039-global-illumination` | Indirect light transport, not direct lighting or shadow filtering |
 | Build particle effects, bursts, trails, sub-emitters, pooling, LOD, and VFX budgets | `040-particle-and-vfx-systems` | Event-driven visual effects, not fluid simulation or audio systems |
 
+| Design gameplay follow/orbit cameras, framing, collision, shot composition, and cutscene handoff | `041-cinematic-camera-systems` | Camera pose and shot orchestration, not post-processing or character locomotion |
+| Tune bloom, depth of field, color grading, display transform order, and screen-space image effects | `042-post-processing-and-color-pipeline` | Final image treatment, not exposure ownership or render-pass architecture |
+| Import and validate external models, transforms, hierarchy, materials, collisions, LODs, and reimport | `043-3d-asset-integration` | Engine-side asset handoff, not source mesh or texture creation |
+| Create game-ready meshes, topology, modular geometry, pivots, and geometric LODs | `044-3d-modeling-pipeline` | Source geometry creation, not texture maps or engine import configuration |
+| Author UV layouts, PBR texture sets, baking, channel packing, and texture budgets | `045-texture-and-surface-authoring` | Surface image data, not topology or custom shader logic |
+| Prepare skeleton hierarchy, skin weights, bind pose, deformation, and retarget profiles | `046-character-rigging-pipeline` | Source rig/skin preparation, not runtime IK or animation-state logic |
+| Build HUDs, menus, responsive layouts, focus navigation, and accessible UI states | `047-ui-and-hud-engineering` | UI presentation, not inventory/economy domain state |
+| Design item definitions, instances, stacks, containers, equipment, and atomic transfers | `048-inventory-architecture` | Item storage/operations, not recipes, UI, or economy tuning |
+| Build recipe definitions, ingredient allocation, stations, queues, and crafting transactions | `049-crafting-and-recipe-systems` | Recipe execution, not inventory internals or price balancing |
+| Model currency sources/sinks, progression costs, price curves, and economy telemetry | `050-in-game-economy-simulation` | Economy rules/balance, not trading infrastructure or inventory storage |
+
 ## Selection rules
 
 - Prefer one precise skill over a large bundle.
