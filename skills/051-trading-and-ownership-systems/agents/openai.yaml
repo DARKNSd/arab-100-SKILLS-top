@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trading and Ownership Systems"
+  short_description: "Secure player exchanges, ownership and transaction integrity"
+  default_prompt: "Use $051-trading-and-ownership-systems to design or debug player-to-player item exchanges, ownership transfer, escrow and transaction safety."
