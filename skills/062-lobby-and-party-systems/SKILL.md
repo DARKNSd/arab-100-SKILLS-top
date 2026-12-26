@@ -16,6 +16,8 @@ Create a predictable pre-game social and coordination layer that keeps party mem
 - Support parties that queue together or move between sessions.
 - Handle host departure, leader changes, reconnect, and invitations while a match is starting.
 
+### Not for
+
 Do not use this skill for rating-based candidate selection (061), persistent world simulation (064), or live combat replication (059).
 
 ## Required inputs
