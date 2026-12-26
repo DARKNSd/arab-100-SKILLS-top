@@ -102,7 +102,7 @@ This skill owns the **durable boundary between runtime state and stored data**, 
 ### Engine integration
 
 - **Unity:** choose a project serialization format and storage abstraction. Unity serialization rules differ from general .NET serializers; explicitly test polymorphism, dictionaries, and asset references.
-- **Roblox Studio:** DataStoreService provides persistent cross-session data. Use UpdateAsync for updates that must account for concurrent servers, protect calls with error handling, and never use live production data for casual Studio tests.
+- **Roblox Studio:** DataStoreService provides persistent cross-session data. Use UpdateAsync for updates that must account for concurrent servers, protect calls with error handling, and keep its transform callback non-yielding. Studio can access the same stores as a live experience when API access is enabled, so isolate test data and never use production keys for casual testing.
 - **Godot:** FileAccess and JSON or binary serialization can implement local saves. Validate input before restoring nodes/resources and keep a schema version in the payload.
 - **Unreal Engine:** USaveGame classes and slot APIs provide a structured save workflow; use asynchronous save/load for larger operations where appropriate.
 - **Three.js:** browser persistence may use IndexedDB or a server API depending on data size and account ownership. Treat browser storage as untrusted and not guaranteed durable; authoritative cloud progress belongs on the server.
