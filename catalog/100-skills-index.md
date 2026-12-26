@@ -46,16 +46,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 038 | Shadow Systems | Own shadow coverage, cascades, bias, filtering, caching, and per-light budgets. | Authored · structural checks passed |
 | 039 | Global Illumination | Choose and validate baked/realtime indirect-light methods, probes, and lightmaps. | Authored · structural checks passed |
 | 040 | Particle and VFX Systems | Build event-driven particle effects, trails, pooling, LOD, and effect budgets. | Authored · structural checks passed |
-| 041 | Cinematic Camera Systems | Create gameplay cameras, camera transitions, cutscenes, and shot composition. | Planned |
-| 042 | Post-Processing and Color Pipeline | Manage tone mapping, color grading, screen effects, and visual consistency. | Planned |
-| 043 | 3D Asset Integration | Import, validate, organize, and configure external 3D assets in game projects. | Planned |
-| 044 | 3D Modeling Pipeline | Define game-ready modeling standards, topology budgets, and export workflows. | Planned |
-| 045 | Texture and Surface Authoring | Create texture sets, UV requirements, surface detail, and texture validation. | Planned |
-| 046 | Character Rigging Pipeline | Prepare skeletons, skin weights, naming, and animation-ready character rigs. | Planned |
-| 047 | UI and HUD Engineering | Build responsive interfaces, HUDs, menus, navigation, and UI state flow. | Planned |
-| 048 | Inventory Architecture | Design item identity, stacking, equipment slots, capacity, and inventory persistence. | Planned |
-| 049 | Crafting and Recipe Systems | Implement recipes, stations, ingredient validation, and crafting progression. | Planned |
-| 050 | In-Game Economy Simulation | Model currencies, sinks, sources, prices, and economic balance. | Planned |
+| 041 | Cinematic Camera Systems | Own camera pose, framing, follow/orbit behavior, collision, shot design, and gameplay/cinematic handoff. | Authored · structural checks passed |
+| 042 | Post-Processing and Color Pipeline | Own post-render effects, grading, display transform order, UI composition stage, and image-pipeline validation. | Authored · structural checks passed |
+| 043 | 3D Asset Integration | Validate imported source assets, transforms, hierarchy, materials, collisions, LODs, dependencies, and reimport safety. | Authored · structural checks passed |
+| 044 | 3D Modeling Pipeline | Own source geometry, silhouette, topology hygiene, modular mesh construction, pivots, and geometric LOD planning. | Authored · structural checks passed |
+| 045 | Texture and Surface Authoring | Own UV-to-texture consistency, texel density, PBR map creation, baking, channel packing, and texture quality. | Authored · structural checks passed |
+| 046 | Character Rigging Pipeline | Prepare skeleton hierarchies, rest/bind poses, skin weights, deformation, attachments, and retarget profiles. | Authored · structural checks passed |
+| 047 | UI and HUD Engineering | Own player-facing screens, HUD layout, responsive navigation, input/focus behavior, and presentation states. | Authored · structural checks passed |
+| 048 | Inventory Architecture | Own item definitions/instances, stacks, containers, slots, equipment constraints, and atomic inventory operations. | Authored · structural checks passed |
+| 049 | Crafting and Recipe Systems | Own recipe schemas, ingredient allocation, station constraints, crafting queues, and input/output transactions. | Authored · structural checks passed |
+| 050 | In-Game Economy Simulation | Own game currencies, reward sources, spending sinks, progression prices, flow analysis, and balance telemetry. | Authored · structural checks passed |
 | 051 | Trading and Ownership Systems | Implement player-to-player exchanges, item ownership, and transaction integrity. | Planned |
 | 052 | Quest and Objective Frameworks | Build quest definitions, objective graphs, progress tracking, and rewards. | Planned |
 | 053 | Dialogue and Conversation Systems | Create branching dialogue, conversation state, localization hooks, and interaction flow. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–040 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–040 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 041–100 remain planned.
+IDs 001–050 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–050 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 051–100 remain planned.
