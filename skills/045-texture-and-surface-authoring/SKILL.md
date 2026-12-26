@@ -1,5 +1,5 @@
 ---
-name: texture-and-surface-authoring
+name: 045-texture-and-surface-authoring
 description: >
   Creates and validates game-asset surface data: UV layouts, texture sets, PBR maps,
   texel density, baking, channel packing, texture formats, and material assignment
