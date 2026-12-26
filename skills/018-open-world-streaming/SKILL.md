@@ -73,6 +73,10 @@ Do not use a boolean such as isLoaded to represent queued, loading, active, fail
 - Define how a player entering an unloaded region is handled: prefetch gate, loading transition, temporary movement clamp, or server-side wait.
 - Ensure two players crossing region boundaries cannot create duplicate owners or lose an entity during transfer.
 
+## Technical guidance
+
+Make region residency an explicit lifecycle with request priority, ownership, cancellation, and unload safety. Keep spatial region streaming separate from startup/asset bundle loading; stale asynchronous results must never resurrect an unloaded region.
+
 ## Engine integration
 
 - **Unity:** inspect additive scene loading, Addressables, asset dependencies, and the exact version's scene/asset lifecycle. Avoid synchronous load/instantiate spikes.
@@ -81,7 +85,12 @@ Do not use a boolean such as isLoaded to represent queued, loading, active, fail
 - **Unreal Engine:** inspect World Partition, Data Layers, streaming sources, and server/client configuration for the pinned version. Validate actor ownership and dedicated-server behavior.
 - **Three.js/web:** implement region manifests, fetch/cache policy, cancellation, worker decode, and GPU resource disposal. Ensure aborted or stale fetches cannot attach outdated objects.
 
-## Validation and acceptance
+## Examples
+
+- Fast travel cancels irrelevant region requests, loads the destination dependencies, and activates gameplay only when required region data is ready.
+- Two nearby players maintain separate relevance priorities while shared region data has one residency owner.
+
+## Validation
 
 - Critical regions are ready before the player reaches them at maximum expected speed.
 - Streaming does not block the main thread beyond the declared frame budget.
