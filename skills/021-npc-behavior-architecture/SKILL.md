@@ -74,6 +74,10 @@ Each action/task should define preconditions, postconditions, start/update/succe
 
 Blackboard data must not become a second authority for health, inventory, quest progress, or world ownership. Read authoritative facts through their owning system.
 
+## Technical guidance
+
+Keep perception, memory, decision selection, action execution, and lifecycle ownership explicit. Separate reusable NPC architecture from role-specific enemy, boss, and companion behavior; define interruption and stale-target handling.
+
 ## Engine integration
 
 - **Unity:** inspect the project's AI package and script lifecycle. AI Navigation supplies navigation infrastructure, not a complete behavior framework; keep decisions separate from NavMeshAgent.
@@ -82,7 +86,12 @@ Blackboard data must not become a second authority for health, inventory, quest 
 - **Unreal Engine:** Behavior Trees and Blackboards are established options; inspect AI Controller, Perception, framework ownership, and task cancellation semantics for the pinned release.
 - **Three.js/web:** Three.js supplies rendering and animation primitives rather than a full NPC behavior framework. Implement decisions in application modules, independent of Object3D presentation.
 
-## Validation and acceptance
+## Examples
+
+- A civilian NPC evaluates a schedule and a nearby event through the same decision interface, while role-specific priorities remain data-driven.
+- A despawned target invalidates a pending action and returns the NPC to a safe decision state.
+
+## Validation
 
 - Every mutable decision fact has one owner and a documented lifetime.
 - Perception observations expire or invalidate when their source/target is no longer valid.
