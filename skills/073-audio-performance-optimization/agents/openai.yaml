@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audio Performance Optimization"
+  short_description: "Measure and reduce runtime audio CPU, voice, decode, streaming, memory, and latency costs under representative"
+  default_prompt: "Apply Audio Performance Optimization to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
