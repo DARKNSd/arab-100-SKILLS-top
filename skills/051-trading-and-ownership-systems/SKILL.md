@@ -1,5 +1,5 @@
 ---
-name: trading-and-ownership-systems
+name: 051-trading-and-ownership-systems
 description: >
   Designs player-to-player exchange and ownership transfer: offers, trade sessions,
   item reservation, escrow, confirmation, commit, cancellation, audit history, and
