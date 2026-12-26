@@ -1,0 +1,4 @@
+interface:
+  display_name: "CPU Performance Optimization"
+  short_description: "Profile and reduce CPU time in game simulation, scripts, jobs, animation, physics, and synchronization through"
+  default_prompt: "Apply CPU Performance Optimization to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
