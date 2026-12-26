@@ -86,16 +86,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 078 | Memory and Resource Optimization | Budget allocations, diagnose leaks, bound caches, and manage CPU/GPU resource lifetimes and residency. | Authored · structural checks passed |
 | 079 | Mobile Game Optimization | Optimize device-tier performance, thermal behavior, battery, frame pacing, touch, and mobile lifecycle. | Authored · structural checks passed |
 | 080 | Loading and Asset Streaming Optimization | Optimize startup, dependency-aware asynchronous loading, prefetch, cancellation, transitions, and unload. | Authored · structural checks passed |
-| 081 | Automated Gameplay Testing | Build repeatable gameplay tests, test fixtures, and deterministic scenarios. | Planned |
-| 082 | Debugging and Root-Cause Analysis | Reproduce faults, isolate causes, and produce evidence-backed fixes. | Planned |
-| 083 | Regression and Compatibility Testing | Protect existing behavior across versions, devices, and supported configurations. | Planned |
-| 084 | Build and Release Engineering | Automate builds, versioning, packaging, signing workflows, and release validation. | Planned |
-| 085 | Cross-Platform Porting | Adapt game systems and content to platform-specific capabilities and constraints. | Planned |
-| 086 | Editor and Developer Tooling | Build custom editor utilities that make content and development workflows safer and faster. | Planned |
-| 087 | Visual Scripting and Node Graphs | Design reusable visual scripts, graph conventions, and graph debugging practices. | Planned |
-| 088 | Asset Pipeline Automation | Automate import rules, validation, naming, conversion, and content processing. | Planned |
-| 089 | Modding and User-Generated Content | Design extensible content formats, mod boundaries, and user-content validation. | Planned |
-| 090 | Plugin and Extension Architecture | Build modular plugin APIs, lifecycle hooks, compatibility rules, and extension points. | Planned |
+| 081 | Automated Gameplay Testing | Build repeatable gameplay tests, test fixtures, and deterministic scenarios. | Authored · structural checks passed |
+| 082 | Debugging and Root-Cause Analysis | Reproduce faults, isolate causes, and produce evidence-backed fixes. | Authored · structural checks passed |
+| 083 | Regression and Compatibility Testing | Protect existing behavior across versions, devices, and supported configurations. | Authored · structural checks passed |
+| 084 | Build and Release Engineering | Automate builds, versioning, packaging, signing workflows, and release validation. | Authored · structural checks passed |
+| 085 | Cross-Platform Porting | Adapt game systems and content to platform-specific capabilities and constraints. | Authored · structural checks passed |
+| 086 | Editor and Developer Tooling | Build custom editor utilities that make content and development workflows safer and faster. | Authored · structural checks passed |
+| 087 | Visual Scripting and Node Graphs | Design reusable visual scripts, graph conventions, and graph debugging practices. | Authored · structural checks passed |
+| 088 | Asset Pipeline Automation | Automate import rules, validation, naming, conversion, and content processing. | Authored · structural checks passed |
+| 089 | Modding and User-Generated Content | Design extensible content formats, mod boundaries, and user-content validation. | Authored · structural checks passed |
+| 090 | Plugin and Extension Architecture | Build modular plugin APIs, lifecycle hooks, compatibility rules, and extension points. | Authored · structural checks passed |
 | 091 | Localization and Internationalization | Prepare text, UI, fonts, layouts, and content for multiple languages and regions. | Planned |
 | 092 | Game Analytics and Telemetry | Define privacy-aware events, funnels, retention measurements, and telemetry validation. | Planned |
 | 093 | Game Production and Task Planning | Break game goals into milestones, dependencies, risks, and reviewable deliverables. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–080 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–080 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 081–100 remain planned.
+IDs 001–090 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–090 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 091–100 remain planned.
