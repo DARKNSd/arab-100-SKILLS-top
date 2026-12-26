@@ -10,11 +10,15 @@ description: >
 
 # Cloth and Soft-Body Simulation
 
+## Outcome
+
 Create deformable objects that remain visually stable and affordable. Choose between engine-provided cloth, soft-body simulation, a constraint-based approximation, and authored deformation according to the object's purpose and performance budget.
 
 ## When to use
 
 Use for character clothing, flags, capes, banners, flexible props, soft toys, rubber-like surfaces, and deformable meshes.
+
+### Not for
 
 Do not own rigid-body ragdolls, general joint/rope setup, water/fluid simulation, or procedural character animation. A rope used as a simple mechanical connection may belong to physics interactions; a deformable rope with distributed bending and collision belongs here.
 
@@ -66,6 +70,15 @@ Prioritize simple body proxies and well-defined thickness. Cloth collision, self
 - **Godot:** inspect SoftBody3D support and the project's selected 3D physics backend. Solver quality and performance can differ by backend and project settings.
 - **Unreal Engine:** inspect the installed Chaos Cloth workflow and clothing asset pipeline. Validate simulation, collision, and skinning in the target engine version.
 - **Three.js/web:** Three.js does not provide a full cloth solver by itself. Choose a physics library or implement a bounded vertex/constraint approximation; keep simulation buffers and render geometry updates separate.
+
+## Technical guidance
+
+Select solver fidelity from camera distance and gameplay importance. Validate mesh topology and anchor transforms before increasing solver iterations; add collision classes incrementally, keep one system responsible for vertex updates, and define reset behavior for teleports and respawns.
+
+## Examples
+
+- A character cape uses stable shoulder anchors, a bounded near-camera simulation, and a cheaper distant motion fallback.
+- A flag uses a small constraint grid and approximate wind response instead of creating a high-cost solver for every vertex.
 
 ## Validation
 
