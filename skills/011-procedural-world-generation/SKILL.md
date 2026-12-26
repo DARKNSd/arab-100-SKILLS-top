@@ -72,6 +72,10 @@ This is pseudocode, not an engine API. Do not share one mutable random stream ac
 
 Never make generated scene nodes or meshes the only representation of the world plan. Logical data should be inspectable and, where required, serializable.
 
+## Technical guidance
+
+Use deterministic seeds and explicit generation stages; separate macro layout from terrain, biome, cave, settlement, and interior specialists. Validate constraints after each stage, bound retries, and log rejected candidates so a failed seed can be reproduced.
+
 ## Engine integration
 
 - **Unity:** inspect the project's scene/prefab workflow, ScriptableObject configuration, and exact version. Keep generation data in plain serializable structures where practical; instantiate scene content after validation.
@@ -80,7 +84,12 @@ Never make generated scene nodes or meshes the only representation of the world 
 - **Unreal Engine:** inspect World Partition, level/actor ownership, data assets, and the editor/runtime generation boundary. Do not assume editor-only procedural tools are available in packaged runtime.
 - **Three.js/web:** keep the logical plan in typed or structured application data; realize meshes/instances in bounded batches. Use workers for pure computation only when the chosen browser/runtime architecture supports them.
 
-## Validation and acceptance
+## Examples
+
+- A seed generates the same island/region graph and stable IDs on repeated runs.
+- A settlement placement stage rejects a candidate that violates a required coast or slope constraint, records the reason, and requests a bounded alternative.
+
+## Validation
 
 - Same seed + same algorithm/parameter version produces the same canonical logical plan.
 - Different seeds produce meaningful variation without violating invariants.
