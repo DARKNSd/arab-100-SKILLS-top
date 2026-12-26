@@ -80,7 +80,9 @@ This skill owns selection and orchestration of authored animation states, not cr
 - **Unreal Engine:** Animation Blueprints provide state machines, transitions, blend spaces, and layered graphs. Keep expensive gameplay decisions outside repeated pose evaluation.
 - **Three.js:** AnimationMixer and clip actions provide playback/blending primitives, not a complete gameplay graph. Build an explicit controller and own action cleanup.
 
-### Example: explicit transition contract
+## Examples
+
+### Explicit transition contract
 
 Illustrative pseudocode, not an engine API:
 
