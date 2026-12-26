@@ -70,6 +70,17 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Build pose databases, trajectory features, candidate scoring, and motion matching | `029-motion-matching-systems` | Animation search and selection pipeline |
 | Build facial rig mappings, expressions, gaze, visemes, and audio-synced lip motion | `030-facial-animation-and-expression` | Facial performance only, not dialogue content |
 
+| Design animation states, transitions, blend layers, action interruption, and graph debugging | `031-animation-state-machine-design` | Authored-animation orchestration, not procedural pose generation |
+| Solve limb reach, foot/hand contact, pole direction, and joint constraints | `032-inverse-kinematics` | Skeletal chain solving, not full procedural animation or ragdoll physics |
+| Design render-pass order, camera composition, render targets, and GPU resource lifetimes | `033-rendering-architecture` | Rendering pipeline structure, not shader logic or lighting art direction |
+| Tune direct scene illumination, environment contribution, exposure, and adaptation | `034-lighting-and-exposure` | Lighting and camera exposure, not GI algorithms or shadow maps |
+| Author custom shader logic, material parameters, coordinate transforms, and render states | `035-shader-and-material-programming` | Shader/material implementation, not render-pass scheduling |
+| Render water surfaces, waves, reflections, refraction, depth tint, and shoreline foam | `036-water-rendering` | Water surface appearance, not fluid dynamics or buoyancy |
+| Render volumetric fog, clouds, smoke, light shafts, and participating media | `037-volumetric-rendering` | Volume rendering, not weather simulation or ordinary depth fog |
+| Fix shadow acne, peter-panning, cascade seams, filtering, and shadow cost | `038-shadow-systems` | Shadow-map coverage/quality, not indirect illumination |
+| Choose baked/realtime GI, lightmaps, probes, and dynamic indirect-light strategy | `039-global-illumination` | Indirect light transport, not direct lighting or shadow filtering |
+| Build particle effects, bursts, trails, sub-emitters, pooling, LOD, and VFX budgets | `040-particle-and-vfx-systems` | Event-driven visual effects, not fluid simulation or audio systems |
+
 ## Selection rules
 
 - Prefer one precise skill over a large bundle.
