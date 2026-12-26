@@ -1,5 +1,5 @@
 ---
-name: 3d-modeling-pipeline
+name: 044-3d-modeling-pipeline
 description: >
   Defines and reviews game-ready mesh construction: silhouette, topology, polygon
   density, modular pieces, pivots, mesh naming, geometric LOD strategy, and export
