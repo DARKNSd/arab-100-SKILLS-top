@@ -92,6 +92,17 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Build recipe definitions, ingredient allocation, stations, queues, and crafting transactions | `049-crafting-and-recipe-systems` | Recipe execution, not inventory internals or price balancing |
 | Model currency sources/sinks, progression costs, price curves, and economy telemetry | `050-in-game-economy-simulation` | Economy rules/balance, not trading infrastructure or inventory storage |
 
+| Secure player exchanges, item reservations, mutual confirmation, and atomic ownership transfer | `051-trading-and-ownership-systems` | Exchange transactions and ownership transfer, not inventory storage or price balance |
+| Design quest graphs, prerequisite rules, objective progress, completion, and failure states | `052-quest-and-objective-frameworks` | Quest progression logic, not dialogue content or reward selection |
+| Build branching conversations, conditional choices, speaker sessions, localization, and interruption handling | `053-dialogue-and-conversation-systems` | Conversation flow/content, not quest objectives or generic UI framework |
+| Design save schemas, snapshots, asynchronous writes, migrations, and corruption recovery | `054-save-and-load-architecture` | Durable cross-session persistence, not live network replication |
+| Design gameplay-earned reward tables, eligibility, drop rules, duplicate handling, and grant integrity | `055-loot-and-reward-distribution` | Reward selection/grants, not recipes or economy price balance |
+| Build XP/level curves, unlock graphs, skill nodes, upgrade ranks, and respec rules | `056-progression-and-skill-trees` | Player advancement, not economy or quest logic |
+| Teach controls/mechanics through contextual hints, practice flows, skip/replay, and measurable onboarding | `057-tutorial-and-onboarding-design` | Learning flow, not quest or dialogue ownership |
+| Design client/server topology, authority, transport, session lifecycle, and message contracts | `058-multiplayer-networking-architecture` | Network foundation, not replication algorithms or prediction |
+| Replicate authoritative entities using snapshots/deltas, relevancy, lifecycle, and baselines | `059-state-replication-and-synchronization` | State distribution/convergence, not transport setup or prediction |
+| Implement client prediction, input histories, server corrections, replay, and remote interpolation | `060-multiplayer-prediction-and-reconciliation` | Latency-hiding simulation, not topology or general replication architecture |
+
 ## Selection rules
 
 - Prefer one precise skill over a large bundle.
