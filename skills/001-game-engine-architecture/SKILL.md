@@ -13,6 +13,8 @@ description: >
 
 # Game Engine Architecture
 
+## Outcome
+
 Design a maintainable game architecture that fits the actual project, team size, engine, and delivery constraints. Produce a readable architecture map and a sequence of safe changes; do not impose an enterprise framework on a small game.
 
 ## When to use
@@ -22,6 +24,8 @@ Use this skill when:
 - Untangling circular dependencies, global state, oversized managers, or unclear ownership.
 - Choosing boundaries between gameplay logic, engine objects, content data, presentation, persistence, and online services.
 - Reviewing a proposed refactor that affects multiple systems.
+
+### Not for
 
 Do not use it to own a single feature's rules or implementation; hand that to the relevant gameplay specialist. Do not redesign networking, rendering, saves, or another specialist domain from scratch; define the boundary and bring in that owner.
 
@@ -55,7 +59,7 @@ If the project is unavailable, label the result as a proposed architecture rathe
 9. **Plan a vertical migration.** Refactor one end-to-end path at a time. Keep old and new paths from mutating the same state concurrently. Add compatibility adapters only when they have a removal condition.
 10. **Verify.** Run the smallest relevant tests, editor validation, and build. Search for forbidden dependency directions and duplicate state owners. Report exactly which checks ran and which need a human/editor/device.
 
-## Design rules
+## Technical notes and design rules
 
 ### State ownership
 
@@ -95,7 +99,11 @@ Use the project's idioms instead of forcing one architecture onto every engine:
 
 These are inspection prompts, not mandatory architectures. Validate the chosen APIs against the project's pinned engine version.
 
-## Example: architecture decision record
+## Technical guidance
+
+Keep state ownership explicit, preserve dependency direction, and match each subsystem to the engine's actual lifecycle. Use architecture diagrams and ADRs to explain decisions, then validate one real vertical slice against the code and build.
+
+## Examples
 
 ```markdown
 # ADR-004: Authoritative ownership of door state
