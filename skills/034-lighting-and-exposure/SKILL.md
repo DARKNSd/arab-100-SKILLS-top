@@ -1,5 +1,5 @@
 ---
-name: lighting-and-exposure
+name: 034-lighting-and-exposure
 description: >
   Designs scene illumination, light placement, environment contribution, exposure,
   adaptation, and display-referred consistency. Use when scenes look washed out,
