@@ -71,6 +71,10 @@ A location may have one dominant biome plus normalized secondary weights for a t
 - Ensure rare content has a world-level budget or deterministic cap if rarity matters to progression.
 - Treat player modifications (burned forest, drained wetland) as world-state overlays, not mutations to the base biome definition.
 
+## Technical guidance
+
+Define biome identity through a validated data profile and a placement/suitability model. Use gradual transition zones where appropriate, keep resource and vegetation rules consistent with climate inputs, and hand population dynamics to the ecosystem specialist.
+
 ## Engine integration
 
 - **Unity:** use the project's data-asset pattern (for example, ScriptableObjects) for biome definitions; keep sampling and placement rules independent of scene objects.
@@ -79,7 +83,12 @@ A location may have one dominant biome plus normalized secondary weights for a t
 - **Unreal Engine:** inspect PCG, Landscape layers, data assets, and World Partition integration for the pinned version. Keep biome tags/data separate from generated actor counts.
 - **Three.js/web:** represent biome masks and profiles as data textures, arrays, or region metadata according to scale; don't require per-frame expensive classification of static terrain.
 
-## Validation and acceptance
+## Examples
+
+- A high-altitude region blends from forest to alpine profiles across an ecotone instead of changing abruptly at a single tile.
+- A resource placement validator rejects combinations that violate the biome's authored suitability rules.
+
+## Validation
 
 - Every biome has a distinctive, documented visual and gameplay identity.
 - Climate samples classify deterministically and tie-break consistently.
