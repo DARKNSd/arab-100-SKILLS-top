@@ -1,5 +1,5 @@
 ---
-name: rendering-architecture
+name: 033-rendering-architecture
 description: >
   Designs a game's rendering pipeline: frame stages, render-pass dependencies,
   camera composition, render-target ownership, resource lifetimes, synchronization,
