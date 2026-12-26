@@ -1,5 +1,5 @@
 ---
-name: progression-and-skill-trees
+name: 056-progression-and-skill-trees
 description: >
   Designs long-term player progression: experience sources, level curves, unlock
   graphs, skill nodes, prerequisites, upgrade costs, caps, respec rules, and
