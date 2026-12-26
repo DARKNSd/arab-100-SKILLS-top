@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tactical Decision Systems"
+  short_description: "Coordinate game agents around objectives and roles"
+  default_prompt: "Use $026-tactical-decision-systems to design or debug abstract team and objective decisions in a game."
