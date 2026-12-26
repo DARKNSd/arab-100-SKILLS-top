@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crafting and Recipe Systems"
+  short_description: "Implement recipes, stations, queues and ingredient validation"
+  default_prompt: "Use $049-crafting-and-recipe-systems to design or debug recipes, crafting stations, ingredient checks, queues and output transactions."
