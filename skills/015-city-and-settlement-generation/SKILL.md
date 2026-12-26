@@ -79,7 +79,12 @@ Don't force a single grid over terrain that demands an organic layout. Don't use
 - **Unreal Engine:** inspect PCG, splines, landscape queries, instancing, and World Partition support; separate editor generation from packaged runtime generation.
 - **Three.js/web:** represent road/parcel graphs as logical geometry and batch repeated buildings with instancing; ensure generated collision/navigation is not inferred from decorative meshes.
 
-## Validation and acceptance
+## Examples
+
+- A village generator creates a connected main road and secondary paths before placing parcels and buildings.
+- A building placement pass rejects footprints that intersect protected roads, steep slopes, or required landmarks.
+
+## Validation
 
 - All required districts and landmarks fit inside the site boundary.
 - Road graph reaches every required service/building entrance.
