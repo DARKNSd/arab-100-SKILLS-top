@@ -1,5 +1,5 @@
 ---
-name: particle-and-vfx-systems
+name: 040-particle-and-vfx-systems
 description: >
   Builds reusable gameplay visual effects using particle emitters, GPU simulations,
   trails, sub-emitters, mesh effects, and event-driven effect orchestration. Owns
