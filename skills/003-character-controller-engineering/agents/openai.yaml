@@ -1,4 +1,0 @@
-interface:
-  display_name: "Character Controller Engineering"
-  short_description: "Build and debug reliable player locomotion"
-  default_prompt: "Use $003-character-controller-engineering to inspect and improve player movement."

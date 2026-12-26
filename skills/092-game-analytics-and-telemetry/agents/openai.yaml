@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game Analytics and Telemetry"
-  short_description: "Own privacy-aware gameplay events, product metrics, funnels, cohorts, telemetry quality, and insight validation"
-  default_prompt: "Apply Game Analytics and Telemetry to the provided game project. Inspect constraints, define the approach, and validate acceptance criteria with clear evidence."

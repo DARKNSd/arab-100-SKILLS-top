@@ -1,4 +1,0 @@
-interface:
-  display_name: "Haptics and Controller Feedback"
-  short_description: "Design configurable, platform-aware tactile feedback patterns for gameplay events, controllers, and supported "
-  default_prompt: "Apply Haptics and Controller Feedback to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

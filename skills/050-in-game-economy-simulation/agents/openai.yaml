@@ -1,4 +1,0 @@
-interface:
-  display_name: "In-Game Economy Simulation"
-  short_description: "Model currencies, sources, sinks, prices and balance"
-  default_prompt: "Use $050-in-game-economy-simulation to model or tune a game's currencies, reward flows, pricing, sinks and economic stability."

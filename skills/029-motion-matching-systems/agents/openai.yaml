@@ -1,4 +1,0 @@
-interface:
-  display_name: "Motion Matching Systems"
-  short_description: "Build searchable pose databases and runtime matching"
-  default_prompt: "Use $029-motion-matching-systems to build, tune, or debug a motion-matching pipeline."

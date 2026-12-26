@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game Engine Architecture"
-  short_description: "Design game runtime boundaries and system ownership"
-  default_prompt: "Use $001-game-engine-architecture to map or review this game's architecture."

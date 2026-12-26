@@ -1,4 +1,0 @@
-interface:
-  display_name: "3D Modeling Pipeline"
-  short_description: "Build game-ready meshes with clean topology and LOD planning"
-  default_prompt: "Use $044-3d-modeling-pipeline to plan, create or review game-ready 3D meshes, topology, pivots and geometric LODs."

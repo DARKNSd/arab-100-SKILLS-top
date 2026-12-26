@@ -1,4 +1,0 @@
-interface:
-  display_name: "Loading and Asset Streaming Optimization"
-  short_description: "Own startup, scene transition, dependency-aware asynchronous asset loading, prefetch, cancellation, and unload"
-  default_prompt: "Apply Loading and Asset Streaming Optimization to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

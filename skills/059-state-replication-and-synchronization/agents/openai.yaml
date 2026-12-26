@@ -1,4 +1,0 @@
-interface:
-  display_name: "State Replication and Synchronization"
-  short_description: "Replicate authoritative state and keep peers consistent"
-  default_prompt: "Use $059-state-replication-and-synchronization to design or debug networked state snapshots, deltas, relevancy and convergence across players."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Cross-Platform Porting"
-  short_description: "Own platform adaptation, capability abstraction, and behavior parity during ports"
-  default_prompt: "Apply Cross-Platform Porting to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."

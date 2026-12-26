@@ -1,4 +1,0 @@
-interface:
-  display_name: "Mobile Game Optimization"
-  short_description: "Optimize the complete mobile game experience for device tiers, thermal behavior, battery, frame pacing, touch,"
-  default_prompt: "Apply Mobile Game Optimization to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

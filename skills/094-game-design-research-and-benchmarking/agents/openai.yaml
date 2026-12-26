@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game Design Research and Benchmarking"
-  short_description: "Own structured reference research, comparable mechanic analysis, playtest questions, and evidence-backed design recommendations"
-  default_prompt: "Apply Game Design Research and Benchmarking to the provided game project. Inspect constraints, define the approach, and validate acceptance criteria with clear evidence."

@@ -148,3 +148,32 @@ Record numerical tolerances for the target game rather than declaring a test pas
 ## Version notes
 
 Last reviewed 2026-12-26. Built-in character movement APIs and defaults vary by engine version. Inspect the project version and current manual before changing controller modes or replacing an existing movement component.
+
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI. Local project operations are executed by the shared GameForge MCP server; this Markdown file is not an executable program alone.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Execution workflow
+1. Call gameforge_inspect_project and verify the project root, detected engine, and sampled structure.
+2. Use gameforge_read_project_file for bounded source/config inspection; never request credentials or secrets.
+3. Follow this specialist's workflow. Define state ownership, interfaces, acceptance checks, and rollback before editing.
+4. Use the coding client's native editor for existing-file changes and review the diff. gameforge_create_new_file creates new files only, refuses overwrite, and defaults to dry-run.
+5. Run gameforge_validate_project and the narrowest suitable gameforge_run_checks profile. Report unavailable engine tools as not run.
+6. Use gameforge_git_status to report the final branch and working tree.
+
+### Evidence required
+- Report exact files changed, observed behavior, tools/checks actually run, and their output.
+- Distinguish static checks, unit tests, engine builds, editor launches, and live multi-client tests.
+- For networked work, test authoritative state and remote-client convergence separately.
+- A generated file is not proof that a feature works.
+
+### Safety boundary
+Do not delete or overwrite files, reset saves, deploy, publish, or rewrite history through these tools. Destructive operations require explicit approval and a recovery point.

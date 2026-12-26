@@ -1,4 +1,0 @@
-interface:
-  display_name: "Dungeon and Interior Generation"
-  short_description: "Build connected rooms, corridors and gated routes"
-  default_prompt: "Use $016-dungeon-and-interior-generation to design or validate a modular dungeon or building interior."

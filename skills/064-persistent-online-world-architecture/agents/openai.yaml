@@ -1,4 +1,0 @@
-interface:
-  display_name: "Persistent Online World Architecture"
-  short_description: "Architect long-lived shared worlds with durable state, partitioning, scheduled simulation, ownership leases, and re"
-  default_prompt: "Apply Persistent Online World Architecture to the provided game project. Inspect constraints, define the design, implement a reviewable plan, and validate the stated acceptance criteria."

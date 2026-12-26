@@ -1,4 +1,0 @@
-interface:
-  display_name: "Quest and Objective Frameworks"
-  short_description: "Build quest graphs, objective progress and completion rules"
-  default_prompt: "Use $052-quest-and-objective-frameworks to design or debug quest definitions, objective dependencies, progress tracking and completion state."

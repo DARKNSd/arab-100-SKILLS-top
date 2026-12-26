@@ -1,4 +1,0 @@
-interface:
-  display_name: "3D Asset Integration"
-  short_description: "Import, validate and configure external 3D assets"
-  default_prompt: "Use $043-3d-asset-integration to integrate external 3D models, materials, collisions and LODs into a game project."

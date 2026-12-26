@@ -1,4 +1,0 @@
-interface:
-  display_name: "Voxel and Block-World Engineering"
-  short_description: "Build editable chunks and efficient voxel meshes"
-  default_prompt: "Use $010-voxel-and-block-world-engineering to inspect or build this voxel world."

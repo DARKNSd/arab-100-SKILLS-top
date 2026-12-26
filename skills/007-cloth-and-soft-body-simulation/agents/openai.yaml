@@ -1,4 +1,0 @@
-interface:
-  display_name: "Cloth and Soft-Body Simulation"
-  short_description: "Create stable, performant deformable game objects"
-  default_prompt: "Use $007-cloth-and-soft-body-simulation to tune this cloth or soft-body system."

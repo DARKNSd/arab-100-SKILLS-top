@@ -1,4 +1,0 @@
-interface:
-  display_name: "Character Rigging Pipeline"
-  short_description: "Prepare skeletons, skin weights and animation-ready rigs"
-  default_prompt: "Use $046-character-rigging-pipeline to design, validate or repair character skeletons, skinning, bind poses and rig export."

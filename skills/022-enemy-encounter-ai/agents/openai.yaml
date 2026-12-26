@@ -1,4 +1,0 @@
-interface:
-  display_name: "Enemy Encounter AI"
-  short_description: "Create readable and fair ordinary enemy behaviors"
-  default_prompt: "Use $022-enemy-encounter-ai to design, debug, or balance ordinary enemy encounter behavior."
