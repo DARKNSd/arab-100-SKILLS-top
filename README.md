@@ -56,6 +56,16 @@ This repository is being built as a set of independent specialist skills for age
     ├── 028-procedural-animation/
     ├── 029-motion-matching-systems/
     ├── 030-facial-animation-and-expression/
+    ├── 031-animation-state-machine-design/
+    ├── 032-inverse-kinematics/
+    ├── 033-rendering-architecture/
+    ├── 034-lighting-and-exposure/
+    ├── 035-shader-and-material-programming/
+    ├── 036-water-rendering/
+    ├── 037-volumetric-rendering/
+    ├── 038-shadow-systems/
+    ├── 039-global-illumination/
+    ├── 040-particle-and-vfx-systems/
     └── ... (remaining planned specialists)
 ```
 
@@ -83,11 +93,11 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author 30 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–030.
-- [x] Apply the current required section structure to newly authored IDs 011–030.
+- [x] Author 40 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–040.
+- [x] Apply the current required section structure to newly authored IDs 011–040.
 - [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
-- [ ] Author and review the remaining 70 specialist skills.
+- [ ] Author and review the remaining 60 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
