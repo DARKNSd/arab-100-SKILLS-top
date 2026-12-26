@@ -76,16 +76,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 068 | Spatial Audio and Acoustics | Model listener/source positioning, attenuation, obstruction, occlusion, rooms, portals, and reverb. | Authored · structural checks passed |
 | 069 | Interactive Music Systems | Coordinate adaptive score states, layered stems, beat-aware transitions, and interruption recovery. | Authored · structural checks passed |
 | 070 | Footstep and Surface Audio | Match contact events to locomotion, ground material, character type, and controlled sound variation. | Authored · structural checks passed |
-| 071 | Voice and Dialogue Audio Pipeline | Integrate recorded dialogue, voice events, subtitle timing, and localization assets. | Planned |
-| 072 | Environmental Soundscapes | Build ambient sound beds, environmental variation, and location-based audio zones. | Planned |
-| 073 | Audio Performance Optimization | Profile voices, streaming, memory, mixing cost, and platform audio limits. | Planned |
-| 074 | Accessibility Engineering | Add configurable controls, readable UI, assist options, and inclusive feedback. | Planned |
-| 075 | Haptics and Controller Feedback | Design vibration patterns and controller feedback tied to gameplay events. | Planned |
-| 076 | CPU Performance Optimization | Profile and improve main-thread, worker, scripting, and simulation CPU costs. | Planned |
-| 077 | GPU Performance Optimization | Diagnose GPU bottlenecks and improve rendering workload and frame pacing. | Planned |
-| 078 | Memory and Resource Optimization | Reduce memory pressure, manage lifetimes, and optimize asset residency. | Planned |
-| 079 | Mobile Game Optimization | Adapt rendering, input, memory, loading, and thermal behavior for mobile devices. | Planned |
-| 080 | Loading and Asset Streaming Optimization | Improve startup, scene transitions, asynchronous loading, and asset delivery. | Planned |
+| 071 | Voice and Dialogue Audio Pipeline | Own recorded voice production, dialogue asset identity, edit/QC, locale variants, cue integration, and subtitle timing. | Authored · structural checks passed |
+| 072 | Environmental Soundscapes | Compose layered ambient environments, reactive events, zone transitions, and world-state-driven sound beds. | Authored · structural checks passed |
+| 073 | Audio Performance Optimization | Profile and optimize audio CPU, voice concurrency, decode, streaming, memory, and playback latency. | Authored · structural checks passed |
+| 074 | Accessibility Engineering | Engineer and verify product-wide access features, alternative interaction, sensory controls, and assistive compatibility. | Authored · structural checks passed |
+| 075 | Haptics and Controller Feedback | Design configurable, capability-aware tactile feedback patterns for supported devices and gameplay events. | Authored · structural checks passed |
+| 076 | CPU Performance Optimization | Profile and reduce CPU frame cost across simulation, scripting, physics, animation, and job scheduling. | Authored · structural checks passed |
+| 077 | GPU Performance Optimization | Profile and reduce GPU frame cost across shaders, geometry, overdraw, bandwidth, and render passes. | Authored · structural checks passed |
+| 078 | Memory and Resource Optimization | Budget allocations, diagnose leaks, bound caches, and manage CPU/GPU resource lifetimes and residency. | Authored · structural checks passed |
+| 079 | Mobile Game Optimization | Optimize device-tier performance, thermal behavior, battery, frame pacing, touch, and mobile lifecycle. | Authored · structural checks passed |
+| 080 | Loading and Asset Streaming Optimization | Optimize startup, dependency-aware asynchronous loading, prefetch, cancellation, transitions, and unload. | Authored · structural checks passed |
 | 081 | Automated Gameplay Testing | Build repeatable gameplay tests, test fixtures, and deterministic scenarios. | Planned |
 | 082 | Debugging and Root-Cause Analysis | Reproduce faults, isolate causes, and produce evidence-backed fixes. | Planned |
 | 083 | Regression and Compatibility Testing | Protect existing behavior across versions, devices, and supported configurations. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–070 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–070 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 071–100 remain planned.
+IDs 001–080 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–080 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 081–100 remain planned.
