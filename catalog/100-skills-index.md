@@ -26,16 +26,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 018 | Open-World Streaming | Stream world regions, assets, and simulation state around the active play area. | Authored · structural checks passed |
 | 019 | World-State Simulation | Model persistent world changes, schedules, ownership, and systemic state transitions. | Authored · structural checks passed |
 | 020 | Weather and Climate Systems | Simulate weather states, transitions, environmental effects, and climate-driven gameplay. | Authored · structural checks passed |
-| 021 | NPC Behavior Architecture | Design reusable behavior architectures and decision models for non-player characters. | Planned |
-| 022 | Enemy Encounter AI | Build enemy decision loops, combat encounter roles, and difficulty-aware behaviors. | Planned |
-| 023 | Boss Encounter Design | Structure multi-phase boss encounters, telegraphs, transitions, and fair challenge. | Planned |
-| 024 | Navigation and Pathfinding | Build navigation data, path queries, dynamic obstacles, and route recovery. | Planned |
-| 025 | Crowd Simulation | Coordinate large groups, local avoidance, density, and crowd movement. | Planned |
-| 026 | Tactical Decision Systems | Make agents reason about cover-like spaces, objectives, priorities, and team tactics in game worlds. | Planned |
-| 027 | Companion and Pet AI | Build follower behavior, companion commands, and helpful autonomous actions. | Planned |
-| 028 | Procedural Animation | Generate motion procedurally and blend it with authored animation. | Planned |
-| 029 | Motion Matching Systems | Build animation search, pose databases, runtime matching, and transition quality checks. | Planned |
-| 030 | Facial Animation and Expression | Drive facial poses, expressions, and dialogue-linked facial performance. | Planned |
+| 021 | NPC Behavior Architecture | Design reusable behavior architectures and decision models for non-player characters. | Authored · structural checks passed |
+| 022 | Enemy Encounter AI | Build enemy decision loops, combat encounter roles, and difficulty-aware behaviors. | Authored · structural checks passed |
+| 023 | Boss Encounter Design | Structure multi-phase boss encounters, telegraphs, transitions, and fair challenge. | Authored · structural checks passed |
+| 024 | Navigation and Pathfinding | Build navigation data, path queries, dynamic obstacles, and route recovery. | Authored · structural checks passed |
+| 025 | Crowd Simulation | Coordinate large groups, local avoidance, density, and crowd movement. | Authored · structural checks passed |
+| 026 | Tactical Decision Systems | Make agents reason about cover-like spaces, objectives, priorities, and team tactics in game worlds. | Authored · structural checks passed |
+| 027 | Companion and Pet AI | Build follower behavior, companion commands, and helpful autonomous actions. | Authored · structural checks passed |
+| 028 | Procedural Animation | Generate motion procedurally and blend it with authored animation. | Authored · structural checks passed |
+| 029 | Motion Matching Systems | Build animation search, pose databases, runtime matching, and transition quality checks. | Authored · structural checks passed |
+| 030 | Facial Animation and Expression | Drive facial poses, expressions, and dialogue-linked facial performance. | Authored · structural checks passed |
 | 031 | Animation State-Machine Design | Design animation graphs, transitions, parameters, and state debugging workflows. | Planned |
 | 032 | Inverse Kinematics | Solve character reach, foot placement, look-at, and multi-limb constraints. | Planned |
 | 033 | Rendering Architecture | Design render pipelines, render passes, and scalable rendering features. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–020 have authored SKILL.md files and agents/openai.yaml discovery metadata; their names, file presence, and line limits have been checked. IDs 011–020 also match the current template's required section headings. IDs 001–010 need a heading-normalization pass because some use legacy labels. None of the 20 skills has been runtime-benchmarked across all target engines. IDs 021–100 remain planned.
+IDs 001–030 have authored SKILL.md files and agents/openai.yaml discovery metadata; names, file presence, required sections for IDs 011–030, and line limits have been checked. IDs 001–010 need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 031–100 remain planned.
