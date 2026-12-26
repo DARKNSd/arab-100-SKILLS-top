@@ -59,6 +59,16 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Load/unload large-world regions, prioritize requests, and manage residency safely | `018-open-world-streaming` | Runtime region lifecycle, not durable saves or world generation |
 | Model evolving world facts, schedules, ownership, and idempotent state transitions | `019-world-state-simulation` | Domain-level world state, not save storage or network transport |
 | Simulate regional weather, seasons, forecasts, transitions, and gameplay modifiers | `020-weather-and-climate-systems` | Weather state and gameplay contract, not sky/water/audio rendering |
+| Design reusable NPC perception, memory, task, and decision architecture | `021-npc-behavior-architecture` | Shared AI architecture, not enemy/companion role behavior |
+| Build fair ordinary enemy behavior, tells, recovery, and encounter decisions | `022-enemy-encounter-ai` | Enemy-specific decisions, not boss phase structure |
+| Design boss phase graphs, transitions, checkpoints, and encounter pacing | `023-boss-encounter-design` | Multi-stage encounter structure |
+| Build NavMesh/grid data, path queries, links, and blocked-route recovery | `024-navigation-and-pathfinding` | Route computation, not locomotion or crowd steering |
+| Coordinate crowds, queues, local avoidance, and multi-agent movement budgets | `025-crowd-simulation` | Group-scale movement, not individual decisions |
+| Coordinate game teams around abstract objectives, role slots, and priorities | `026-tactical-decision-systems` | Fictional game-space decisions only |
+| Implement pet/companion ownership, follow bands, commands, and recall recovery | `027-companion-and-pet-ai` | Player-facing follower behavior |
+| Add procedural pose layers, secondary motion, and gameplay-driven body response | `028-procedural-animation` | Runtime procedural pose deltas, not pose-database search |
+| Build pose databases, trajectory features, candidate scoring, and motion matching | `029-motion-matching-systems` | Animation search and selection pipeline |
+| Build facial rig mappings, expressions, gaze, visemes, and audio-synced lip motion | `030-facial-animation-and-expression` | Facial performance only, not dialogue content |
 
 ## Selection rules
 
