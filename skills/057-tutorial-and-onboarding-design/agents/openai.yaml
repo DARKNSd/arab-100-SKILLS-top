@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tutorial and Onboarding Design"
+  short_description: "Teach controls and mechanics through contextual guided flows"
+  default_prompt: "Use $057-tutorial-and-onboarding-design to create or improve onboarding steps, contextual hints, practice flows and learning validation."
