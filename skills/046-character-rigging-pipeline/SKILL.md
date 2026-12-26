@@ -136,7 +136,7 @@ This is an example contract, not a required universal skeleton naming scheme.
 
 ## Resources
 
-- [Unity Humanoid asset preparation](https://docs.unity3d.com/Manual/UsingHumanoidChars.html) — modeling, rigging, skinning, and Avatar preparation.
+- [Unity Humanoid asset preparation](https://docs.unity3d.com/6000.0/Documentation/Manual/UsingHumanoidChars.html) — modeling, rigging, skinning, and Avatar preparation.
 - [Roblox rigging and skinning](https://create.roblox.com/docs/art/modeling/rigging) — rig bones and mesh deformation.
 - [Roblox rig a humanoid model](https://create.roblox.com/docs/art/modeling/rig-a-humanoid-model) — humanoid rig preparation workflow.
 - [Godot retargeting 3D skeletons](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) — BoneMap, rest pose, and skeleton compatibility.
