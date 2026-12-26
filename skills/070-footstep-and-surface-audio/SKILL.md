@@ -12,6 +12,8 @@ Deliver contact sounds that match actual movement, surface, speed, footwear, and
 - Add walk, run, sprint, sneak, landing, jump-off, slide, and surface-contact audio.
 - Select sounds from terrain, physics materials, or tagged gameplay zones.
 - Support different rigs, footwear, creatures, and movement modes.
+### Not for
+
 Do not use this skill for full animation systems, character controller physics, or all-purpose spatial audio.
 
 ## Required inputs
