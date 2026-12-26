@@ -1,3 +1,5 @@
+const RESOURCE_LABELS = { wood: "خشب", stone: "حجر", crystal: "كريستال" };
+
 export class GameUI {
   constructor(playerController) {
     this.player = playerController;
@@ -5,6 +7,8 @@ export class GameUI {
     this.inventoryPanel = document.querySelector("#inventory-panel");
     this.items = document.querySelector("#inventory-items");
     this.toastElement = document.querySelector("#toast");
+    this.progressFill = document.querySelector("#objective-progress-fill");
+    this.progressLabel = document.querySelector("#objective-progress-label");
     this.toastTimer = 0;
     this.bind();
   }
@@ -32,10 +36,11 @@ export class GameUI {
       const scale = length > max ? max / length : 1;
       const x = dx * scale;
       const y = dy * scale;
-      knob.style.transform = `translate(${x}px, ${y}px)`;
+      knob.style.transform = \`translate(\${x}px, \${y}px)\`;
       this.player.setMobileInput(x / max, -y / max);
     };
     base.addEventListener("pointerdown", (event) => {
+      event.preventDefault();
       pointerId = event.pointerId;
       base.setPointerCapture(pointerId);
       update(event);
@@ -61,21 +66,37 @@ export class GameUI {
   setState(state) {
     this.state = state;
     const progress = state.getObjectiveProgress();
+    let currentTotal = 0;
+    let requiredTotal = 0;
     for (const key of ["wood", "stone", "crystal"]) {
-      document.querySelector(`#${key}-count`).textContent = `${progress[key].current} / ${progress[key].required}`;
+      const item = progress[key];
+      currentTotal += Math.min(item.current, item.required);
+      requiredTotal += item.required;
+      const row = document.querySelector(\`#\${key}-count\`).closest(".resource-row");
+      document.querySelector(\`#\${key}-count\`).textContent = \`\${item.current} / \${item.required}\`;
+      row.classList.toggle("complete", item.complete);
     }
+    const percent = requiredTotal ? (currentTotal / requiredTotal) * 100 : 0;
+    this.progressFill.style.width = \`\${percent}%\`;
+    this.progressLabel.textContent = \`\${currentTotal} من \${requiredTotal}\`;
     this.renderInventory(state);
   }
 
   renderInventory(state) {
     if (!state) return;
-    const labels = { wood: "Wood", stone: "Stone", crystal: "Crystal" };
-    this.items.innerHTML = Object.entries(state.inventory).map(([key, count]) =>
-      `<div class="inventory-item"><span class="inventory-icon ${key}"></span><span>${labels[key]}</span><b>${count}</b></div>`
-    ).join("");
-    this.items.querySelectorAll(".inventory-item").forEach((element) => {
-      element.setAttribute("aria-label", element.textContent.trim());
-    });
+    this.items.replaceChildren();
+    for (const [key, count] of Object.entries(state.inventory)) {
+      const row = document.createElement("div");
+      row.className = "inventory-item";
+      const icon = document.createElement("span");
+      icon.className = \`inventory-icon \${key}\`;
+      const label = document.createElement("span");
+      label.textContent = RESOURCE_LABELS[key] ?? key;
+      const amount = document.createElement("b");
+      amount.textContent = String(count);
+      row.append(icon, label, amount);
+      this.items.append(row);
+    }
     document.querySelector("#inventory-total").textContent = Object.values(state.inventory).reduce((sum, count) => sum + count, 0);
   }
 
