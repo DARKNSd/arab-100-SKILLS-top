@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procedural Animation"
+  short_description: "Generate runtime pose layers and responsive motion"
+  default_prompt: "Use $028-procedural-animation to build or debug runtime procedural character motion."
