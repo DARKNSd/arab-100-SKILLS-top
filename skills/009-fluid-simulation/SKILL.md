@@ -11,11 +11,15 @@ description: >
 
 # Fluid Simulation
 
+## Outcome
+
 Build a fluid model that delivers the required gameplay and visual response within a measured simulation budget. Use the least complex model that can produce the required interactions. A visually convincing water surface does not automatically require a full 3D fluid solver.
 
 ## When to use
 
 Use for rivers, pools, flowing liquid, buoyancy, splashes, fluid obstacles, pressure-like game mechanics, and liquid simulation that influences gameplay.
+
+### Not for
 
 Do not own water shader/material design alone, cloth/soft-body dynamics, general collision plumbing, or ambient sound design. Hand off the surface rendering, audio, and ordinary prop physics to their specialists.
 
@@ -68,6 +72,15 @@ Do not implement a high-resolution 3D solver for a requirement that can be repre
 - **Godot:** use Area/physics queries and custom state for basic water interactions; a full volumetric solver requires a separately verified implementation or addon.
 - **Unreal Engine:** inspect the enabled fluid/Chaos-related plugins and their documented runtime support. Treat a cinematic or editor fluid tool as distinct from a shipping gameplay solver.
 - **Three.js/web:** Three.js renders the fluid surface but does not itself provide a general fluid simulation. Choose a separate physics/numerics library or an explicit approximation and synchronize its outputs with the render scene.
+
+## Technical guidance
+
+Choose the least complex simulation that satisfies the interaction: bounded volumes for occupancy, flow fields for currents, simple samples for buoyancy, and particles for splashes. Keep simulation state independent from render meshes, define boundary/source behavior, and clamp forces and update costs.
+
+## Examples
+
+- A river uses a flow vector to influence swimming and floating objects while a separate surface mesh/shader presents waves.
+- A splash effect is emitted from a thresholded contact event and pooled; it does not determine whether the player is submerged.
 
 ## Validation
 
