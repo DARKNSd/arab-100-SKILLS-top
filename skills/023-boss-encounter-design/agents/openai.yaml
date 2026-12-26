@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boss Encounter Design"
+  short_description: "Design reliable multi-phase boss encounters"
+  default_prompt: "Use $023-boss-encounter-design to design, validate, or debug a multi-phase boss encounter."
