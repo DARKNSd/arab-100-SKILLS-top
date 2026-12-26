@@ -2,7 +2,7 @@
 
 Claude Code: add the GitHub repository branch as a plugin marketplace, install gameforge-studio, then start Claude Code inside the game project. Node.js 22+ is required for its local MCP server.
 
-Gemini CLI: clone the repository, run npm install, then run gemini extensions install --path . from the repository root. Restart Gemini CLI.
+Gemini CLI: clone the repository into a directory named gameforge-studio (the directory name matches the extension name), run npm install, then run gemini extensions install --path . from that directory. Restart Gemini CLI.
 
 Browser-chat limitation: uploading skill instructions or creating a Gem does not automatically provide local file access. The executable filesystem and project operations target Claude Code and Gemini CLI with local MCP.
 

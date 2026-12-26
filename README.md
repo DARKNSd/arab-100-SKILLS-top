@@ -15,8 +15,8 @@
 ابدأ Claude Code داخل مشروع اللعبة، ثم استخدم GameForge Router أو المهارة المطلوبة. يتطلب MCP المحلي Node.js 22+. يثبت مشغّل Claude الاعتماديات المثبّتة تلقائياً في مجلد الإضافة عند أول تشغيل، مع منع سكربتات التثبيت؛ لذلك يلزم اتصال شبكة في أول تشغيل.
 
 ## Gemini CLI
-    git clone -b rebuild/dual-agent-100-skills-v1 https://github.com/DARKNSd/arab-100-SKILLS-top.git
-    cd arab-100-SKILLS-top
+    git clone -b rebuild/dual-agent-100-skills-v1 https://github.com/DARKNSd/arab-100-SKILLS-top.git gameforge-studio
+    cd gameforge-studio
     npm install
     gemini extensions install --path .
 أعد تشغيل Gemini CLI لتحميل GEMINI.md والمهارات وخادم MCP.
