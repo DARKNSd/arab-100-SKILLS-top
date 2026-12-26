@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory and Resource Optimization"
+  short_description: "Own memory budgets, allocation behavior, resource lifetimes, leak diagnosis, and CPU/GPU asset residency acros"
+  default_prompt: "Apply Memory and Resource Optimization to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
