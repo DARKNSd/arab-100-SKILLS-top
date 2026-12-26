@@ -113,6 +113,19 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Adapt music states and stems with beat/bar scheduling, transitions, stingers, and interruption recovery | `069-interactive-music-systems` | Adaptive score control, not sound-effect architecture |
 | Trigger footstep/landing audio from contacts and resolve surface-specific variants by locomotion state | `070-footstep-and-surface-audio` | Character contact sounds, not full animation or spatial audio architecture |
 
+## Audio, accessibility, performance, and loading routes
+
+| Integrate recorded voice lines, locale variants, cue manifests, and subtitle timing | `071-voice-and-dialogue-audio-pipeline` | Recorded speech asset production/runtime handoff, not branching conversation logic |
+| Compose biome ambience, reactive environmental layers, and zone soundscape transitions | `072-environmental-soundscapes` | Environmental ambient composition, not spatial acoustics or global audio routing |
+| Diagnose audio dropouts, voice overload, decode cost, streaming, and audio memory | `073-audio-performance-optimization` | Audio-specific profiling and budgets, not whole-device optimization |
+| Audit game accessibility and implement alternative input, captions, sensory controls, and assistive support | `074-accessibility-engineering` | Product-wide access engineering and verification, not UI layout ownership |
+| Add controller/device vibration patterns with capability detection, priorities, and user controls | `075-haptics-and-controller-feedback` | Tactile output behavior, not input mapping or audio feedback |
+| Diagnose main-thread spikes, simulation cost, scripting, physics, jobs, and CPU frame time | `076-cpu-performance-optimization` | CPU execution bottlenecks, not GPU workload or memory residency |
+| Diagnose GPU frame time, shader cost, overdraw, geometry, shadows, and bandwidth | `077-gpu-performance-optimization` | GPU/render workload, not CPU simulation or resource lifetime |
+| Diagnose leaks, allocation churn, pool growth, and CPU/GPU resource lifetime budgets | `078-memory-and-resource-optimization` | Memory ownership/residency, not asset request sequencing |
+| Optimize mobile device tiers, sustained thermals, battery, touch, frame pacing, and app lifecycle | `079-mobile-game-optimization` | End-to-end mobile constraints, not an individual CPU/GPU/memory subsystem |
+| Optimize startup, scene transitions, async asset dependencies, prefetch, cancellation, and unload | `080-loading-and-asset-streaming-optimization` | Asset lifecycle pipeline, not spatial world-region streaming |
+
 ## Selection rules
 
 - Prefer one precise skill over a large bundle.
