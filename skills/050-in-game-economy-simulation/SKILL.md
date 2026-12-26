@@ -1,5 +1,5 @@
 ---
-name: in-game-economy-simulation
+name: 050-in-game-economy-simulation
 description: >
   Models and balances game economies: currencies, reward sources, sinks, prices,
   progression costs, exchange rules, inflation, reward pacing, and economy telemetry.
