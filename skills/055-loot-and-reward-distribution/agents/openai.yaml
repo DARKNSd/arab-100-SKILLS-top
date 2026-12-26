@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loot and Reward Distribution"
+  short_description: "Design transparent reward tables, drops and deterministic grants"
+  default_prompt: "Use $055-loot-and-reward-distribution to design or test gameplay reward tables, drop rules, guaranteed rewards and grant integrity."
