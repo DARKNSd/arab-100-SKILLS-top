@@ -1,5 +1,5 @@
 ---
-name: loot-and-reward-distribution
+name: 055-loot-and-reward-distribution
 description: >
   Designs gameplay reward selection and delivery: fixed/weighted reward tables,
   conditional drops, guarantees, duplicate handling, pity-free deterministic
