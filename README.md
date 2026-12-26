@@ -106,7 +106,17 @@ This repository is being built as a set of independent specialist skills for age
     ├── 078-memory-and-resource-optimization/
     ├── 079-mobile-game-optimization/
     ├── 080-loading-and-asset-streaming-optimization/
-    └── ... (20 remaining planned specialists)
+    ├── 081-automated-gameplay-testing/
+    ├── 082-debugging-and-root-cause-analysis/
+    ├── 083-regression-and-compatibility-testing/
+    ├── 084-build-and-release-engineering/
+    ├── 085-cross-platform-porting/
+    ├── 086-editor-and-developer-tooling/
+    ├── 087-visual-scripting-and-node-graphs/
+    ├── 088-asset-pipeline-automation/
+    ├── 089-modding-and-user-generated-content/
+    ├── 090-plugin-and-extension-architecture/
+    └── ... (10 remaining planned specialists)
 ```
 
 ## Supported environments
@@ -133,11 +143,11 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author 80 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–080.
-- [x] Apply the current required section structure to newly authored IDs 011–060.
+- [x] Author 90 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–090.
+- [x] Apply the current required section structure to newly authored IDs 011–090.
 - [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
-- [ ] Author and review the remaining 20 specialist skills.
+- [ ] Author and review the remaining 10 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
