@@ -1,5 +1,5 @@
 ---
-name: shader-and-material-programming
+name: 035-shader-and-material-programming
 description: >
   Authors and debugs GPU shader programs and material systems for surface appearance,
   deformation, stylized rendering, and custom shading. Use when a material compiles
