@@ -83,6 +83,8 @@ This skill owns illumination and camera exposure decisions, not shadow algorithm
 - **Unreal Engine:** coordinate lights, sky/environment, exposure, and post-process volumes. Check default settings and volume priority/blend behavior.
 - **Three.js:** establish color management, tone mapping, output color space, environment maps, and light intensity conventions consistently.
 
+## Examples
+
 ### Scene calibration checklist
 
 - Neutral gray material under a known key light.
