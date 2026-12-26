@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asset Pipeline Automation"
+  short_description: "Own automated import rules, content validation, conversion, naming, metadata, and processing outputs"
+  default_prompt: "Apply Asset Pipeline Automation to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."
