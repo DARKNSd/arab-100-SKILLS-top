@@ -1,51 +1,74 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#0d211e" />
-    <meta name="description" content="Explore a stylized island, gather resources, and restore the beacon." />
-    <title>Islebound — Three.js Island Benchmark</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#102d2b" />
+    <meta name="description" content="استكشف الجزيرة، اجمع مواردها، وأعد إحياء منارة الشاطئ." />
+    <title>مرافئ الجزيرة — Islebound</title>
   </head>
   <body>
     <div id="game-root">
       <div id="loading-screen" class="loading-screen">
-        <div class="loading-mark">I</div>
-        <p>Preparing the island</p>
+        <div class="loading-mark">م</div>
+        <div class="loading-copy"><strong>مرافئ الجزيرة</strong><span>نجهّز لك الشاطئ...</span></div>
         <div class="loading-track"><span></span></div>
       </div>
+
       <div id="game-ui" class="game-ui" aria-live="polite">
         <header class="topbar">
-          <div class="brand"><span class="brand-mark">I</span><span><b>ISLEBOUND</b><small>THE LOST SHORE</small></span></div>
+          <div class="brand">
+            <span class="brand-mark">م</span>
+            <span class="brand-copy"><b>مرافئ الجزيرة</b><small>رحلة استعادة النور</small></span>
+          </div>
           <div class="top-actions">
-            <button id="inventory-toggle" class="icon-button" aria-label="Open inventory">Bag <kbd>I</kbd></button>
+            <div class="day-chip"><span class="day-sun">✦</span><span id="day-label">اليوم الأول</span></div>
+            <button id="inventory-toggle" class="icon-button" aria-label="افتح الحقيبة">
+              <span class="bag-icon" aria-hidden="true">▤</span><span>الحقيبة</span><kbd>I</kbd>
+            </button>
           </div>
         </header>
-        <section class="objective-card">
-          <div class="eyebrow">YOUR FIRST JOURNEY</div>
-          <h1>Restore the beacon</h1>
-          <p>Gather what the island offers and bring the old signal back to life.</p>
+
+        <section class="objective-card" aria-label="المهمة الحالية">
+          <div class="quest-topline"><span class="quest-pin"></span><span class="eyebrow">المهمة الرئيسية</span><span class="quest-number">01</span></div>
+          <h1>أيقظ المنارة</h1>
+          <p>اجمع ما تحتاجه الجزيرة، وأعد النور إلى المنارة القديمة.</p>
+          <div class="objective-progress">
+            <div class="progress-copy"><span>تقدّم الرحلة</span><b id="objective-progress-label">0 من 12</b></div>
+            <div class="progress-track"><i id="objective-progress-fill"></i></div>
+          </div>
           <div class="objective-lines">
-            <div><span class="resource-dot wood"></span><span>Wood</span><b id="wood-count">0 / 6</b></div>
-            <div><span class="resource-dot stone"></span><span>Stone</span><b id="stone-count">0 / 4</b></div>
-            <div><span class="resource-dot crystal"></span><span>Crystal</span><b id="crystal-count">0 / 2</b></div>
+            <div class="resource-row"><span class="resource-icon wood-icon">⌁</span><span class="resource-name">خشب</span><b id="wood-count">0 / 6</b><span class="resource-check">✓</span></div>
+            <div class="resource-row"><span class="resource-icon stone-icon">◆</span><span class="resource-name">حجر</span><b id="stone-count">0 / 4</b><span class="resource-check">✓</span></div>
+            <div class="resource-row"><span class="resource-icon crystal-icon">✦</span><span class="resource-name">كريستال</span><b id="crystal-count">0 / 2</b><span class="resource-check">✓</span></div>
           </div>
         </section>
-        <div class="crosshair" aria-hidden="true"></div>
+
+        <div class="crosshair" aria-hidden="true"><i></i></div>
         <div id="interaction-prompt" class="interaction-prompt" hidden></div>
         <div id="toast" class="toast" role="status"></div>
+
         <section id="inventory-panel" class="inventory-panel" hidden>
-          <div class="panel-heading"><div><div class="eyebrow">YOUR BELONGINGS</div><h2>Backpack</h2></div><button id="inventory-close" class="close-button" aria-label="Close inventory">×</button></div>
+          <div class="panel-heading">
+            <div><div class="eyebrow">محتوياتك</div><h2>حقيبة الرحّالة</h2></div>
+            <button id="inventory-close" class="close-button" aria-label="إغلاق الحقيبة">×</button>
+          </div>
           <div id="inventory-items" class="inventory-items"></div>
-          <div class="inventory-footer"><span>Items collected</span><b id="inventory-total">0</b></div>
+          <div class="inventory-footer"><span>إجمالي الموارد</span><b id="inventory-total">0</b></div>
         </section>
-        <div class="controls-hint"><kbd>W A S D</kbd> Move <kbd>SPACE</kbd> Jump <kbd>E</kbd> Gather <kbd>I</kbd> Backpack</div>
+
+        <div class="controls-hint"><kbd>W A S D</kbd><span>تحرّك</span><kbd>SPACE</kbd><span>اقفز</span><kbd>E</kbd><span>اجمع</span><kbd>I</kbd><span>الحقيبة</span></div>
         <div id="mobile-controls" class="mobile-controls">
-          <div id="joystick" class="joystick"><div id="joystick-knob"></div></div>
-          <button id="mobile-jump" class="mobile-action">↑</button>
-          <button id="mobile-interact" class="mobile-action interact-action">E</button>
+          <div class="control-cluster movement-cluster">
+            <div id="joystick" class="joystick" aria-label="عصا الحركة"><div id="joystick-knob"></div></div>
+            <span class="control-caption">تحرّك</span>
+          </div>
+          <div class="control-cluster action-cluster">
+            <button id="mobile-jump" class="mobile-action jump-action" aria-label="قفز"><span class="action-symbol">↑</span><small>قفز</small></button>
+            <button id="mobile-interact" class="mobile-action interact-action" aria-label="تفاعل"><span class="action-symbol">✦</span><small>تفاعل</small></button>
+          </div>
         </div>
-        <div class="bottom-note">Explore • Gather • Restore</div>
+        <div class="bottom-note"><span>استكشف</span><i>•</i><span>اجمع</span><i>•</i><span>أعد النور</span></div>
       </div>
     </div>
     <script type="module" src="/src/main.js"></script>
