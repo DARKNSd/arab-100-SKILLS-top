@@ -133,7 +133,7 @@ The channel packing shown is a project convention, not a universal standard.
 
 - [Roblox Blender/Maya texture settings](https://create.roblox.com/docs/art/modeling/assign-textures) — supported basic and PBR texture assignment.
 - [Blender 5.3 Texture Paint](https://docs.blender.org/manual/en/5.3/sculpt_paint/texture_paint/introduction.html) — UV texture painting workflow.
-- [Unity texture import settings](https://docs.unity3d.com/6000.0/Documentation/Manual/texture-import-settings.html) — texture type, color, mipmap, and compression settings.
+- [Unity texture import settings](https://docs.unity3d.com/6000.0/Documentation/Manual/class-TextureImporter.html) — texture type, color, mipmap, and compression settings.
 - [Godot 4.5 StandardMaterial3D](https://docs.godotengine.org/en/4.5/classes/class_standardmaterial3d.html) — surface map slots and material properties.
 - [Unreal Engine textures](https://dev.epicgames.com/documentation/en-us/unreal-engine/textures-in-unreal-engine) — texture import and configuration.
 - [Three.js Texture](https://threejs.org/docs/pages/Texture.html) — texture color space, sampling, mapping, and update behavior.
