@@ -1,5 +1,5 @@
 ---
-name: multiplayer-prediction-and-reconciliation
+name: 060-multiplayer-prediction-and-reconciliation
 description: >
   Designs latency-hiding simulation for networked games: client prediction,
   input sequencing, authoritative correction, replay, smoothing, and remote
