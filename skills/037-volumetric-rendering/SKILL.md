@@ -88,7 +88,9 @@ This skill owns how participating media are rendered, not how weather or smoke b
 - **Unreal Engine:** Exponential Height Fog can enable Volumetric Fog with global and local controls. Test participating-light settings and target scalability.
 - **Three.js:** implement custom volumes with a shader and explicit depth inputs/render targets where supported. Budget WebGL sampling carefully and offer a non-volumetric fallback.
 
-### Example: volume profile
+## Examples
+
+### Volume profile
 
 ~~~text
 VolumeProfile
