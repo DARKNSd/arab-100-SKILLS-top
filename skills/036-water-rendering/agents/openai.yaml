@@ -1,0 +1,4 @@
+interface:
+  display_name: "Water Rendering"
+  short_description: "Render water surfaces, reflections, depth and foam"
+  default_prompt: "Use $036-water-rendering to design or debug the visual rendering of oceans, lakes, rivers and other water surfaces."
