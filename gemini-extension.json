@@ -8,8 +8,7 @@
       "command": "node",
       "args": [
         "${extensionPath}${/}runtime${/}server.mjs"
-      ],
-      "cwd": "${extensionPath}"
+      ]
     }
   }
 }
