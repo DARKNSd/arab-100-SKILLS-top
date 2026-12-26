@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editor and Developer Tooling"
+  short_description: "Own custom editor utilities, inspectors, validation commands, and safer authoring workflows"
+  default_prompt: "Apply Editor and Developer Tooling to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."
