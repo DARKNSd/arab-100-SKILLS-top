@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Project Recovery and Migration"
+  short_description: "Own safe project assessment, backup-first recovery, dependency restoration, engine upgrades, and migration verification"
+  default_prompt: "Apply Game Project Recovery and Migration to the provided game project. Preserve existing work, inspect constraints, define a safe plan, and validate acceptance criteria."
