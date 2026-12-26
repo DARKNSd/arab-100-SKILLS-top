@@ -16,6 +16,8 @@ Produce a matchmaking design that converts eligible players or parties into vali
 - Allocate a formed match to a listen server, peer host, or dedicated server.
 - Diagnose long queues, repeated rematches, uneven teams, or failed allocations.
 
+### Not for
+
 Do not use this skill to implement party invites (062), lobby presentation (062), transport topology (058), or live state replication (059).
 
 ## Required inputs
