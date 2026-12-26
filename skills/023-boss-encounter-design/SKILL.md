@@ -84,6 +84,10 @@ This is a design sketch, not an engine-specific state machine.
 - Avoid softlocks from missed traversal, absent interactables, despawned helpers, or disconnected teammates.
 - Offer difficulty/accessibility options that preserve core rules while tuning timing, cue strength, or assistance.
 
+## Technical guidance
+
+Design each phase around readable intent, transition conditions, and recovery opportunities. Validate phase reachability, checkpoint behavior, player information, and accessibility options independently of the boss's animation and VFX assets.
+
 ## Engine integration
 
 - **Unity:** keep the phase graph in a clear gameplay owner; use animation events only as presentation/commit signals according to the project architecture. Test scene reload and coroutine cancellation.
@@ -92,7 +96,12 @@ This is a design sketch, not an engine-specific state machine.
 - **Unreal Engine:** coordinate AI Controller/Behavior Tree tasks, Gameplay Framework ownership, animation notifies, and replicated GameState as required. Make transition tasks abortable.
 - **Three.js/web:** own encounter state in application logic; AnimationMixer, audio, and camera systems subscribe to phase events and can reconstruct from a current phase snapshot.
 
-## Validation and acceptance
+## Examples
+
+- A boss phase changes only after its explicit health/arena condition commits, then activates its next pattern and communicates the transition.
+- A checkpoint reload restores the intended phase and arena state without replaying already committed rewards.
+
+## Validation
 
 - Every phase has reachable entry and exit conditions.
 - Each transition can fire at most once for a given encounter run.
