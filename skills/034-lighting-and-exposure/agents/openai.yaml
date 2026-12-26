@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lighting and Exposure"
+  short_description: "Create consistent illumination and exposure behavior"
+  default_prompt: "Use $034-lighting-and-exposure to design or diagnose scene lighting, environment illumination and exposure behavior."
