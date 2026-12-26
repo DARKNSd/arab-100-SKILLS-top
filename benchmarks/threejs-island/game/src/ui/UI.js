@@ -36,7 +36,7 @@ export class GameUI {
       const scale = length > max ? max / length : 1;
       const x = dx * scale;
       const y = dy * scale;
-      knob.style.transform = \`translate(\${x}px, \${y}px)\`;
+      knob.style.transform = "translate(" + x + "px, " + y + "px)";
       this.player.setMobileInput(x / max, -y / max);
     };
     base.addEventListener("pointerdown", (event) => {
@@ -72,13 +72,14 @@ export class GameUI {
       const item = progress[key];
       currentTotal += Math.min(item.current, item.required);
       requiredTotal += item.required;
-      const row = document.querySelector(\`#\${key}-count\`).closest(".resource-row");
-      document.querySelector(\`#\${key}-count\`).textContent = \`\${item.current} / \${item.required}\`;
+      const countElement = document.querySelector("#" + key + "-count");
+      const row = countElement.closest(".resource-row");
+      countElement.textContent = item.current + " / " + item.required;
       row.classList.toggle("complete", item.complete);
     }
     const percent = requiredTotal ? (currentTotal / requiredTotal) * 100 : 0;
-    this.progressFill.style.width = \`\${percent}%\`;
-    this.progressLabel.textContent = \`\${currentTotal} من \${requiredTotal}\`;
+    this.progressFill.style.width = percent + "%";
+    this.progressLabel.textContent = currentTotal + " من " + requiredTotal;
     this.renderInventory(state);
   }
 
@@ -89,7 +90,7 @@ export class GameUI {
       const row = document.createElement("div");
       row.className = "inventory-item";
       const icon = document.createElement("span");
-      icon.className = \`inventory-icon \${key}\`;
+      icon.className = "inventory-icon " + key;
       const label = document.createElement("span");
       label.textContent = RESOURCE_LABELS[key] ?? key;
       const amount = document.createElement("b");
