@@ -21,7 +21,8 @@ let activeTarget = null;
 let disposed = false;
 
 function showFatalError(message) {
-  loadingScreen.innerHTML = \`<div class="load-error"><h2>تعذّر فتح الجزيرة</h2><p>\${message}</p><button onclick="location.reload()">إعادة المحاولة</button></div>\`;
+  loadingScreen.innerHTML = '<div class="load-error"><h2>تعذّر فتح الجزيرة</h2><p>' +
+    message + '</p><button onclick="location.reload()">إعادة المحاولة</button></div>';
 }
 
 function createRenderer() {
@@ -147,7 +148,7 @@ function interact() {
   player.solidColliders = world.solidColliders;
   state.save();
   ui.setState(state);
-  ui.toast(\`+\${result.amount} \${RESOURCE_LABELS[result.resourceType] ?? result.resourceType}\`);
+  ui.toast("+" + result.amount + " " + (RESOURCE_LABELS[result.resourceType] ?? result.resourceType));
 }
 
 function bindInteraction() {
@@ -175,7 +176,7 @@ function frame(time, scene, camera) {
   if (activeTarget) {
     const prompt = activeTarget.type === "beacon"
       ? "اضغط تفاعل لإيقاظ المنارة"
-      : \`اجمع \${RESOURCE_LABELS[activeTarget.type] ?? activeTarget.type}\`;
+      : "اجمع " + (RESOURCE_LABELS[activeTarget.type] ?? activeTarget.type);
     ui.showPrompt(prompt);
   } else {
     ui.hidePrompt();
