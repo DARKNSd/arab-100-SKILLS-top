@@ -1,4 +1,0 @@
-interface:
-  display_name: "Post-Processing and Color Pipeline"
-  short_description: "Manage tone mapping, grading and screen-space effects"
-  default_prompt: "Use $042-post-processing-and-color-pipeline to design or debug a post-processing stack, grading and output color pipeline."

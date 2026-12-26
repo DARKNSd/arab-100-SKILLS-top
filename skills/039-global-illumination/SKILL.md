@@ -142,3 +142,28 @@ This is a decision-record example, not an engine API.
 ## Version notes
 
 Last reviewed: 2026-12-26. Godot 4.5 LightmapGI/Environment references were checked. GI support and performance vary sharply by renderer, engine release, and hardware. No GI bake or runtime benchmark was performed.
+## GameForge live tools
+
+This specialist is discovered natively by Claude Code and Gemini CLI. Its local executable operations use the shared GameForge MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Workflow
+1. Inspect the selected project with gameforge_inspect_project.
+2. Read only relevant bounded files using gameforge_read_project_file; avoid secrets.
+3. Follow the specialist's workflow and define ownership, contracts, acceptance tests, and rollback.
+4. Edit existing files through the coding client's editor and review the diff. gameforge_create_new_file only creates new files, refuses overwrite, and defaults to dry-run.
+5. Run gameforge_validate_project and the smallest relevant gameforge_run_checks profile.
+6. Use gameforge_git_status to inspect final changes.
+
+### Evidence
+Report actual files, tools, output, test environments, and untested paths. Separate static checks, unit tests, engine builds, editor validation, and live multi-client tests. Never infer success from generated source alone.
+
+### Approval boundary
+No deletion, overwriting, data reset, deployment, publishing, or history rewrite through the base tools. Destructive work requires explicit approval and a backup.

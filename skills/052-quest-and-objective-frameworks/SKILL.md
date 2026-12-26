@@ -152,3 +152,25 @@ This is example data, not an engine serialization format.
 ## Version notes
 
 Last reviewed: 2026-12-26. Unity 6, Roblox remote/security, Godot 4.5 multiplayer, and current Unreal data-asset references were checked. Quest schemas and runtime APIs are project-defined; no quest system was executed.
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI. Local executable operations are provided by the shared GameForge MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Execution workflow
+1. Inspect the project with gameforge_inspect_project and confirm engine/version.
+2. Read relevant files with gameforge_read_project_file, respecting bounded size and credential-path blocks.
+3. Follow this specialist's technical workflow and define state ownership, acceptance checks and rollback.
+4. Use native editor tools for existing files, then review the diff. gameforge_create_new_file creates new files only and refuses overwrite.
+5. Validate with gameforge_validate_project and an appropriate gameforge_run_checks profile.
+6. Inspect final changes with gameforge_git_status.
+
+### Evidence and boundaries
+Report files actually changed, tool output, test environments and untested paths. Static checks, unit tests, engine builds and live client tests are not interchangeable. Do not claim success because source files exist. No delete, overwrite, data reset, publish, deploy or history rewrite is exposed; destructive work requires approval and backup.

@@ -92,3 +92,28 @@ Trusted code extension APIs and in-process plugin lifecycle belong to 090; asset
 
 ## Version notes
 Last reviewed: 2026-12-26. Platform creator policies, sandbox capabilities, and distribution rules vary; verify the current terms and technical model for each target.
+## GameForge live tools
+
+Native specialist Agent Skill for Claude Code and Gemini CLI; local project operations use the shared MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Workflow
+1. Call gameforge_inspect_project to establish project root, engine and structure.
+2. Inspect necessary bounded files with gameforge_read_project_file, without requesting secrets.
+3. Apply this skill's process with explicit ownership, interface contracts, acceptance criteria, and rollback.
+4. Use the client's native editor for existing files and review its diff. gameforge_create_new_file creates new files only and refuses overwrite.
+5. Run gameforge_validate_project and the most focused applicable gameforge_run_checks profile.
+6. Use gameforge_git_status to inspect final changes.
+
+### Evidence
+Report actual changes, executed checks, output, environment and limitations. A plan, fixture or static review is not a completed runtime test. Do not invent benchmarks, compatibility or build results.
+
+### Safety
+The MCP tools do not delete/overwrite project files, reset data, deploy, publish, or rewrite Git history. Explicit approval and a recovery point are required for destructive actions.

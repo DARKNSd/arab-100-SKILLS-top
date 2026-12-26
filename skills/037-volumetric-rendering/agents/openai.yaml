@@ -1,4 +1,0 @@
-interface:
-  display_name: "Volumetric Rendering"
-  short_description: "Render fog, clouds and light scattering volumes"
-  default_prompt: "Use $037-volumetric-rendering to design or optimize volumetric fog, cloud, smoke and participating-media effects."

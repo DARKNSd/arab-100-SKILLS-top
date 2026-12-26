@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "001",
+    "slug": "001-game-engine-architecture",
+    "name": "Game Engine Architecture",
+    "primary_responsibility": "Design the high-level runtime architecture, module boundaries, and engine subsystems.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "002",
+    "slug": "002-gameplay-systems-engineering",
+    "name": "Gameplay Systems Engineering",
+    "primary_responsibility": "Turn game rules and player-facing mechanics into maintainable gameplay systems.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "003",
+    "slug": "003-character-controller-engineering",
+    "name": "Character Controller Engineering",
+    "primary_responsibility": "Implement player movement, grounding, slopes, steps, and movement state transitions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "004",
+    "slug": "004-vehicle-simulation",
+    "name": "Vehicle Simulation",
+    "primary_responsibility": "Build vehicle handling, suspension models, traction, and driving feel.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "005",
+    "slug": "005-physics-interaction-engineering",
+    "name": "Physics Interaction Engineering",
+    "primary_responsibility": "Design general-purpose physical interactions, constraints, and collision responses.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "006",
+    "slug": "006-destruction-simulation",
+    "name": "Destruction Simulation",
+    "primary_responsibility": "Create controlled breakage, damage states, debris lifecycles, and structural collapse effects.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "007",
+    "slug": "007-cloth-and-soft-body-simulation",
+    "name": "Cloth and Soft-Body Simulation",
+    "primary_responsibility": "Implement cloth, ropes, deformable objects, and soft-body behavior.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "008",
+    "slug": "008-ragdoll-and-procedural-rig-physics",
+    "name": "Ragdoll and Procedural Rig Physics",
+    "primary_responsibility": "Coordinate physical rigs, joint limits, recovery, and animation-to-physics transitions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "009",
+    "slug": "009-fluid-simulation",
+    "name": "Fluid Simulation",
+    "primary_responsibility": "Create stylized or physically motivated liquid behavior and fluid interactions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "010",
+    "slug": "010-voxel-and-block-world-engineering",
+    "name": "Voxel and Block-World Engineering",
+    "primary_responsibility": "Build voxel data models, chunk meshes, edits, and block-world persistence.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "011",
+    "slug": "011-procedural-world-generation",
+    "name": "Procedural World Generation",
+    "primary_responsibility": "Generate large world layouts from rules, seeds, and reusable generation stages.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "012",
+    "slug": "012-terrain-and-landscape-systems",
+    "name": "Terrain and Landscape Systems",
+    "primary_responsibility": "Create terrain representations, sculpting workflows, terrain LOD, and terrain collision.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "013",
+    "slug": "013-cave-and-underground-generation",
+    "name": "Cave and Underground Generation",
+    "primary_responsibility": "Generate navigable cave networks, tunnels, chambers, and underground connections.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "014",
+    "slug": "014-biome-and-ecology-design",
+    "name": "Biome and Ecology Design",
+    "primary_responsibility": "Define biome identity, environmental rules, resource distribution, and ecological transitions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "015",
+    "slug": "015-city-and-settlement-generation",
+    "name": "City and Settlement Generation",
+    "primary_responsibility": "Generate streets, districts, buildings, and settlement layouts.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "016",
+    "slug": "016-dungeon-and-interior-generation",
+    "name": "Dungeon and Interior Generation",
+    "primary_responsibility": "Generate readable interior spaces, room graphs, corridors, and encounter spaces.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "017",
+    "slug": "017-level-design-and-spatial-pacing",
+    "name": "Level Design and Spatial Pacing",
+    "primary_responsibility": "Structure playable spaces around navigation, challenge, readability, and pacing.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "018",
+    "slug": "018-open-world-streaming",
+    "name": "Open-World Streaming",
+    "primary_responsibility": "Stream world regions, assets, and simulation state around the active play area.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "019",
+    "slug": "019-world-state-simulation",
+    "name": "World-State Simulation",
+    "primary_responsibility": "Model persistent world changes, schedules, ownership, and systemic state transitions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "020",
+    "slug": "020-weather-and-climate-systems",
+    "name": "Weather and Climate Systems",
+    "primary_responsibility": "Simulate weather states, transitions, environmental effects, and climate-driven gameplay.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "021",
+    "slug": "021-npc-behavior-architecture",
+    "name": "NPC Behavior Architecture",
+    "primary_responsibility": "Design reusable behavior architectures and decision models for non-player characters.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "022",
+    "slug": "022-enemy-encounter-ai",
+    "name": "Enemy Encounter AI",
+    "primary_responsibility": "Build enemy decision loops, combat encounter roles, and difficulty-aware behaviors.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "023",
+    "slug": "023-boss-encounter-design",
+    "name": "Boss Encounter Design",
+    "primary_responsibility": "Structure multi-phase boss encounters, telegraphs, transitions, and fair challenge.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "024",
+    "slug": "024-navigation-and-pathfinding",
+    "name": "Navigation and Pathfinding",
+    "primary_responsibility": "Build navigation data, path queries, dynamic obstacles, and route recovery.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "025",
+    "slug": "025-crowd-simulation",
+    "name": "Crowd Simulation",
+    "primary_responsibility": "Coordinate large groups, local avoidance, density, and crowd movement.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "026",
+    "slug": "026-tactical-decision-systems",
+    "name": "Tactical Decision Systems",
+    "primary_responsibility": "Coordinate fictional game agents around objectives, role assignments, and team priorities.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "027",
+    "slug": "027-companion-and-pet-ai",
+    "name": "Companion and Pet AI",
+    "primary_responsibility": "Build follower behavior, companion commands, and helpful autonomous actions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "028",
+    "slug": "028-procedural-animation",
+    "name": "Procedural Animation",
+    "primary_responsibility": "Generate motion procedurally and blend it with authored animation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "029",
+    "slug": "029-motion-matching-systems",
+    "name": "Motion Matching Systems",
+    "primary_responsibility": "Build animation search, pose databases, runtime matching, and transition quality checks.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "030",
+    "slug": "030-facial-animation-and-expression",
+    "name": "Facial Animation and Expression",
+    "primary_responsibility": "Drive facial poses, expressions, and dialogue-linked facial performance.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "031",
+    "slug": "031-animation-state-machine-design",
+    "name": "Animation State-Machine Design",
+    "primary_responsibility": "Design authored-animation graphs, transition rules, blend layers, and state debugging.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "032",
+    "slug": "032-inverse-kinematics",
+    "name": "Inverse Kinematics",
+    "primary_responsibility": "Solve rig-chain reach, joint constraints, look-at goals, and animated contacts.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "033",
+    "slug": "033-rendering-architecture",
+    "name": "Rendering Architecture",
+    "primary_responsibility": "Own render-pass dependencies, camera composition, GPU resource lifetimes, and pipeline flow.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "034",
+    "slug": "034-lighting-and-exposure",
+    "name": "Lighting and Exposure",
+    "primary_responsibility": "Own direct scene illumination, environment contribution, camera exposure, and adaptation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "035",
+    "slug": "035-shader-and-material-programming",
+    "name": "Shader and Material Programming",
+    "primary_responsibility": "Author GPU shader logic, material parameters, coordinate contracts, and render states.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "036",
+    "slug": "036-water-rendering",
+    "name": "Water Rendering",
+    "primary_responsibility": "Render water surfaces, waves, reflections, refraction, depth coloration, and foam.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "037",
+    "slug": "037-volumetric-rendering",
+    "name": "Volumetric Rendering",
+    "primary_responsibility": "Render participating media, volume density, light scattering, and temporal integration.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "038",
+    "slug": "038-shadow-systems",
+    "name": "Shadow Systems",
+    "primary_responsibility": "Own shadow coverage, cascades, bias, filtering, caching, and per-light budgets.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "039",
+    "slug": "039-global-illumination",
+    "name": "Global Illumination",
+    "primary_responsibility": "Choose and validate baked/realtime indirect-light methods, probes, and lightmaps.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "040",
+    "slug": "040-particle-and-vfx-systems",
+    "name": "Particle and VFX Systems",
+    "primary_responsibility": "Build event-driven particle effects, trails, pooling, LOD, and effect budgets.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "041",
+    "slug": "041-cinematic-camera-systems",
+    "name": "Cinematic Camera Systems",
+    "primary_responsibility": "Own camera pose, framing, follow/orbit behavior, collision, shot design, and gameplay/cinematic handoff.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "042",
+    "slug": "042-post-processing-and-color-pipeline",
+    "name": "Post-Processing and Color Pipeline",
+    "primary_responsibility": "Own post-render effects, grading, display transform order, UI composition stage, and image-pipeline validation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "043",
+    "slug": "043-3d-asset-integration",
+    "name": "3D Asset Integration",
+    "primary_responsibility": "Validate imported source assets, transforms, hierarchy, materials, collisions, LODs, dependencies, and reimport safety.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "044",
+    "slug": "044-3d-modeling-pipeline",
+    "name": "3D Modeling Pipeline",
+    "primary_responsibility": "Own source geometry, silhouette, topology hygiene, modular mesh construction, pivots, and geometric LOD planning.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "045",
+    "slug": "045-texture-and-surface-authoring",
+    "name": "Texture and Surface Authoring",
+    "primary_responsibility": "Own UV-to-texture consistency, texel density, PBR map creation, baking, channel packing, and texture quality.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "046",
+    "slug": "046-character-rigging-pipeline",
+    "name": "Character Rigging Pipeline",
+    "primary_responsibility": "Prepare skeleton hierarchies, rest/bind poses, skin weights, deformation, attachments, and retarget profiles.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "047",
+    "slug": "047-ui-and-hud-engineering",
+    "name": "UI and HUD Engineering",
+    "primary_responsibility": "Own player-facing screens, HUD layout, responsive navigation, input/focus behavior, and presentation states.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "048",
+    "slug": "048-inventory-architecture",
+    "name": "Inventory Architecture",
+    "primary_responsibility": "Own item definitions/instances, stacks, containers, slots, equipment constraints, and atomic inventory operations.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "049",
+    "slug": "049-crafting-and-recipe-systems",
+    "name": "Crafting and Recipe Systems",
+    "primary_responsibility": "Own recipe schemas, ingredient allocation, station constraints, crafting queues, and input/output transactions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "050",
+    "slug": "050-in-game-economy-simulation",
+    "name": "In-Game Economy Simulation",
+    "primary_responsibility": "Own game currencies, reward sources, spending sinks, progression prices, flow analysis, and balance telemetry.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "051",
+    "slug": "051-trading-and-ownership-systems",
+    "name": "Trading and Ownership Systems",
+    "primary_responsibility": "Own player-to-player exchange sessions, item reservation, mutual confirmation, atomic ownership transfer, and recovery.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "052",
+    "slug": "052-quest-and-objective-frameworks",
+    "name": "Quest and Objective Frameworks",
+    "primary_responsibility": "Own quest definitions, prerequisite graphs, event-driven objective progress, lifecycle transitions, and completion idempotency.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "053",
+    "slug": "053-dialogue-and-conversation-systems",
+    "name": "Dialogue and Conversation Systems",
+    "primary_responsibility": "Own branching dialogue graphs, conditions, choices, conversation sessions, localization keys, and interruption cleanup.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "054",
+    "slug": "054-save-and-load-architecture",
+    "name": "Save and Load Architecture",
+    "primary_responsibility": "Own durable save schemas, snapshots, write safety, migrations, concurrent writers, and corruption recovery.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "055",
+    "slug": "055-loot-and-reward-distribution",
+    "name": "Loot and Reward Distribution",
+    "primary_responsibility": "Own gameplay reward eligibility, table selection, deterministic validation, duplicate handling, and grant integrity.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "056",
+    "slug": "056-progression-and-skill-trees",
+    "name": "Progression and Skill Trees",
+    "primary_responsibility": "Own XP tracks, level curves, unlock graphs, skill ranks, respec rules, and progression migration.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "057",
+    "slug": "057-tutorial-and-onboarding-design",
+    "name": "Tutorial and Onboarding Design",
+    "primary_responsibility": "Own contextual teaching flows, practice steps, skip/replay policy, accessibility, and learning validation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "058",
+    "slug": "058-multiplayer-networking-architecture",
+    "name": "Multiplayer Networking Architecture",
+    "primary_responsibility": "Own client/server topology, authority boundaries, transports, session lifecycle, and network message contracts.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "059",
+    "slug": "059-state-replication-and-synchronization",
+    "name": "State Replication and Synchronization",
+    "primary_responsibility": "Own network entity identity, authoritative snapshots/deltas, relevancy, lifecycle, and peer convergence.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "060",
+    "slug": "060-multiplayer-prediction-and-reconciliation",
+    "name": "Multiplayer Prediction and Reconciliation",
+    "primary_responsibility": "Own client prediction, input history, authoritative correction, replay, visual smoothing, and remote interpolation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "061",
+    "slug": "061-matchmaking-and-session-allocation",
+    "name": "Matchmaking and Session Allocation",
+    "primary_responsibility": "Form fair, latency-aware matches with queue lifecycle, atomic reservations, and server allocation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "062",
+    "slug": "062-lobby-and-party-systems",
+    "name": "Lobby and Party Systems",
+    "primary_responsibility": "Own party membership, invitations, ready checks, lobby state, reconnect, and match handoff.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "063",
+    "slug": "063-dedicated-server-operations",
+    "name": "Dedicated Server Operations",
+    "primary_responsibility": "Operate headless authoritative servers through startup, health, admission, drain, deployment, and recovery.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "064",
+    "slug": "064-persistent-online-world-architecture",
+    "name": "Persistent Online World Architecture",
+    "primary_responsibility": "Maintain durable shared-world state with partition authority, leases, scheduled simulation, and recovery.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "065",
+    "slug": "065-multiplayer-security-and-trust-boundaries",
+    "name": "Multiplayer Security and Trust Boundaries",
+    "primary_responsibility": "Threat-model game clients and services; validate untrusted requests, permissions, replay, and transaction integrity.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "066",
+    "slug": "066-multiplayer-observability",
+    "name": "Multiplayer Observability",
+    "primary_responsibility": "Correlate multiplayer journeys with privacy-aware logs, metrics, traces, network indicators, and runbooks.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_audit_roblox_authority"
+    ]
+  },
+  {
+    "id": "067",
+    "slug": "067-game-audio-architecture",
+    "name": "Game Audio Architecture",
+    "primary_responsibility": "Own sound-event routing, buses, voice budgets, asset lifecycle, mixing, and cleanup.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "068",
+    "slug": "068-spatial-audio-and-acoustics",
+    "name": "Spatial Audio and Acoustics",
+    "primary_responsibility": "Model listener/source positioning, attenuation, obstruction, occlusion, rooms, portals, and reverb.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "069",
+    "slug": "069-interactive-music-systems",
+    "name": "Interactive Music Systems",
+    "primary_responsibility": "Coordinate adaptive score states, layered stems, beat-aware transitions, and interruption recovery.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "070",
+    "slug": "070-footstep-and-surface-audio",
+    "name": "Footstep and Surface Audio",
+    "primary_responsibility": "Match contact events to locomotion, ground material, character type, and controlled sound variation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "071",
+    "slug": "071-voice-and-dialogue-audio-pipeline",
+    "name": "Voice and Dialogue Audio Pipeline",
+    "primary_responsibility": "Own recorded voice production, dialogue asset identity, edit/QC, locale variants, cue integration, and subtitle timing.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "072",
+    "slug": "072-environmental-soundscapes",
+    "name": "Environmental Soundscapes",
+    "primary_responsibility": "Compose layered ambient environments, reactive events, zone transitions, and world-state-driven sound beds.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "073",
+    "slug": "073-audio-performance-optimization",
+    "name": "Audio Performance Optimization",
+    "primary_responsibility": "Profile and optimize audio CPU, voice concurrency, decode, streaming, memory, and playback latency.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "074",
+    "slug": "074-accessibility-engineering",
+    "name": "Accessibility Engineering",
+    "primary_responsibility": "Engineer and verify product-wide access features, alternative interaction, sensory controls, and assistive compatibility.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "075",
+    "slug": "075-haptics-and-controller-feedback",
+    "name": "Haptics and Controller Feedback",
+    "primary_responsibility": "Design configurable, capability-aware tactile feedback patterns for supported devices and gameplay events.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "076",
+    "slug": "076-cpu-performance-optimization",
+    "name": "CPU Performance Optimization",
+    "primary_responsibility": "Profile and reduce CPU frame cost across simulation, scripting, physics, animation, and job scheduling.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "077",
+    "slug": "077-gpu-performance-optimization",
+    "name": "GPU Performance Optimization",
+    "primary_responsibility": "Profile and reduce GPU frame cost across shaders, geometry, overdraw, bandwidth, and render passes.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "078",
+    "slug": "078-memory-and-resource-optimization",
+    "name": "Memory and Resource Optimization",
+    "primary_responsibility": "Budget allocations, diagnose leaks, bound caches, and manage CPU/GPU resource lifetimes and residency.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "079",
+    "slug": "079-mobile-game-optimization",
+    "name": "Mobile Game Optimization",
+    "primary_responsibility": "Optimize device-tier performance, thermal behavior, battery, frame pacing, touch, and mobile lifecycle.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "080",
+    "slug": "080-loading-and-asset-streaming-optimization",
+    "name": "Loading and Asset Streaming Optimization",
+    "primary_responsibility": "Optimize startup, dependency-aware asynchronous loading, prefetch, cancellation, transitions, and unload.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "081",
+    "slug": "081-automated-gameplay-testing",
+    "name": "Automated Gameplay Testing",
+    "primary_responsibility": "Build repeatable gameplay tests, test fixtures, and deterministic scenarios.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "082",
+    "slug": "082-debugging-and-root-cause-analysis",
+    "name": "Debugging and Root-Cause Analysis",
+    "primary_responsibility": "Reproduce faults, isolate causes, and produce evidence-backed fixes.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "083",
+    "slug": "083-regression-and-compatibility-testing",
+    "name": "Regression and Compatibility Testing",
+    "primary_responsibility": "Protect existing behavior across versions, devices, and supported configurations.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "084",
+    "slug": "084-build-and-release-engineering",
+    "name": "Build and Release Engineering",
+    "primary_responsibility": "Automate builds, versioning, packaging, signing workflows, and release validation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "085",
+    "slug": "085-cross-platform-porting",
+    "name": "Cross-Platform Porting",
+    "primary_responsibility": "Adapt game systems and content to platform-specific capabilities and constraints.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "086",
+    "slug": "086-editor-and-developer-tooling",
+    "name": "Editor and Developer Tooling",
+    "primary_responsibility": "Build custom editor utilities that make content and development workflows safer and faster.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "087",
+    "slug": "087-visual-scripting-and-node-graphs",
+    "name": "Visual Scripting and Node Graphs",
+    "primary_responsibility": "Design reusable visual scripts, graph conventions, and graph debugging practices.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "088",
+    "slug": "088-asset-pipeline-automation",
+    "name": "Asset Pipeline Automation",
+    "primary_responsibility": "Automate import rules, validation, naming, conversion, and content processing.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status",
+      "gameforge_check_asset_manifest"
+    ]
+  },
+  {
+    "id": "089",
+    "slug": "089-modding-and-user-generated-content",
+    "name": "Modding and User-Generated Content",
+    "primary_responsibility": "Design extensible content formats, mod boundaries, and user-content validation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "090",
+    "slug": "090-plugin-and-extension-architecture",
+    "name": "Plugin and Extension Architecture",
+    "primary_responsibility": "Build modular plugin APIs, lifecycle hooks, compatibility rules, and extension points.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "091",
+    "slug": "091-localization-and-internationalization",
+    "name": "Localization and Internationalization",
+    "primary_responsibility": "Prepare text, UI, fonts, layouts, and content for multiple languages and regions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "092",
+    "slug": "092-game-analytics-and-telemetry",
+    "name": "Game Analytics and Telemetry",
+    "primary_responsibility": "Define privacy-aware events, funnels, retention measurements, and telemetry validation.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "093",
+    "slug": "093-game-production-and-task-planning",
+    "name": "Game Production and Task Planning",
+    "primary_responsibility": "Break game goals into milestones, dependencies, risks, and reviewable deliverables.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "094",
+    "slug": "094-game-design-research-and-benchmarking",
+    "name": "Game Design Research and Benchmarking",
+    "primary_responsibility": "Research references, compare mechanics, and convert findings into testable design decisions.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "095",
+    "slug": "095-procedural-narrative-systems",
+    "name": "Procedural Narrative Systems",
+    "primary_responsibility": "Generate story structures, narrative variables, and authored-content combinations.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "096",
+    "slug": "096-survival-and-needs-simulation",
+    "name": "Survival and Needs Simulation",
+    "primary_responsibility": "Model hunger-like needs, shelter, temperature, fatigue, and survival pacing as game systems.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "097",
+    "slug": "097-ecosystem-and-creature-simulation",
+    "name": "Ecosystem and Creature Simulation",
+    "primary_responsibility": "Model creature populations, behavior cycles, resources, and ecological feedback loops.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "098",
+    "slug": "098-game-monetization-design",
+    "name": "Game Monetization Design",
+    "primary_responsibility": "Design transparent pricing, cosmetic content, progression offers, and player-respectful monetization.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "099",
+    "slug": "099-game-data-and-configuration-architecture",
+    "name": "Game Data and Configuration Architecture",
+    "primary_responsibility": "Structure data-driven definitions, schemas, validation, and runtime configuration.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  },
+  {
+    "id": "100",
+    "slug": "100-game-project-recovery-and-migration",
+    "name": "Game Project Recovery and Migration",
+    "primary_responsibility": "Safely diagnose, restore, upgrade, and migrate existing game projects and their assets.",
+    "mcp_tools": [
+      "gameforge_inspect_project",
+      "gameforge_read_project_file",
+      "gameforge_create_new_file",
+      "gameforge_validate_project",
+      "gameforge_run_checks",
+      "gameforge_git_status"
+    ]
+  }
+]

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Multiplayer Prediction and Reconciliation"
-  short_description: "Reduce perceived latency with prediction and server correction"
-  default_prompt: "Use $060-multiplayer-prediction-and-reconciliation to design or debug client prediction, input history, server correction and remote interpolation."

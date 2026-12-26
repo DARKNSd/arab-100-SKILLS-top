@@ -1,4 +1,0 @@
-interface:
-  display_name: "Visual Scripting and Node Graphs"
-  short_description: "Own visual graph semantics, reusable nodes, data flow, execution order, and graph debugging"
-  default_prompt: "Apply Visual Scripting and Node Graphs to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."

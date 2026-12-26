@@ -1,4 +1,0 @@
-interface:
-  display_name: "Cave and Underground Generation"
-  short_description: "Generate connected caves, tunnels and chambers"
-  default_prompt: "Use $013-cave-and-underground-generation to design or validate a traversable cave network."

@@ -70,3 +70,28 @@ GPU rendering cost belongs to 077; memory residency and allocation strategy belo
 - 079 Mobile Game Optimization — integrates CPU results with thermal and battery constraints.
 ## Version notes
 Last reviewed: 2026-12-26. Profiler labels and threading APIs vary by engine/version; validate with the target build.
+## GameForge live tools
+
+Native Agent Skill discovered by Claude Code and Gemini CLI, backed by the shared local MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Workflow
+1. Inspect the selected project and engine using gameforge_inspect_project.
+2. Read only necessary bounded files with gameforge_read_project_file; do not read credentials.
+3. Follow this skill's workflow and define ownership, interface, performance budget, validation and rollback.
+4. Edit existing files through native editor tools and review the diff. gameforge_create_new_file creates only missing files and refuses overwrite.
+5. Run project validation and the narrowest relevant gameforge_run_checks profile.
+6. Report repository changes using gameforge_git_status.
+
+### Evidence and limitations
+Report exactly what ran and what it showed. Static validation, profiling plans, unit tests, editor builds and device measurements are different. Do not claim frame-rate, memory, battery or loading improvement without a baseline and measurement.
+
+### Approval
+No delete/overwrite, arbitrary shell, deployment, publishing, data reset or history rewriting is available through the MCP tools.

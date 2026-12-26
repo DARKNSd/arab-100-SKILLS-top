@@ -146,3 +146,29 @@ This is an example brief, not a modeling software preset.
 ## Version notes
 
 Last reviewed: 2026-12-26. Blender 5.4 mesh structure and current Roblox/Godot/Unreal import references were checked. Mesh budgets and importer limits vary by platform and engine release. No model was created or exported during authoring.
+## GameForge live tools
+
+This specialist is discovered natively by Claude Code and Gemini CLI. Its local executable operations use the shared GameForge MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+- gameforge_check_asset_manifest
+
+### Workflow
+1. Inspect the selected project with gameforge_inspect_project.
+2. Read only relevant bounded files using gameforge_read_project_file; avoid secrets.
+3. Follow the specialist's workflow and define ownership, contracts, acceptance tests, and rollback.
+4. Edit existing files through the coding client's editor and review the diff. gameforge_create_new_file only creates new files, refuses overwrite, and defaults to dry-run.
+5. Run gameforge_validate_project and the smallest relevant gameforge_run_checks profile.
+6. Use gameforge_git_status to inspect final changes.
+
+### Evidence
+Report actual files, tools, output, test environments, and untested paths. Separate static checks, unit tests, engine builds, editor validation, and live multi-client tests. Never infer success from generated source alone.
+
+### Approval boundary
+No deletion, overwriting, data reset, deployment, publishing, or history rewrite through the base tools. Destructive work requires explicit approval and a backup.

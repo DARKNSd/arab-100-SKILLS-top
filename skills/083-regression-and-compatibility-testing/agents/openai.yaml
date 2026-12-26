@@ -1,4 +1,0 @@
-interface:
-  display_name: "Regression and Compatibility Testing"
-  short_description: "Own release regression suites, compatibility matrices, risk-based coverage, and evidence"
-  default_prompt: "Apply Regression and Compatibility Testing to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."

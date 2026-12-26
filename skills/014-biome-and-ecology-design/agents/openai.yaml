@@ -1,4 +1,0 @@
-interface:
-  display_name: "Biome and Ecology Design"
-  short_description: "Define biome identity and ecological placement rules"
-  default_prompt: "Use $014-biome-and-ecology-design to create or debug biome profiles, transitions, and habitat rules."

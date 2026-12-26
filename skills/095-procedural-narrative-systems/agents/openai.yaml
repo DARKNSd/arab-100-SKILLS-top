@@ -1,4 +1,0 @@
-interface:
-  display_name: "Procedural Narrative Systems"
-  short_description: "Own runtime narrative generation, story grammars, authored fragments, constraints, and coherence validation"
-  default_prompt: "Apply Procedural Narrative Systems to the provided game project. Inspect constraints, define simulation rules, and validate acceptance criteria with repeatable evidence."

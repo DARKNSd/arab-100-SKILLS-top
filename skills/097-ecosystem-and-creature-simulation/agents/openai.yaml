@@ -1,4 +1,0 @@
-interface:
-  display_name: "Ecosystem and Creature Simulation"
-  short_description: "Own ecological populations, habitats, resource cycles, migration, and systemic creature interactions"
-  default_prompt: "Apply Ecosystem and Creature Simulation to the provided game project. Preserve existing work, inspect constraints, define a safe plan, and validate acceptance criteria."

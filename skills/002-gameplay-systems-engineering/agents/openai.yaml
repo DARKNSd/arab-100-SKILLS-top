@@ -1,4 +1,0 @@
-interface:
-  display_name: "Gameplay Systems Engineering"
-  short_description: "Turn gameplay rules into testable systems"
-  default_prompt: "Use $002-gameplay-systems-engineering to design or debug this gameplay system."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Particle and VFX Systems"
-  short_description: "Build reusable particle effects and lifecycle budgets"
-  default_prompt: "Use $040-particle-and-vfx-systems to design, implement or optimize gameplay particles and visual-effect lifecycles."

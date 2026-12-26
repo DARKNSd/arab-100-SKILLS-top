@@ -1,4 +1,0 @@
-interface:
-  display_name: "Footstep and Surface Audio"
-  short_description: "Build responsive footstep systems using animation events, physical surface classification, material-specific variat"
-  default_prompt: "Apply Footstep and Surface Audio to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

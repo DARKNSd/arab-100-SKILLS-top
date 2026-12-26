@@ -1,4 +1,0 @@
-interface:
-  display_name: "Physics Interaction Engineering"
-  short_description: "Fix collisions, triggers, forces, and constraints"
-  default_prompt: "Use $005-physics-interaction-engineering to debug this physics interaction."

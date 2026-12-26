@@ -87,3 +87,29 @@ Do not use this skill for general SFX routing, spatial propagation, or unlicense
 
 ## Version notes
 Middleware synchronization and engine scheduling APIs change. Verify timing precision and platform behavior for the shipped version.
+
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI. Real local helper operations run through the shared MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Workflow
+1. Inspect project root and engine with gameforge_inspect_project.
+2. Read bounded relevant files using gameforge_read_project_file; avoid secrets.
+3. Execute this specialist's workflow with explicit ownership, interfaces, budgets, acceptance checks, and rollback.
+4. Edit existing source with the coding client's native editor and inspect the diff. gameforge_create_new_file creates only new paths and refuses overwrite.
+5. Run gameforge_validate_project and the most focused gameforge_run_checks profile.
+6. Check the final repository state with gameforge_git_status.
+
+### Evidence
+Report actual file changes, checks, output and untested platform/runtime cases. Static checks do not prove engine rendering or gameplay. Do not claim a performance improvement without measurements.
+
+### Approval
+No delete/overwrite, arbitrary shell, data reset, deployment, publishing or history rewrite is exposed. Ask before destructive changes.

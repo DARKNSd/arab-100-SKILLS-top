@@ -130,3 +130,32 @@ Keep perception, memory, decision selection, action execution, and lifecycle own
 ## Version notes
 
 Last reviewed 2026-12-26. Engine AI packages and lifecycle APIs change independently of the general architecture. Verify the project's exact package version; no single navigation or behavior feature provides the whole architecture described here.
+
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI. Local operations run through the shared GameForge MCP server; this file is not executable by itself.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Execution workflow
+1. Call gameforge_inspect_project and verify project root, engine and structure.
+2. Use gameforge_read_project_file for bounded source/config inspection; never request secrets.
+3. Follow the specialist workflow and define ownership, interfaces, acceptance checks and rollback.
+4. Edit existing files with the client's native editor and review the diff. gameforge_create_new_file creates only new files, refuses overwrites and defaults to dry-run.
+5. Run gameforge_validate_project and the narrowest suitable gameforge_run_checks profile. Mark unavailable engine tools as not run.
+6. Use gameforge_git_status to report the final branch and working tree.
+
+### Evidence required
+- Report actual files, behavior, checks run and results.
+- Separate static review, unit tests, engine build/editor launch and live multiplayer tests.
+- For networking, verify server authority and observer convergence separately.
+- File creation alone is not proof of a working feature.
+
+### Safety boundary
+No deletion, overwrite, database reset, deployment, publishing or history rewriting through these tools. Destructive actions need approval and a recovery point.

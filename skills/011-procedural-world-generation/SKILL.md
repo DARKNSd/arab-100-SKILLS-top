@@ -128,3 +128,33 @@ Use deterministic seeds and explicit generation stages; separate macro layout fr
 ## Version notes
 
 Last reviewed 2026-12-26. This is an engine-agnostic process guide, not a claim that one generation API is supported identically across engines. Verify the exact engine version and whether each generator runs in editor, at build time, or in packaged runtime.
+
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI. Local operations run through the shared GameForge MCP server; this file is not an executable program alone.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+- gameforge_check_asset_manifest
+
+### Execution workflow
+1. Call gameforge_inspect_project and verify project root, engine and structure.
+2. Use gameforge_read_project_file for bounded source/config inspection; never request credentials or secrets.
+3. Follow this skill's process and define state ownership, interfaces, acceptance checks and rollback.
+4. Edit existing files with the coding client's native editor and review its diff. gameforge_create_new_file only creates new files, refuses overwrite and defaults to dry-run.
+5. Run gameforge_validate_project and the narrowest gameforge_run_checks profile. Report missing engine tools as not run.
+6. Use gameforge_git_status to summarize final branch and working tree.
+
+### Evidence required
+- Report actual files changed, behavior, tools/checks run and output.
+- Distinguish static review, unit tests, engine build, editor launch and live multi-client testing.
+- Verify authoritative state and remote-client convergence separately for multiplayer.
+- File creation alone does not prove a feature works.
+
+### Safety boundary
+Do not delete or overwrite files, reset saves, deploy, publish or rewrite history through these tools. Destructive operations require explicit approval and a recovery point.

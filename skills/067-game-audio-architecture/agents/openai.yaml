@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game Audio Architecture"
-  short_description: "Architect sound event routing, buses, voice management, asset loading, spatialization hooks, mixing, and audio life"
-  default_prompt: "Apply Game Audio Architecture to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Spatial Audio and Acoustics"
-  short_description: "Implement 3D sound positioning, attenuation, listener behavior, occlusion, reverberation zones, and acoustic transi"
-  default_prompt: "Apply Spatial Audio and Acoustics to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

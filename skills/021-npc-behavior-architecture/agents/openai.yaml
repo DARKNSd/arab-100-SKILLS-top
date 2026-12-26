@@ -1,4 +1,0 @@
-interface:
-  display_name: "NPC Behavior Architecture"
-  short_description: "Design reusable perception, memory and decision systems"
-  default_prompt: "Use $021-npc-behavior-architecture to design or debug reusable NPC decision architecture."

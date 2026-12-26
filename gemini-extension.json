@@ -1,0 +1,14 @@
+{
+  "name": "gameforge-studio",
+  "version": "2.0.0",
+  "description": "100 game-development skills and local MCP tools",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "gameforge": {
+      "command": "node",
+      "args": [
+        "${extensionPath}${/}runtime${/}launcher.mjs"
+      ]
+    }
+  }
+}

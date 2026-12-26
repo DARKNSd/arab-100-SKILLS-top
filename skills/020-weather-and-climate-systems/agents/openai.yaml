@@ -1,4 +1,0 @@
-interface:
-  display_name: "Weather and Climate Systems"
-  short_description: "Simulate regional weather and gameplay conditions"
-  default_prompt: "Use $020-weather-and-climate-systems to design or debug dynamic weather, seasons, and gameplay effects."

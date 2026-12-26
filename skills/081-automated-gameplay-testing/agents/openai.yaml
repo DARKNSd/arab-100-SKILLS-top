@@ -1,4 +1,0 @@
-interface:
-  display_name: "Automated Gameplay Testing"
-  short_description: "Own deterministic gameplay scenarios, fixtures, assertions, and repeatable test runs"
-  default_prompt: "Apply Automated Gameplay Testing to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."

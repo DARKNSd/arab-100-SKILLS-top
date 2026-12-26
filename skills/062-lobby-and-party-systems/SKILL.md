@@ -90,3 +90,28 @@ Do not use this skill for rating-based candidate selection (061), persistent wor
 
 ## Version notes
 Lobby, party, and teleport features are provider-dependent. Verify platform limits, cross-play support, and current SDK status for the target release.
+
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI with local operations supplied by the shared MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+- gameforge_audit_roblox_authority
+
+### Execution workflow
+1. Inspect the actual project root and engine using gameforge_inspect_project.
+2. Read relevant bounded files with gameforge_read_project_file; never request secrets.
+3. Apply the specialist workflow and define authoritative state owner, network/API contracts, failure/retry handling, and acceptance tests.
+4. Use the native coding client editor for existing-file changes and inspect the diff. gameforge_create_new_file creates new files only and refuses overwrites.
+5. Run gameforge_validate_project and the narrowest relevant gameforge_run_checks profile.
+6. For multiplayer, do not substitute static inspection for a two-client runtime test; verify server state and observer convergence separately.
+7. Use gameforge_git_status and report evidence.
+
+### Evidence and safety
+State exact files, tests actually run, observed output, and untested network/runtime paths. The Roblox authority scanner is heuristic and not a security proof. The base tools do not delete, overwrite, publish, deploy, reset data or rewrite Git history.

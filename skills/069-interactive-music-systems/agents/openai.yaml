@@ -1,4 +1,0 @@
-interface:
-  display_name: "Interactive Music Systems"
-  short_description: "Design adaptive game scores with layered stems, intensity states, transition rules, synchronization points, and int"
-  default_prompt: "Apply Interactive Music Systems to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."

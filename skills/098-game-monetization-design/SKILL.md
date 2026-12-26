@@ -92,3 +92,28 @@ Payment processing, receipts, entitlement verification, and transaction security
 
 ## Version notes
 Last reviewed: 2026-12-26. Store policies, payment rules, consumer protections, and regional requirements change; re-check them for every target platform and release region.
+## GameForge live tools
+
+Native specialist Agent Skill for Claude Code and Gemini CLI with local operations supplied by the shared GameForge MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Workflow
+1. Inspect the selected project with gameforge_inspect_project.
+2. Read relevant bounded files using gameforge_read_project_file and avoid secret files.
+3. Follow the specialist workflow, defining owners, interfaces, acceptance checks and rollback.
+4. Use native editor tools for existing files and review diffs. gameforge_create_new_file creates only new paths and refuses overwrite.
+5. Run project validation and the narrowest relevant gameforge_run_checks profile.
+6. Review final Git state using gameforge_git_status.
+
+### Evidence
+Report exact changes and actual tool/test output. Separate design recommendations, static review, unit tests, builds, editor launch and runtime verification. Never claim a game is complete because files exist.
+
+### Approval boundary
+No file deletion/overwrite, data reset, publish, deploy or history rewrite through the MCP server. Require explicit approval and a recovery point for destructive actions.

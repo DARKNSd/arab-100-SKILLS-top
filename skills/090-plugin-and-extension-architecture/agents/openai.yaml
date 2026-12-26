@@ -1,4 +1,0 @@
-interface:
-  display_name: "Plugin and Extension Architecture"
-  short_description: "Own stable extension APIs, plugin registration, lifecycle, dependency contracts, and compatibility isolation"
-  default_prompt: "Apply Plugin and Extension Architecture to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."

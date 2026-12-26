@@ -1,4 +1,0 @@
-interface:
-  display_name: "Debugging and Root-Cause Analysis"
-  short_description: "Own defect reproduction, evidence collection, causal isolation, and fix verification"
-  default_prompt: "Apply Debugging and Root-Cause Analysis to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."

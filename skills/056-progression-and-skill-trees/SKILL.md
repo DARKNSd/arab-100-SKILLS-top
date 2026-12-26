@@ -152,3 +152,26 @@ This is a sample schema, not an engine asset format.
 ## Version notes
 
 Last reviewed: 2026-12-26. Unity 6, Roblox DataStore/security, Godot 4.5 Resources, and Unreal data-asset references were checked. Progression formulas and persistence are project-specific. No progression data or player build was executed.
+## GameForge live tools
+
+Native Agent Skill for Claude Code and Gemini CLI with local operations supplied by the shared MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Execution workflow
+1. Inspect the actual project root and engine using gameforge_inspect_project.
+2. Read relevant bounded files with gameforge_read_project_file; never request secrets.
+3. Apply the specialist workflow and define authoritative state owner, network/API contracts, failure/retry handling, and acceptance tests.
+4. Use the native coding client editor for existing-file changes and inspect the diff. gameforge_create_new_file creates new files only and refuses overwrites.
+5. Run gameforge_validate_project and the narrowest relevant gameforge_run_checks profile.
+6. For multiplayer, do not substitute static inspection for a two-client runtime test; verify server state and observer convergence separately.
+7. Use gameforge_git_status and report evidence.
+
+### Evidence and safety
+State exact files, tests actually run, observed output, and untested network/runtime paths. The Roblox authority scanner is heuristic and not a security proof. The base tools do not delete, overwrite, publish, deploy, reset data or rewrite Git history.

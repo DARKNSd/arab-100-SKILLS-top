@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game Production and Task Planning"
-  short_description: "Own game scope breakdown, milestones, dependency plans, risk registers, review gates, and production cadence"
-  default_prompt: "Apply Game Production and Task Planning to the provided game project. Inspect constraints, define the approach, and validate acceptance criteria with clear evidence."

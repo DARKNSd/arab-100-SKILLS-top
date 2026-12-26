@@ -129,3 +129,29 @@ Keep procedural pose offsets separate from the authored base pose and define a s
 ## Version notes
 
 Last reviewed 2026-12-26. Animation update order, rigging packages, animation-thread behavior, and procedural pose APIs vary significantly by engine release. Verify the pinned version and profile the target platform before adopting per-bone procedural work.
+
+## GameForge live tools
+
+This is a native specialist Agent Skill for Claude Code and Gemini CLI. Real local operations are provided by the shared GameForge MCP server.
+
+### Available operations
+- gameforge_inspect_project
+- gameforge_read_project_file
+- gameforge_create_new_file
+- gameforge_validate_project
+- gameforge_run_checks
+- gameforge_git_status
+
+### Required workflow
+1. Inspect the target with gameforge_inspect_project and confirm the root and engine.
+2. Read relevant bounded files with gameforge_read_project_file; do not request credentials or secrets.
+3. Apply the specialist workflow after defining state ownership, interface boundaries, acceptance criteria and rollback.
+4. Use native editor tools for existing-file edits and inspect the diff. gameforge_create_new_file only creates new files, refuses overwrite and defaults to dry-run.
+5. Run gameforge_validate_project and the narrowest relevant gameforge_run_checks profile.
+6. Check final branch and changes with gameforge_git_status.
+
+### Proof of completion
+Report exact changes, actual tool calls, test output, and untested runtime cases. Static review, unit testing, engine builds, editor launch, and live multiplayer are separate evidence levels. Do not claim a feature works because its file exists.
+
+### Approval boundary
+Do not delete, overwrite, publish, deploy, reset data, or rewrite history through the base MCP tools. Ask for approval and preserve a rollback point for destructive work.

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Multiplayer Security and Trust Boundaries"
-  short_description: "Threat-model multiplayer clients and services, validate untrusted requests, protect authority, and prevent replay, "
-  default_prompt: "Apply Multiplayer Security and Trust Boundaries to the provided game project. Inspect constraints, define the design, implement a reviewable plan, and validate the stated acceptance criteria."

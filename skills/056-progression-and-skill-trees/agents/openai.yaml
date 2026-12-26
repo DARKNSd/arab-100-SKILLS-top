@@ -1,4 +1,0 @@
-interface:
-  display_name: "Progression and Skill Trees"
-  short_description: "Build unlock graphs, upgrade rules and player progression"
-  default_prompt: "Use $056-progression-and-skill-trees to design or debug experience curves, unlock graphs, skill nodes, upgrades and respec rules."
