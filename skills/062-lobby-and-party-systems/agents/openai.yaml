@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lobby and Party Systems"
+  short_description: "Design party membership, invitations, ready checks, lobby state, host migration policy, and seamless handoff into a"
+  default_prompt: "Apply Lobby and Party Systems to the provided game project. Inspect constraints, define the design, implement a reviewable plan, and validate the stated acceptance criteria."
