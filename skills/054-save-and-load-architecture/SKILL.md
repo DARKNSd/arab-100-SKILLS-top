@@ -1,5 +1,5 @@
 ---
-name: save-and-load-architecture
+name: 054-save-and-load-architecture
 description: >
   Designs durable game-state persistence: save schemas, snapshots, checkpoints,
   write scheduling, atomicity, version migrations, corruption handling, cloud
