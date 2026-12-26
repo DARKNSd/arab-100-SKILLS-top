@@ -1,5 +1,5 @@
 ---
-name: inverse-kinematics
+name: 032-inverse-kinematics
 description: >
   Designs inverse-kinematics solvers and target constraints for character limbs,
   look-at, foot placement, hand interaction, and rig-aware contact. Use when a
