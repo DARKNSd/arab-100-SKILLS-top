@@ -66,16 +66,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 058 | Multiplayer Networking Architecture | Own client/server topology, authority boundaries, transports, session lifecycle, and network message contracts. | Authored · structural checks passed |
 | 059 | State Replication and Synchronization | Own network entity identity, authoritative snapshots/deltas, relevancy, lifecycle, and peer convergence. | Authored · structural checks passed |
 | 060 | Multiplayer Prediction and Reconciliation | Own client prediction, input history, authoritative correction, replay, visual smoothing, and remote interpolation. | Authored · structural checks passed |
-| 061 | Matchmaking and Session Allocation | Group players into sessions and manage session lifecycle and allocation. | Planned |
-| 062 | Lobby and Party Systems | Manage parties, invitations, ready states, and pre-game flows. | Planned |
-| 063 | Dedicated Server Engineering | Build headless game servers, lifecycle management, and server-side simulation. | Planned |
-| 064 | Persistent Online-World Backend | Design services and data ownership for persistent shared game worlds. | Planned |
-| 065 | Multiplayer Security and Trust | Protect game state with server authority, validation, permissions, and abuse-resistant design. | Planned |
-| 066 | Multiplayer Observability | Instrument sessions, network quality, server health, and gameplay service diagnostics. | Planned |
-| 067 | Game Audio Architecture | Organize audio events, buses, mixers, snapshots, and runtime audio ownership. | Planned |
-| 068 | Spatial and 3D Audio | Implement positional sound, attenuation, occlusion, and spatial mixing. | Planned |
-| 069 | Interactive Music Systems | Adapt music layers and transitions to gameplay state and pacing. | Planned |
-| 070 | Footstep and Surface Audio | Select movement sounds from surface data, movement state, and contact events. | Planned |
+| 061 | Matchmaking and Session Allocation | Form fair, latency-aware matches with queue lifecycle, atomic reservations, and server allocation. | Authored · structural checks passed |
+| 062 | Lobby and Party Systems | Own party membership, invitations, ready checks, lobby state, reconnect, and match handoff. | Authored · structural checks passed |
+| 063 | Dedicated Server Operations | Operate headless authoritative servers through startup, health, admission, drain, deployment, and recovery. | Authored · structural checks passed |
+| 064 | Persistent Online World Architecture | Maintain durable shared-world state with partition authority, leases, scheduled simulation, and recovery. | Authored · structural checks passed |
+| 065 | Multiplayer Security and Trust Boundaries | Threat-model game clients and services; validate untrusted requests, permissions, replay, and transaction integrity. | Authored · structural checks passed |
+| 066 | Multiplayer Observability | Correlate multiplayer journeys with privacy-aware logs, metrics, traces, network indicators, and runbooks. | Authored · structural checks passed |
+| 067 | Game Audio Architecture | Own sound-event routing, buses, voice budgets, asset lifecycle, mixing, and cleanup. | Authored · structural checks passed |
+| 068 | Spatial Audio and Acoustics | Model listener/source positioning, attenuation, obstruction, occlusion, rooms, portals, and reverb. | Authored · structural checks passed |
+| 069 | Interactive Music Systems | Coordinate adaptive score states, layered stems, beat-aware transitions, and interruption recovery. | Authored · structural checks passed |
+| 070 | Footstep and Surface Audio | Match contact events to locomotion, ground material, character type, and controlled sound variation. | Authored · structural checks passed |
 | 071 | Voice and Dialogue Audio Pipeline | Integrate recorded dialogue, voice events, subtitle timing, and localization assets. | Planned |
 | 072 | Environmental Soundscapes | Build ambient sound beds, environmental variation, and location-based audio zones. | Planned |
 | 073 | Audio Performance Optimization | Profile voices, streaming, memory, mixing cost, and platform audio limits. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–060 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–060 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 061–100 remain planned.
+IDs 001–070 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–070 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 071–100 remain planned.
