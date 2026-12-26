@@ -79,7 +79,12 @@ Do not select a heightfield simply because it is easy to sample; first check whe
 - **Unreal Engine:** inspect Landscape, Nanite compatibility/limitations for the project version, collision settings, and World Partition integration. Do not assume every landscape feature is available on every target platform.
 - **Three.js/web:** terrain is usually represented by BufferGeometry or a heightfield library; build explicit chunk LOD, skirt/seam strategy, ray/physics integration, and typed-data memory budgets.
 
-## Validation and acceptance
+## Examples
+
+- A terrain chunk changes LOD while retaining a stable ground query and avoiding visible cracks at neighbor boundaries.
+- A sculpted hill updates its collision representation without rebuilding unrelated distant terrain.
+
+## Validation
 
 - Terrain samples return consistent height, normal, material, and coordinate values at chunk edges.
 - Adjacent render chunks show no cracks, flipped faces, or unexpected normal seams.
