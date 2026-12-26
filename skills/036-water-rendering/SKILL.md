@@ -90,7 +90,9 @@ This skill owns surface appearance and rendering, not the simulation of fluid fo
 - **Unreal Engine:** evaluate the Water system/plugin and material workflow in the installed version. Confirm plugin availability, scalability, and interaction with translucent materials.
 - **Three.js:** combine mesh geometry, material/shader inputs, render targets, and a reflection approach appropriate to WebGL limits. Explicitly manage render-target size and update cadence.
 
-### Example: water material contract
+## Examples
+
+### Water material contract
 
 ~~~text
 WaterBody
