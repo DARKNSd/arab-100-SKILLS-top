@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPU Performance Optimization"
+  short_description: "Profile and reduce GPU frame cost in rendering, shaders, overdraw, bandwidth, geometry, and synchronization. N"
+  default_prompt: "Apply GPU Performance Optimization to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
