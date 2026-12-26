@@ -1,5 +1,5 @@
 ---
-name: animation-state-machine-design
+name: 031-animation-state-machine-design
 description: >
   Designs and debugs animation state graphs, transition rules, parameters, blend
   spaces, layers, interruption policy, and state observability across game engines.
