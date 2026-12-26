@@ -1,5 +1,5 @@
 ---
-name: tutorial-and-onboarding-design
+name: 057-tutorial-and-onboarding-design
 description: >
   Designs contextual learning sequences for game controls and mechanics: first-use
   guidance, practice tasks, hints, progressive disclosure, skip/replay behavior,
