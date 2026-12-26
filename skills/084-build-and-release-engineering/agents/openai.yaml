@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build and Release Engineering"
+  short_description: "Own reproducible builds, packaging, artifact validation, release gates, and rollback"
+  default_prompt: "Apply Build and Release Engineering to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."
