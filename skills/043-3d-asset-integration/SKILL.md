@@ -1,5 +1,5 @@
 ---
-name: 3d-asset-integration
+name: 043-3d-asset-integration
 description: >
   Integrates externally created 3D assets into an existing game project: formats,
   import settings, scale/axis conversion, hierarchy, pivots, materials, collision
