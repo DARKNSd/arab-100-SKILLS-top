@@ -110,13 +110,6 @@ function bindInteraction() {
     if (event.code === "KeyE" && !event.repeat) interact();
   });
   document.querySelector("#mobile-interact").addEventListener("click", interact);
-  document.querySelector("#sound-toggle").addEventListener("click", (event) => {
-    const button = event.currentTarget;
-    const muted = button.dataset.muted !== "true";
-    button.dataset.muted = String(muted);
-    button.textContent = muted ? "Sound: Off" : "Sound: On";
-    ui.toast("Sound controls will be connected in the audio stage.");
-  });
 }
 
 function resize(camera) {
@@ -148,6 +141,17 @@ function boot() {
     state = GameState.load().state;
     ui = new GameUI(player);
     ui.setState(state);
+    for (const node of world.resourceNodes) {
+      if (state.collectedNodeIds.has(node.userData.id)) {
+        node.userData.gathered = true;
+        node.visible = false;
+      }
+    }
+    if (state.beaconActivated) {
+      world.beacon.children[1].material.color.set(0x9cf5dc);
+      world.beacon.children[1].material.emissive.set(0x3de9b4);
+      world.beacon.children[1].material.emissiveIntensity = 2.4;
+    }
     bindInteraction();
     window.addEventListener("resize", () => resize(camera));
     loadingScreen.classList.add("finished");
