@@ -13,6 +13,8 @@ Create a music system that adapts to gameplay without abrupt cuts, timing drift,
 - Transition between sections, loops, stingers, and synchronized musical states.
 - Coordinate music with game events, animation, cutscenes, and player actions.
 - Manage pause, resume, save/load, and scene changes.
+### Not for
+
 Do not use this skill for general SFX routing, spatial propagation, or unlicensed music reproduction.
 
 ## Required inputs
