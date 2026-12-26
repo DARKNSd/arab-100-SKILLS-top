@@ -1,5 +1,5 @@
 ---
-name: volumetric-rendering
+name: 037-volumetric-rendering
 description: >
   Designs rendering techniques for fog, clouds, smoke, light shafts, and other
   participating media. Owns volume density, light scattering, ray integration,
