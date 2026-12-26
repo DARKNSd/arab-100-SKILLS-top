@@ -102,6 +102,16 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Design client/server topology, authority, transport, session lifecycle, and message contracts | `058-multiplayer-networking-architecture` | Network foundation, not replication algorithms or prediction |
 | Replicate authoritative entities using snapshots/deltas, relevancy, lifecycle, and baselines | `059-state-replication-and-synchronization` | State distribution/convergence, not transport setup or prediction |
 | Implement client prediction, input histories, server corrections, replay, and remote interpolation | `060-multiplayer-prediction-and-reconciliation` | Latency-hiding simulation, not topology or general replication architecture |
+| Form fair matches using queue expansion, rating/latency constraints, party integrity, reservations, and server allocation | `061-matchmaking-and-session-allocation` | Match formation and allocation, not party membership or lobby UI |
+| Manage party membership, invites, ready checks, lobby state, reconnect, and match handoff | `062-lobby-and-party-systems` | Social/pre-game coordination, not rating-based matching |
+| Operate headless game servers with startup/readiness, health, capacity, drain, rollout, and recovery | `063-dedicated-server-operations` | Process/fleet reliability, not gameplay replication algorithms |
+| Persist shared-world state across sessions with partitions, authority leases, scheduled simulation, and recovery | `064-persistent-online-world-architecture` | Long-lived world continuity, not single-player save files |
+| Threat-model multiplayer trust boundaries and validate requests, permissions, replay protection, and transactions | `065-multiplayer-security-and-trust-boundaries` | Defensive game-service security, not matchmaking policy |
+| Diagnose multiplayer reliability using correlated logs, metrics, traces, network indicators, and runbooks | `066-multiplayer-observability` | Operational insight, not analytics monetization |
+| Design sound-event APIs, buses, voice budgets, asset lifecycle, mixing, and audio cleanup | `067-game-audio-architecture` | Audio runtime foundation, not spatial acoustics or score composition |
+| Implement positional audio, attenuation, occlusion, room/portal blending, and reverberation behavior | `068-spatial-audio-and-acoustics` | Sound perception in space, not global audio routing |
+| Adapt music states and stems with beat/bar scheduling, transitions, stingers, and interruption recovery | `069-interactive-music-systems` | Adaptive score control, not sound-effect architecture |
+| Trigger footstep/landing audio from contacts and resolve surface-specific variants by locomotion state | `070-footstep-and-surface-audio` | Character contact sounds, not full animation or spatial audio architecture |
 
 ## Selection rules
 
