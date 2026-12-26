@@ -11,11 +11,15 @@ description: >
 
 # Vehicle Simulation
 
+## Outcome
+
 Build a vehicle model that produces controllable and consistent game behavior. Choose the simplest simulation that meets the game's feel and fidelity target; a robust arcade model is often better than an unstable attempt at full physical realism.
 
 ## When to use
 
 Use for cars, trucks, bikes, carts, boats, and other player-drivable vehicles when the task concerns motion, handling, suspension, traction, steering, braking, drivetrain, or contact with terrain.
+
+### Not for
 
 Do not own vehicle AI/path following, player character controllers, general object physics, destruction, or network transport. Coordinate with those specialists through explicit vehicle inputs and authoritative state.
 
@@ -78,7 +82,15 @@ Tune in this order because later systems depend on earlier stability:
 - **Unreal Engine:** determine whether the project uses Chaos Vehicles or a custom physics setup. Preserve the existing vehicle framework unless migration is requested and justified.
 - **Three.js/web:** Three.js handles rendering, not vehicle dynamics. Select and document a physics engine or implement a bounded custom model; synchronize rendered transforms from simulation state instead of treating meshes as physics.
 
-## Validation course
+## Technical guidance
+
+Establish axes, scale, mass, and timestep before adjusting handling. Tune chassis stability before suspension, steering, grip, drivetrain, and assists; keep visual wheel meshes separate from contact queries and collision state.
+
+## Examples
+
+- A handling prototype is compared in a repeatable course with fixed acceleration, constant-radius turns, braking, and surface changes; measurements are recorded before tuning assists.
+
+## Validation
 
 Create fixed test scenes or track segments for:
 - Static suspension sag on flat ground.
