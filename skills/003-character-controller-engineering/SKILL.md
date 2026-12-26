@@ -11,11 +11,15 @@ description: >
 
 # Character Controller Engineering
 
+## Outcome
+
 Build a predictable player locomotion system that feels intentional and remains stable across frame rates, collision geometry, and input devices. Preserve the project's existing movement model unless there is clear evidence that it must change.
 
 ## When to use
 
 Use for player-controlled walking, running, jumping, falling, climbing, crouching, swimming locomotion, ground snapping, slope behavior, and movement collision bugs.
+
+### Not for
 
 Do not own NPC navigation, animation graph design, inverse kinematics, ragdolls, vehicle handling, or general-purpose physics interactions. Coordinate with those specialists through explicit movement state and contact data.
 
@@ -88,7 +92,16 @@ Do not add buffering or coyote time automatically if the intended game is delibe
 - **Unreal Engine:** inspect Character Movement Component settings, movement mode, collision capsule, floor checks, and network role before writing a parallel movement loop.
 - **Three.js/web:** Three.js provides rendering/scene graph functionality, not a complete character physics controller. Identify the actual collision/physics library or implement and test a deliberate kinematic collision layer; do not mistake visual mesh intersection for collision resolution.
 
-## Acceptance test matrix
+## Technical guidance
+
+Keep locomotion state, physical contact, and animation presentation distinct. Apply movement through the engine's intended physics/update phase, define coordinate and unit conventions, and verify that grounding, slopes, steps, and air control remain stable across frame rates.
+
+## Examples
+
+- A player crosses a set of slopes and step heights while grounded state, speed, and collision response are recorded.
+- A jump is tested from stable ground, a moving platform, a ledge, and after respawn to verify input buffering and reset behavior.
+
+## Validation
 
 | Test | Expected observation |
 |---|---|
