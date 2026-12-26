@@ -12,6 +12,8 @@ Make sound sources perceptually consistent with world geometry, listener movemen
 - Implement positional emitters, attenuation, spatial blend, and listener selection.
 - Add obstruction, occlusion, portals, room sends, and reverberation zones.
 - Support interiors/exteriors, moving vehicles, large worlds, and multiple listeners.
+### Not for
+
 Do not use this skill for global event/bus architecture or adaptive score composition.
 
 ## Required inputs
