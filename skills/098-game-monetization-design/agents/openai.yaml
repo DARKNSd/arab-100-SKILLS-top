@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Monetization Design"
+  short_description: "Own transparent pricing, cosmetic offers, premium content boundaries, purchase clarity, and player-respecting value design"
+  default_prompt: "Apply Game Monetization Design to the provided game project. Preserve existing work, inspect constraints, define a safe plan, and validate acceptance criteria."
