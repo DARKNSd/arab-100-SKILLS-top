@@ -1,5 +1,5 @@
 ---
-name: water-rendering
+name: 036-water-rendering
 description: >
   Designs the visual rendering of water surfaces, including waves, normals,
   reflection, refraction, depth coloration, shoreline foam, and underwater
