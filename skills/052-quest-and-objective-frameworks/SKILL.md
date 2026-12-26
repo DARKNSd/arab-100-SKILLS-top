@@ -1,5 +1,5 @@
 ---
-name: quest-and-objective-frameworks
+name: 052-quest-and-objective-frameworks
 description: >
   Designs quest and objective data models: prerequisites, branching graphs,
   event-driven progress, repeatability, failure, completion, rewards handoff,
