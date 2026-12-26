@@ -79,7 +79,7 @@ function nearestTarget() {
 }
 
 function interact() {
-  if (!activeTarget) return;
+  if (!player?.inputEnabled || !activeTarget) return;
   if (activeTarget.type === "beacon") {
     const result = state.activateBeacon();
     if (!result.ok) {
