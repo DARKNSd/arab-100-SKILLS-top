@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facial Animation and Expression"
+  short_description: "Build facial poses, gaze and synchronized lip motion"
+  default_prompt: "Use $030-facial-animation-and-expression to design or debug character facial animation and expression."
