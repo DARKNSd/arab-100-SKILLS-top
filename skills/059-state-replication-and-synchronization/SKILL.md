@@ -101,7 +101,7 @@ This skill owns **what state is replicated, to whom, and how peers converge**, n
 
 - **Unity:** Netcode for GameObjects uses NetworkObject identity and supports replicated variables/RPC mechanisms. Choose NetworkVariables for ongoing state where appropriate and RPCs for discrete events; verify installed NGO version.
 - **Roblox Studio:** RemoteEvents are messages, not automatic arbitrary property replication. Use server-owned Instances/properties where appropriate and explicit validated remotes for custom state; keep payloads bounded.
-- **Godot:** MultiplayerSynchronizer can replicate configured properties and MultiplayerSpawner handles authority-driven node spawning. Configure replication visibility and spawn paths deliberately.
+- **Godot:** MultiplayerSynchronizer replicates configured supported properties from the multiplayer authority, while MultiplayerSpawner handles authority-driven node spawning. Configure visibility and spawn paths deliberately. Do not expect Object/Resource properties or peer-local instance IDs/RIDs to synchronize; send stable identifiers and resolve local resources on each peer.
 - **Unreal Engine:** replicated Actor properties, ownership, relevancy, and RPCs work together. Use the engine's replication facilities and inspect dormancy/relevancy behavior before building custom duplication.
 - **Three.js:** no built-in network replication exists. Implement network IDs, snapshots/deltas, lifecycle, and client state application in the application/network layer.
 
