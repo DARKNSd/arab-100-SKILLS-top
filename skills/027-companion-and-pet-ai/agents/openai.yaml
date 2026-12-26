@@ -1,0 +1,4 @@
+interface:
+  display_name: "Companion and Pet AI"
+  short_description: "Build reliable player-following pets and companions"
+  default_prompt: "Use $027-companion-and-pet-ai to design or fix companion following, commands, ownership, and recovery."
