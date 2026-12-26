@@ -2,10 +2,11 @@ import * as THREE from "three";
 import { terrainHeight, ISLAND_RADIUS } from "../world/IslandWorld.js";
 
 export class PlayerController {
-  constructor(scene, camera, domElement) {
+  constructor(scene, camera, domElement, solidColliders = []) {
     this.scene = scene;
     this.camera = camera;
     this.domElement = domElement;
+    this.solidColliders = solidColliders;
     this.position = new THREE.Vector3(0, terrainHeight(0, 0) + 0.1, 7);
     this.velocityY = 0;
     this.speed = 8.5;
@@ -122,7 +123,22 @@ export class PlayerController {
     if (move.lengthSq() > 0.001) {
       move.normalize();
       const running = this.keys.has("ShiftLeft") || this.keys.has("ShiftRight");
-      this.position.addScaledVector(move, this.speed * (running ? this.runMultiplier : 1) * delta);
+      const distance = this.speed * (running ? this.runMultiplier : 1) * delta;
+      let nextX = this.position.x + move.x * distance;
+      let nextZ = this.position.z + move.z * distance;
+      for (const collider of this.solidColliders) {
+        const dx = nextX - collider.x;
+        const dz = nextZ - collider.z;
+        const minimum = collider.radius + 0.48;
+        const separation = Math.hypot(dx, dz);
+        if (separation < minimum) {
+          const safeDistance = Math.max(separation, 0.001);
+          nextX = collider.x + (dx / safeDistance) * minimum;
+          nextZ = collider.z + (dz / safeDistance) * minimum;
+        }
+      }
+      this.position.x = nextX;
+      this.position.z = nextZ;
       this.group.rotation.y = Math.atan2(move.x, move.z);
     }
     this.velocityY -= this.gravity * delta;
