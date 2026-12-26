@@ -89,7 +89,9 @@ This skill owns shader logic and material data, not the renderer's pass scheduli
 - **Unreal Engine:** Material Editor graphs and custom HLSL nodes run within the material pipeline. Respect material domain, blend mode, shading model, and feature level.
 - **Three.js:** ShaderMaterial is a custom GLSL path associated with WebGLRenderer. Keep built-in materials as the default when suitable; verify other renderer compatibility separately.
 
-### Example: parameter contract
+## Examples
+
+### Parameter contract
 
 ~~~text
 Material: StylizedStone
