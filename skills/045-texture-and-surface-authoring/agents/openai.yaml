@@ -1,0 +1,4 @@
+interface:
+  display_name: "Texture and Surface Authoring"
+  short_description: "Create UV texture sets and PBR surface maps"
+  default_prompt: "Use $045-texture-and-surface-authoring to plan or validate UV layouts, texture sets and PBR surface maps for game assets."
