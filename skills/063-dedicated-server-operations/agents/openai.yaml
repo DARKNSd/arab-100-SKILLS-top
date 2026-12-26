@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dedicated Server Operations"
+  short_description: "Build headless game servers with controlled startup, health checks, capacity, graceful shutdown, deployment, and fl"
+  default_prompt: "Apply Dedicated Server Operations to the provided game project. Inspect constraints, define the design, implement a reviewable plan, and validate the stated acceptance criteria."
