@@ -72,6 +72,10 @@ This is pseudocode. It checks graph connectivity, not collision clearance; both 
 - Distinguish graph connectivity from physical connectivity: overlapping node bounds do not guarantee a walkable tunnel join.
 - Define safe handling for vertical drops, ladders, climbing, swimming, and one-way traversal.
 
+## Technical guidance
+
+Represent cave connectivity separately from the final mesh. Enforce minimum passage clearance, reachable entrances, bounded slope/step transitions, and explicit vertical connections; validate graph reachability before expensive geometry construction.
+
 ## Engine integration
 
 - **Unity:** inspect terrain, mesh, or voxel implementation already in the project. Keep cave graph data separate from generated mesh/collider assets and respect physics cooking constraints.
@@ -80,7 +84,12 @@ This is pseudocode. It checks graph connectivity, not collision clearance; both 
 - **Unreal Engine:** inspect Landscape holes, mesh/volume tools, PCG integration, and World Partition needs. Validate packaged runtime behavior separately from editor generation.
 - **Three.js/web:** use a mesh/voxel/implicit-surface generator suitable for the target browser. Keep cave graph generation independent so it can be tested without GPU resources.
 
-## Validation and acceptance
+## Examples
+
+- A generated cave graph guarantees every required chamber is reachable from an entrance before corridors are meshed.
+- A narrow branch that violates the configured player-clearance rule is regenerated or removed before finalization.
+
+## Validation
 
 - Every required entrance and exit is connected according to the intended graph.
 - Realized geometry has continuous floor/ceiling joins and no accidental gaps.
