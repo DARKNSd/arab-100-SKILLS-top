@@ -4,10 +4,12 @@ on:
   push:
     paths:
       - "skills/**"
+      - "evaluations/**"
       - "catalog/**"
       - "router/**"
       - "README.md"
       - "scripts/validate_skills.py"
+      - "scripts/validate_routing_cases.py"
       - ".github/workflows/validate-skills.yml"
   pull_request:
     paths:
@@ -34,3 +36,5 @@ jobs:
           python-version: "3.12"
       - name: Validate all 100 skills
         run: python scripts/validate_skills.py
+      - name: Validate 100 routing evaluation cases
+        run: python scripts/validate_routing_cases.py
