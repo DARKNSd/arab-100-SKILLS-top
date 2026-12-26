@@ -1,0 +1,4 @@
+interface:
+  display_name: "Save and Load Architecture"
+  short_description: "Persist game state, version saves and recover safely"
+  default_prompt: "Use $054-save-and-load-architecture to design or debug save schemas, checkpoints, asynchronous writes, migrations and recovery."
