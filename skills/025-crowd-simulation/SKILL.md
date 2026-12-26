@@ -107,7 +107,7 @@ Do not let the avoidance solver silently rewrite the global destination or gamep
 - Unity: [AI Navigation](https://docs.unity3d.com/Manual/com.unity.ai.navigation.html) — navigation surfaces and agent infrastructure; benchmark crowd-specific avoidance separately.
 - Roblox: [Physics](https://create.roblox.com/docs/physics) — physical constraints and network ownership to account for in crowd movement.
 - Godot: [NavigationAgent3D](https://docs.godotengine.org/en/stable/classes/class_navigationagent3d.html) — avoidance settings; verify current experimental status and performance.
-- Unreal: [Mass Entity](https://dev.epicgames.com/documentation/en-us/unreal-engine/ mass-entity-in-unreal-engine) — large-scale entity processing; confirm URL/version and enabled plugins in project documentation before use.
+- Unreal: [Mass Entity](https://dev.epicgames.com/documentation/unreal-engine/overview-of-mass-entity-in-unreal-engine?lang=en-US) — large-scale entity processing; confirm URL/version and enabled plugins in project documentation before use.
 - Three.js: [InstancedMesh](https://threejs.org/docs/#api/en/objects/InstancedMesh) — efficient repeated crowd rendering, not simulation.
 
 ## Related skills
