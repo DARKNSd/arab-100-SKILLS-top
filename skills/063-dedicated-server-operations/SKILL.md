@@ -16,6 +16,8 @@ Deliver a repeatable operational model for authoritative game-server processes: 
 - Roll out server builds, rotate fleets, drain sessions, and recover crashed instances.
 - Investigate server CPU, memory, tick time, network, or capacity problems.
 
+### Not for
+
 Do not use this skill to design matchmaking quality (061), lobby UX (062), or gameplay replication semantics (059).
 
 ## Required inputs
