@@ -12,11 +12,15 @@ description: >
 
 # Physics Interaction Engineering
 
+## Outcome
+
 Make physical interactions predictable, debuggable, and consistent with the game's rules. Treat collision detection, physical response, and gameplay permission as separate concerns: a collision callback is evidence of contact, not automatic authorization to change game state.
 
 ## When to use
 
 Use for movable props, doors with physical hinges, pushable objects, pickup/drop physics, buttons and pressure plates, collision layers, triggers, joints, and physics callback bugs.
+
+### Not for
 
 Do not own vehicle tire/suspension simulation, cloth or fluid simulation, destructible structures, character locomotion, or network transport. Hand off those domains while keeping interaction contracts clear.
 
@@ -95,7 +99,16 @@ When an object does not behave:
 
 Do not begin by increasing force magnitude. First verify the interaction path.
 
-## Validation scenarios
+## Technical guidance
+
+Separate contact detection, physical response, and permission to change gameplay state. Verify collision filtering and shape alignment before changing force values, apply forces in the documented physics step, and keep multiplayer authority explicit.
+
+## Examples
+
+- A pressure plate counts overlapping entity identities, activates on the first qualifying entrant, and releases only after the last qualifying entity exits or is removed.
+- A pushable object is tested through sleep, wake, collision, pickup, release, and scene teardown to expose stale ownership or overlap state.
+
+## Validation
 
 - Two bodies collide head-on and at an angle.
 - Trigger enters and exits with one collider and multiple child colliders.
