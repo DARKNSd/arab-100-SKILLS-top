@@ -73,6 +73,10 @@ A graph validator should check:
 - Reserve space for camera turns, large enemies, boss telegraphs, and multiplayer circulation.
 - Separate structural modules from room dressing so decoration can be changed without breaking topology.
 
+## Technical guidance
+
+Treat room topology, progression gating, and geometric placement as separate validation layers. Define room sockets, door compatibility, corridor clearance, lock/key reachability, and fallback room rules before assembling final meshes.
+
 ## Engine integration
 
 - **Unity:** inspect prefab pivots, nested transforms, ProBuilder or selected modular kit, NavMesh workflow, and scene loading model for the pinned version.
@@ -81,7 +85,12 @@ A graph validator should check:
 - **Unreal Engine:** inspect Level Instances, Data Layers, PCG, World Partition, and navigation behavior for the exact version; distinguish editor-only assembly from runtime assembly.
 - **Three.js/web:** represent the room graph separately from meshes; instantiate modules using explicit transforms and generate collision/navigation from designated data rather than decorative geometry.
 
-## Validation and acceptance
+## Examples
+
+- A dungeon graph guarantees that the exit is reachable after the intended key or switch dependency is satisfied.
+- A room module with an incompatible door socket is rejected before placement rather than patched with a broken corridor.
+
+## Validation
 
 - Every required objective and exit is reachable in valid progression order.
 - Every module connection aligns at its sockets with no floor, wall, or ceiling gaps.
