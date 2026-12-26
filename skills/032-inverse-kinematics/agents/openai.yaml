@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inverse Kinematics"
+  short_description: "Solve limb reach, joint constraints and animated contacts"
+  default_prompt: "Use $032-inverse-kinematics to design or debug character inverse-kinematics constraints and contact targets."
