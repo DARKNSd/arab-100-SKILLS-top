@@ -74,6 +74,10 @@ Keep random variation bounded and deterministic when replay/multiplayer requirem
 - Ensure difficulty settings alter documented parameters rather than secretly changing rules.
 - The same framework can support non-combat rivals, chases, stealth detection, sports opponents, or puzzle guardians.
 
+## Technical guidance
+
+Make enemy telegraphs, commitment windows, recovery, and cancel conditions observable to the player. Use bounded behavior states and fair cooldowns; keep combat outcomes in gameplay authority rather than animation timing alone.
+
 ## Engine integration
 
 - **Unity:** keep enemy state in the chosen AI framework and call navigation/movement through adapters. AI Navigation is path infrastructure, not an enemy decision system.
@@ -82,7 +86,12 @@ Keep random variation bounded and deterministic when replay/multiplayer requirem
 - **Unreal Engine:** use AI Controller/Behavior Tree/Blackboard or the project's framework; keep action tasks cancelable and align gameplay commit events with animation cues.
 - **Three.js/web:** implement behavior in application code and feed animation through AnimationMixer or the selected rig runtime; Three.js alone does not provide enemy AI.
 
-## Validation and acceptance
+## Examples
+
+- An enemy selects a telegraphed attack, allows the documented response window, then resolves the attack and enters recovery.
+- A target leaving range causes a defined cancel or retarget transition rather than an invisible instant hit.
+
+## Validation
 
 - Enemy awareness changes only from permitted inputs and expected game rules.
 - Each high-impact action has a readable cue, execution window, and recovery.
