@@ -17,12 +17,17 @@ This repository is being built as a set of independent specialist skills for age
 .
 ├── README.md
 ├── AGENTS.md
+├── .github/
+│   └── workflows/validate-skills.yml
 ├── router/
 │   └── SKILL.md
 ├── templates/
 │   └── SKILL_TEMPLATE.md
 ├── catalog/
 │   └── 100-skills-index.md
+├── scripts/
+│   ├── validate_skills.py
+│   └── README.md
 └── skills/
     ├── 001-game-engine-architecture/
     │   ├── SKILL.md
@@ -147,6 +152,16 @@ Each skill lives in `skills/<skill-name>/SKILL.md`; its frontmatter name matches
 
 A skill is not considered complete merely because its folder exists. It must have a precise scope, useful instructions, supported-engine notes, safe and reversible workflows, examples where appropriate, and explicit validation criteria.
 
+## Automated structural validation
+
+Run the repository-wide structural check with:
+
+~~~bash
+python scripts/validate_skills.py
+~~~
+
+The same script is configured in GitHub Actions for relevant pushes and pull requests. It checks skill folders, frontmatter names, required headings, discovery metadata, line limits, and cross-references in the catalog, router, and README. It does not execute or benchmark any game engine and does not measure semantic routing quality.
+
 ## Project status
 
 - [x] Repository initialized.
@@ -155,9 +170,10 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Author 100 specialist skills with individual `SKILL.md` files and agent discovery metadata.
 - [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–100.
 - [x] Apply the current required section structure to newly authored IDs 011–100.
-- [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
+- [x] Normalize legacy heading labels in IDs 001–010 to the current template.
 - [x] Author and complete the first-pass structural review of all 100 specialist skills.
-- [ ] Add automated repository-wide validation and trigger/outcome evaluations.
+- [x] Add a dependency-free static validator and GitHub Actions workflow for repository structure.
+- [ ] Add agent trigger/outcome evaluations for semantic skill selection and task results.
 
 ## Language
 
