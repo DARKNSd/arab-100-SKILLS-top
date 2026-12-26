@@ -1,5 +1,5 @@
 ---
-name: shadow-systems
+name: 038-shadow-systems
 description: >
   Designs and tunes shadow rendering: shadow-map coverage, cascades, bias,
   filtering, caching, contact shadows, and per-light budgets. Use when shadows
