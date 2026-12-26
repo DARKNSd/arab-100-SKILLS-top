@@ -1,5 +1,5 @@
 ---
-name: cinematic-camera-systems
+name: 041-cinematic-camera-systems
 description: >
   Designs player-facing and cinematic camera behavior: follow/orbit rigs, framing,
   composition, damping, camera collision, lens choices, shot transitions, cutscene
