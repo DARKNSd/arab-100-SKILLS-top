@@ -1,5 +1,5 @@
 ---
-name: ui-and-hud-engineering
+name: 047-ui-and-hud-engineering
 description: >
   Builds interactive game interfaces: HUDs, menus, panels, dialogs, navigation,
   layout systems, focus/input behavior, accessibility, and UI state presentation.
