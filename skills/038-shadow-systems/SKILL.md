@@ -88,7 +88,9 @@ This skill owns shadow visibility and shadow-map quality, not the lighting desig
 - **Unreal Engine:** distinguish shadow-map, virtual shadow map, and project-specific shadow paths before tuning. Use supported scalability and light settings rather than assuming one universal shadow method.
 - **Three.js:** shadow maps require renderer shadow support and explicit light/object cast/receive configuration. The scene may be redrawn from each shadow-casting light, so budget lights carefully.
 
-### Example: shadow-light budget
+## Examples
+
+### Shadow-light budget
 
 ~~~text
 Sun: directional shadow, stable cascades, longest useful distance
