@@ -86,7 +86,7 @@ test("MCP stdio server initializes, lists tools, and executes project inspection
     assert.equal(called.error, undefined);
     const payload = JSON.parse(called.result.content[0].text);
     assert.ok(payload.detected_engines.includes("godot"));
-    assert.equal(called.result.isError, undefined);
+    assert.equal(called.result.isError, false);
   } finally {
     await fs.rm(temp, { recursive: true, force: true });
   }
