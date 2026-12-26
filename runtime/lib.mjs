@@ -117,7 +117,7 @@ export function auditRobloxSource(source, filePath = "unknown.luau") {
       ["type_or_range_validation", /typeof\s*\(|math\.clamp|IsA\s*\(/.test(context)],
       ["permission_or_ownership_check", /UserId|GetRankInGroup|IsAdmin|owner|Owner|permission|CanAccess/i.test(context)],
       ["rate_limit_or_cooldown", /rate.?limit|cooldown|lastRequest|nextAllowed|throttle|requestsPer/i.test(context)],
-      ["server_state_validation", /GetAttribute|FindFirstChild|table\.find|Inventory|Balance|Currency|Can[A-Z]/.test(context)]
+      ["server_state_validation", /GetAttribute|FindFirstChild|table\\.find|Inventory|Balance|Currency|Can[A-Z]|\\bstate\\s*=|Economy\\.(Get|GetState)\\(/.test(context)]
     ];
     const missing = checks.filter(([, found]) => !found).map(([name]) => name);
     if (missing.length) {
