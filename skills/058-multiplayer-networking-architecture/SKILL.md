@@ -1,5 +1,5 @@
 ---
-name: multiplayer-networking-architecture
+name: 058-multiplayer-networking-architecture
 description: >
   Designs multiplayer topology and network boundaries: client/server authority,
   dedicated/listen-host models, transport selection, session lifecycle, message
