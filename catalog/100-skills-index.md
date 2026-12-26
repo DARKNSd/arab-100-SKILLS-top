@@ -56,16 +56,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 048 | Inventory Architecture | Own item definitions/instances, stacks, containers, slots, equipment constraints, and atomic inventory operations. | Authored · structural checks passed |
 | 049 | Crafting and Recipe Systems | Own recipe schemas, ingredient allocation, station constraints, crafting queues, and input/output transactions. | Authored · structural checks passed |
 | 050 | In-Game Economy Simulation | Own game currencies, reward sources, spending sinks, progression prices, flow analysis, and balance telemetry. | Authored · structural checks passed |
-| 051 | Trading and Ownership Systems | Implement player-to-player exchanges, item ownership, and transaction integrity. | Planned |
-| 052 | Quest and Objective Frameworks | Build quest definitions, objective graphs, progress tracking, and rewards. | Planned |
-| 053 | Dialogue and Conversation Systems | Create branching dialogue, conversation state, localization hooks, and interaction flow. | Planned |
-| 054 | Save and Load Architecture | Persist game state safely, version save data, and handle migrations and recovery. | Planned |
-| 055 | Loot and Reward Distribution | Design reward tables, drop rules, reward pacing, and deterministic test cases. | Planned |
-| 056 | Progression and Skill Trees | Build unlock graphs, player progression, upgrade rules, and respec behavior. | Planned |
-| 057 | Tutorial and Onboarding Design | Teach controls and mechanics through contextual, measurable onboarding flows. | Planned |
-| 058 | Multiplayer Networking Architecture | Design client-server boundaries, transport choices, and network message contracts. | Planned |
-| 059 | State Replication and Synchronization | Replicate authoritative state and resolve consistency across connected players. | Planned |
-| 060 | Multiplayer Prediction and Reconciliation | Reduce perceived input delay with prediction, reconciliation, and interpolation. | Planned |
+| 051 | Trading and Ownership Systems | Own player-to-player exchange sessions, item reservation, mutual confirmation, atomic ownership transfer, and recovery. | Authored · structural checks passed |
+| 052 | Quest and Objective Frameworks | Own quest definitions, prerequisite graphs, event-driven objective progress, lifecycle transitions, and completion idempotency. | Authored · structural checks passed |
+| 053 | Dialogue and Conversation Systems | Own branching dialogue graphs, conditions, choices, conversation sessions, localization keys, and interruption cleanup. | Authored · structural checks passed |
+| 054 | Save and Load Architecture | Own durable save schemas, snapshots, write safety, migrations, concurrent writers, and corruption recovery. | Authored · structural checks passed |
+| 055 | Loot and Reward Distribution | Own gameplay reward eligibility, table selection, deterministic validation, duplicate handling, and grant integrity. | Authored · structural checks passed |
+| 056 | Progression and Skill Trees | Own XP tracks, level curves, unlock graphs, skill ranks, respec rules, and progression migration. | Authored · structural checks passed |
+| 057 | Tutorial and Onboarding Design | Own contextual teaching flows, practice steps, skip/replay policy, accessibility, and learning validation. | Authored · structural checks passed |
+| 058 | Multiplayer Networking Architecture | Own client/server topology, authority boundaries, transports, session lifecycle, and network message contracts. | Authored · structural checks passed |
+| 059 | State Replication and Synchronization | Own network entity identity, authoritative snapshots/deltas, relevancy, lifecycle, and peer convergence. | Authored · structural checks passed |
+| 060 | Multiplayer Prediction and Reconciliation | Own client prediction, input history, authoritative correction, replay, visual smoothing, and remote interpolation. | Authored · structural checks passed |
 | 061 | Matchmaking and Session Allocation | Group players into sessions and manage session lifecycle and allocation. | Planned |
 | 062 | Lobby and Party Systems | Manage parties, invitations, ready states, and pre-game flows. | Planned |
 | 063 | Dedicated Server Engineering | Build headless game servers, lifecycle management, and server-side simulation. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–050 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–050 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 051–100 remain planned.
+IDs 001–060 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–060 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 061–100 remain planned.
