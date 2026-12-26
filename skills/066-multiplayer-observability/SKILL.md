@@ -12,6 +12,8 @@ Provide privacy-aware telemetry that detects, localizes, and explains multiplaye
 - Diagnose disconnects, rubber-banding, server stalls, failed joins, and desynchronization.
 - Define reliability objectives for join time, tick health, packet delivery, and recovery.
 - Correlate a player-visible issue with the responsible service and build.
+### Not for
+
 Do not use this skill to define matchmaking policy, server lifecycle, or advertising analytics.
 
 ## Required inputs
