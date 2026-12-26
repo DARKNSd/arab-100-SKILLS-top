@@ -31,7 +31,7 @@ for (const item of catalog) {
 
 const requiredFiles = [
   "GEMINI.md","gemini-extension.json",".mcp.json",".claude-plugin/plugin.json",
-  ".claude-plugin/marketplace.json","runtime/server.mjs","runtime/lib.mjs",
+  ".claude-plugin/marketplace.json","runtime/server.mjs","runtime/launcher.mjs","runtime/lib.mjs",
   "tests/runtime.test.mjs","docs/USER-PROJECT-LESSONS.md",
   "projects/BUILD-YOUR-TOWER/acceptance-checklist.md"
 ];

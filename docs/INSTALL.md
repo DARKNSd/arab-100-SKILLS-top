@@ -7,3 +7,5 @@ Gemini CLI: clone the repository, run npm install, then run gemini extensions in
 Browser-chat limitation: uploading skill instructions or creating a Gem does not automatically provide local file access. The executable filesystem and project operations target Claude Code and Gemini CLI with local MCP.
 
 Run npm test and npm run validate. If an engine executable is missing, report the engine check as not run.
+
+Claude Code first start: the launcher checks for the pinned MCP dependencies and installs them in the plugin directory only when missing. It suppresses installer output from MCP stdout and keeps it on stderr. A network connection is required for this first bootstrap; subsequent starts reuse the installed packages.

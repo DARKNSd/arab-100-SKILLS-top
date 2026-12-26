@@ -7,7 +7,7 @@
     "gameforge": {
       "command": "node",
       "args": [
-        "${extensionPath}${/}runtime${/}server.mjs"
+        "${extensionPath}${/}runtime${/}launcher.mjs"
       ]
     }
   }
