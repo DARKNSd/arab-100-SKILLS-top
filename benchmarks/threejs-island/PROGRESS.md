@@ -4,7 +4,7 @@
 
 - Created isolated branch: `benchmark/threejs-island-v1`.
 - Added the full benchmark task, skill ownership map, and evidence-based scorecard.
-- Added a first playable-slice codebase under `game/`.
+- Added a first playable-slice codebase under `game/` (procedural terrain/trees/resources, third-person controller, simple obstacle colliders, keyboard/touch input, gathering, inventory HUD, objective counters, beacon state, and local save/load).
 - Added unit tests for inventory/resource state, duplicate collection, objective completion, and save validation.
 - Added a GitHub Actions workflow to run the unit tests and production build on branch updates.
 
@@ -12,8 +12,8 @@
 
 - Specification: authored.
 - Source implementation: initial vertical-slice candidate authored.
-- Unit tests: written, not yet executed.
-- Production build: not yet executed.
+- Unit tests: written, not yet executed; no GitHub Actions run was returned for the latest benchmark commit.
+- Production build: not yet executed; dependency installation could not be completed in this environment.
 - Browser runtime: not yet executed.
 - Visual review: not yet performed.
 - Mobile device test: not yet performed.
