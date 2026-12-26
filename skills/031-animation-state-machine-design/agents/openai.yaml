@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animation State-Machine Design"
+  short_description: "Design animation graphs, transitions and layered state flow"
+  default_prompt: "Use $031-animation-state-machine-design to design, debug or validate an animation state machine."
