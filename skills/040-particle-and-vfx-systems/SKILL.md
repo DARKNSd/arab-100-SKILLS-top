@@ -91,7 +91,9 @@ This skill owns gameplay VFX orchestration and particle behavior, not sound desi
 - **Unreal Engine:** Niagara systems use emitters, modules, and scalability controls. Keep spawn sources, user parameters, system lifetime, and effect budgets explicit.
 - **Three.js:** core options include Points/PointsMaterial, sprites, instanced meshes, and custom shader systems. Build explicit pooling and lifecycle management; do not assume a full editor-driven VFX graph is included in core.
 
-### Example: effect specification
+## Examples
+
+### Effect specification
 
 ~~~text
 Effect: GroundImpact
