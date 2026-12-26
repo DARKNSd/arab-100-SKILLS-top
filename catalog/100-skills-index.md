@@ -36,16 +36,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 028 | Procedural Animation | Generate motion procedurally and blend it with authored animation. | Authored · structural checks passed |
 | 029 | Motion Matching Systems | Build animation search, pose databases, runtime matching, and transition quality checks. | Authored · structural checks passed |
 | 030 | Facial Animation and Expression | Drive facial poses, expressions, and dialogue-linked facial performance. | Authored · structural checks passed |
-| 031 | Animation State-Machine Design | Design animation graphs, transitions, parameters, and state debugging workflows. | Planned |
-| 032 | Inverse Kinematics | Solve character reach, foot placement, look-at, and multi-limb constraints. | Planned |
-| 033 | Rendering Architecture | Design render pipelines, render passes, and scalable rendering features. | Planned |
-| 034 | Lighting and Exposure | Build lighting setups, exposure behavior, and consistent scene illumination. | Planned |
-| 035 | Shader and Material Programming | Author shaders and material systems for visual effects and surface appearance. | Planned |
-| 036 | Water Rendering | Render oceans, lakes, rivers, reflections, and water-surface interactions. | Planned |
-| 037 | Volumetric Rendering | Create fog volumes, clouds, light shafts, and other volumetric effects. | Planned |
-| 038 | Shadow Systems | Configure and optimize shadow maps, cascades, contact shadows, and shadow quality. | Planned |
-| 039 | Global Illumination | Implement or configure indirect lighting and light-bounce workflows. | Planned |
-| 040 | Particle and VFX Systems | Build reusable particle effects, visual feedback, and effect lifecycle management. | Planned |
+| 031 | Animation State-Machine Design | Design authored-animation graphs, transition rules, blend layers, and state debugging. | Authored · structural checks passed |
+| 032 | Inverse Kinematics | Solve rig-chain reach, joint constraints, look-at goals, and animated contacts. | Authored · structural checks passed |
+| 033 | Rendering Architecture | Own render-pass dependencies, camera composition, GPU resource lifetimes, and pipeline flow. | Authored · structural checks passed |
+| 034 | Lighting and Exposure | Own direct scene illumination, environment contribution, camera exposure, and adaptation. | Authored · structural checks passed |
+| 035 | Shader and Material Programming | Author GPU shader logic, material parameters, coordinate contracts, and render states. | Authored · structural checks passed |
+| 036 | Water Rendering | Render water surfaces, waves, reflections, refraction, depth coloration, and foam. | Authored · structural checks passed |
+| 037 | Volumetric Rendering | Render participating media, volume density, light scattering, and temporal integration. | Authored · structural checks passed |
+| 038 | Shadow Systems | Own shadow coverage, cascades, bias, filtering, caching, and per-light budgets. | Authored · structural checks passed |
+| 039 | Global Illumination | Choose and validate baked/realtime indirect-light methods, probes, and lightmaps. | Authored · structural checks passed |
+| 040 | Particle and VFX Systems | Build event-driven particle effects, trails, pooling, LOD, and effect budgets. | Authored · structural checks passed |
 | 041 | Cinematic Camera Systems | Create gameplay cameras, camera transitions, cutscenes, and shot composition. | Planned |
 | 042 | Post-Processing and Color Pipeline | Manage tone mapping, color grading, screen effects, and visual consistency. | Planned |
 | 043 | 3D Asset Integration | Import, validate, organize, and configure external 3D assets in game projects. | Planned |
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–030 have authored SKILL.md files and agents/openai.yaml discovery metadata; names, file presence, required sections for IDs 011–030, and line limits have been checked. IDs 001–010 need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 031–100 remain planned.
+IDs 001–040 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–040 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 041–100 remain planned.
