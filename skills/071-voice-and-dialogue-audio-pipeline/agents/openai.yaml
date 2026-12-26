@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice and Dialogue Audio Pipeline"
+  short_description: "Own the production-to-runtime pipeline for recorded spoken dialogue: scripts, recording metadata, edit/QC, loc"
+  default_prompt: "Apply Voice and Dialogue Audio Pipeline to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
