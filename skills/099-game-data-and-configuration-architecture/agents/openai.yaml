@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Data and Configuration Architecture"
+  short_description: "Own typed game definitions, schemas, validation, configuration layering, runtime access, and data migrations"
+  default_prompt: "Apply Game Data and Configuration Architecture to the provided game project. Preserve existing work, inspect constraints, define a safe plan, and validate acceptance criteria."
