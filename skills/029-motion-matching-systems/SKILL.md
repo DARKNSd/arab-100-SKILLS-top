@@ -83,6 +83,10 @@ This is a design equation, not a prescribed engine implementation. Calibrate wei
 - Rebuild indices when feature definitions, normalization, clip data, or skeleton mappings change.
 - Do not silently change animation database content without incrementing its version.
 
+## Technical guidance
+
+Treat the animation database, feature extraction, trajectory prediction, search scoring, and runtime blend as separately testable stages. Version the database with its feature schema and keep fallback transitions for missing or invalid candidates.
+
 ## Engine integration
 
 - **Unity:** inspect current Motion Matching package/feature availability and version support before choosing a Unity-specific workflow. Keep source processing and runtime database format versioned; do not assume a package is included in every project.
@@ -91,7 +95,12 @@ This is a design equation, not a prescribed engine implementation. Calibrate wei
 - **Unreal Engine:** inspect the current Motion Matching/Chooser/Pose Search feature set for the installed engine version and enabled plugins. Verify database build settings, schema, and packaged runtime support.
 - **Three.js/web:** implement or integrate the pose search in application code; Three.js AnimationMixer plays selected clips but does not provide a native motion-matching database. Profile browser CPU and asset-memory cost.
 
-## Validation and acceptance
+## Examples
+
+- A fixed input trajectory and pose query return a reproducible candidate from a versioned test database.
+- If a search candidate violates a required contact or action constraint, the system falls back to a valid authored transition.
+
+## Validation
 
 - Database build is deterministic for the same sources and processing version.
 - Every sample maps to a valid source clip/frame and compatible skeleton.
