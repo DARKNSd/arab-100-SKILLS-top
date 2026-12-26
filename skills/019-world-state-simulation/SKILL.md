@@ -73,6 +73,10 @@ Use commands for requests ("claim this outpost") and events for accepted facts (
 
 Do not use a global per-frame loop to update thousands of facts that change only every in-game hour.
 
+## Technical guidance
+
+Represent world facts as typed state with one authoritative owner and explicit transition events. Separate canonical world facts from save serialization, network transport, and visual presentation; make repeated events idempotent.
+
 ## Engine integration
 
 - **Unity:** keep domain state in serializable/plain data or clear runtime owners; use ScriptableObjects for definitions, not mutable per-save instance state by accident.
@@ -81,7 +85,12 @@ Do not use a global per-frame loop to update thousands of facts that change only
 - **Unreal Engine:** inspect GameInstance, WorldSubsystem, GameState, actor ownership, and save boundaries for the pinned version; select the smallest correct lifetime.
 - **Three.js/web:** keep simulation state in application modules independent of the render scene; render from read-only snapshots and test clock behavior under tab suspension.
 
-## Validation and acceptance
+## Examples
+
+- A settlement changes from contested to controlled only after the owning rule accepts the capture event, then emits one world-state change for observers.
+- A resource node persists its depleted/replenished state without using its visible mesh as the source of truth.
+
+## Validation
 
 - Every mutable world fact has one documented owner.
 - Invalid state transitions are rejected with a diagnosable reason.
