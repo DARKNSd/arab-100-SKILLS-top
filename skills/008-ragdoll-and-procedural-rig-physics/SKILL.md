@@ -11,11 +11,15 @@ description: >
 
 # Ragdoll and Procedural Rig Physics
 
+## Outcome
+
 Build a stable physical skeleton that can blend with authored animation and recover to a controlled gameplay state. Keep the character's gameplay state, skeleton pose, and physical body state distinct.
 
 ## When to use
 
 Use for full or partial ragdolls, physical hit reactions, balance loss, physical animation, joint limits, get-up/recovery behavior, and switching between animation-driven and physics-driven character poses.
+
+### Not for
 
 Do not own player movement, enemy decisions, procedural animation authoring, facial animation, or cloth. Coordinate with the character controller and animation specialists through explicit state and pose handoff contracts.
 
@@ -78,6 +82,15 @@ Do not assume the character's forward axis points in the same direction in every
 - **Godot:** inspect PhysicalBone3D and PhysicalBoneSimulator3D availability and the current Skeleton3D modifier workflow for the pinned version.
 - **Unreal Engine:** inspect the skeletal mesh physics asset, physical animation settings, and Chaos behavior. Confirm the character's movement and network roles before changing root ownership.
 - **Three.js/web:** Three.js has no built-in ragdoll solver. Use the selected physics library to create one body per chosen bone and synchronize skeleton transforms in a single, documented update stage.
+
+## Technical guidance
+
+Keep gameplay state, skeletal pose, and physical body state as separate contracts. Establish joint and collision stability before tuning recovery, define exactly when animation or physics owns each bone, and reset velocity and constraints during teleport, respawn, and teardown.
+
+## Examples
+
+- A hit reaction enters a partial physical-rig state, blends back to authored animation, and reports completion to the character state owner.
+- A full ragdoll recovery validates floor contact and root placement before re-enabling the normal movement controller.
 
 ## Validation
 
