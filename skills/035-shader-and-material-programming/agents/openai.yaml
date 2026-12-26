@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shader and Material Programming"
+  short_description: "Author GPU shaders and data-driven surface materials"
+  default_prompt: "Use $035-shader-and-material-programming to create or debug shaders, material models and GPU-facing surface parameters."
