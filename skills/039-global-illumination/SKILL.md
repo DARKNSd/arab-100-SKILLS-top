@@ -89,7 +89,9 @@ This skill owns indirect light transport and approximation, not direct lighting 
 - **Unreal Engine:** evaluate Lumen and baked/static workflows against project settings, scalability, hardware, and scene requirements. Confirm which geometry/material features are supported by the configured path.
 - **Three.js:** core Three.js provides environment lighting and lightmap-capable material workflows, but not a universal built-in realtime GI solution. Use baked data or a project-specific technique and document its limitations.
 
-### Example: GI decision record
+## Examples
+
+### GI decision record
 
 ~~~text
 Scene: mostly static interior with moving characters
