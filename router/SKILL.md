@@ -126,6 +126,21 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Optimize mobile device tiers, sustained thermals, battery, touch, frame pacing, and app lifecycle | `079-mobile-game-optimization` | End-to-end mobile constraints, not an individual CPU/GPU/memory subsystem |
 | Optimize startup, scene transitions, async asset dependencies, prefetch, cancellation, and unload | `080-loading-and-asset-streaming-optimization` | Asset lifecycle pipeline, not spatial world-region streaming |
 
+## Testing, release, tooling, and extensibility routes
+
+| User task or symptom | Primary skill | Boundary |
+|---|---|---|
+| Turn gameplay requirements into deterministic scenario tests, fixtures, and behavior assertions | `081-automated-gameplay-testing` | Focused gameplay behavior coverage, not broad platform matrices |
+| Reproduce a crash or defect, collect evidence, isolate the first incorrect state, and verify a minimal fix | `082-debugging-and-root-cause-analysis` | Causal diagnosis and fix verification, not new feature ownership |
+| Protect existing behavior across changes, devices, OS versions, engine versions, and input configurations | `083-regression-and-compatibility-testing` | Cross-version/configuration coverage, not build packaging |
+| Automate reproducible builds, artifact checks, versioning, signing coordination, staged release, and rollback | `084-build-and-release-engineering` | Build/release lifecycle, not platform-specific gameplay adaptation |
+| Port a game to another platform and adapt input, storage, lifecycle, graphics, and services | `085-cross-platform-porting` | Platform adaptation, not CI or store publishing |
+| Build custom inspectors, editor windows, scene utilities, batch tools, and authoring diagnostics | `086-editor-and-developer-tooling` | Editor workflow utilities, not visual graph semantics |
+| Design reusable visual graphs, node contracts, execution/data flow, and graph debugging conventions | `087-visual-scripting-and-node-graphs` | Visual logic representation, not general editor tooling |
+| Automate source-asset intake, import settings, validation, conversion, and reproducible generated outputs | `088-asset-pipeline-automation` | Source-to-engine processing, not runtime loading |
+| Support user-made mods and content with package validation, capability limits, compatibility, and moderation | `089-modding-and-user-generated-content` | Untrusted community content, not trusted software plugins |
+| Design trusted plugin APIs, registration, dependencies, lifecycle, teardown, and compatibility contracts | `090-plugin-and-extension-architecture` | Executable extension architecture, not user-submitted content |
+
 ## Selection rules
 
 - Prefer one precise skill over a large bundle.
