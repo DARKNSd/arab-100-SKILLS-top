@@ -96,16 +96,16 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 088 | Asset Pipeline Automation | Automate import rules, validation, naming, conversion, and content processing. | Authored · structural checks passed |
 | 089 | Modding and User-Generated Content | Design extensible content formats, mod boundaries, and user-content validation. | Authored · structural checks passed |
 | 090 | Plugin and Extension Architecture | Build modular plugin APIs, lifecycle hooks, compatibility rules, and extension points. | Authored · structural checks passed |
-| 091 | Localization and Internationalization | Prepare text, UI, fonts, layouts, and content for multiple languages and regions. | Planned |
-| 092 | Game Analytics and Telemetry | Define privacy-aware events, funnels, retention measurements, and telemetry validation. | Planned |
-| 093 | Game Production and Task Planning | Break game goals into milestones, dependencies, risks, and reviewable deliverables. | Planned |
-| 094 | Game Design Research and Benchmarking | Research references, compare mechanics, and convert findings into testable design decisions. | Planned |
-| 095 | Procedural Narrative Systems | Generate story structures, narrative variables, and authored-content combinations. | Planned |
-| 096 | Survival and Needs Simulation | Model hunger-like needs, shelter, temperature, fatigue, and survival pacing as game systems. | Planned |
-| 097 | Ecosystem and Creature Simulation | Model creature populations, behavior cycles, resources, and ecological feedback loops. | Planned |
-| 098 | Game Monetization Design | Design transparent pricing, cosmetic content, progression offers, and player-respectful monetization. | Planned |
-| 099 | Game Data and Configuration Architecture | Structure data-driven definitions, schemas, validation, and runtime configuration. | Planned |
-| 100 | Game Project Recovery and Migration | Safely diagnose, restore, upgrade, and migrate existing game projects and their assets. | Planned |
+| 091 | Localization and Internationalization | Prepare text, UI, fonts, layouts, and content for multiple languages and regions. | Authored · structural checks passed |
+| 092 | Game Analytics and Telemetry | Define privacy-aware events, funnels, retention measurements, and telemetry validation. | Authored · structural checks passed |
+| 093 | Game Production and Task Planning | Break game goals into milestones, dependencies, risks, and reviewable deliverables. | Authored · structural checks passed |
+| 094 | Game Design Research and Benchmarking | Research references, compare mechanics, and convert findings into testable design decisions. | Authored · structural checks passed |
+| 095 | Procedural Narrative Systems | Generate story structures, narrative variables, and authored-content combinations. | Authored · structural checks passed |
+| 096 | Survival and Needs Simulation | Model hunger-like needs, shelter, temperature, fatigue, and survival pacing as game systems. | Authored · structural checks passed |
+| 097 | Ecosystem and Creature Simulation | Model creature populations, behavior cycles, resources, and ecological feedback loops. | Authored · structural checks passed |
+| 098 | Game Monetization Design | Design transparent pricing, cosmetic content, progression offers, and player-respectful monetization. | Authored · structural checks passed |
+| 099 | Game Data and Configuration Architecture | Structure data-driven definitions, schemas, validation, and runtime configuration. | Authored · structural checks passed |
+| 100 | Game Project Recovery and Migration | Safely diagnose, restore, upgrade, and migrate existing game projects and their assets. | Authored · structural checks passed |
 
 ## Independence review
 
@@ -113,4 +113,4 @@ The 100 entries are separate ownership areas, not 100 engine-specific copies. So
 
 ## Implementation status
 
-IDs 001–090 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–090 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines. IDs 091–100 remain planned.
+IDs 001–100 have authored SKILL.md files and agents/openai.yaml discovery metadata. Names, file presence, required template sections, metadata shape, and line limits for IDs 011–100 have been checked structurally. IDs 001–010 still need a heading-normalization pass because some use legacy labels. No skill in this catalog has been runtime-benchmarked across all target engines.
