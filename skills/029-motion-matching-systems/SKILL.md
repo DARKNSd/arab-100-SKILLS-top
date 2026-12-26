@@ -116,7 +116,7 @@ This is a design equation, not a prescribed engine implementation. Calibrate wei
 - Unity: [Animation system manual](https://docs.unity3d.com/Manual/AnimationSection.html) — inspect current animation package and feature availability for the target release.
 - Roblox: [Animation Editor](https://create.roblox.com/docs/animation/editor) — author/source clips; it is not a full motion-matching database.
 - Godot: [AnimationTree](https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html) — runtime animation blending for a custom selection system.
-- Unreal: [Pose Search](https://dev.epicgames.com/documentation/en-us/unreal-engine/pose-search-in-unreal-engine) — database/search tooling; verify exact engine version and plugins.
+- Unreal: [Motion Matching Debugging](https://dev.epicgames.com/documentation/unreal-engine/motion-matching-debugging-in-unreal-engine?application_version=5.9) — inspect Pose Search database selections and runtime query diagnostics; verify the matching engine version and enabled plugins.
 - Three.js: [AnimationMixer](https://threejs.org/docs/pages/AnimationMixer.html) — play selected animation clips, not the search algorithm.
 
 ## Related skills
