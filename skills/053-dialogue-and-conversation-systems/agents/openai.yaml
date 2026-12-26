@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dialogue and Conversation Systems"
+  short_description: "Create branching dialogue, conversation state and localization"
+  default_prompt: "Use $053-dialogue-and-conversation-systems to design or debug branching conversations, dialogue choices, speaker state and localization-ready dialogue data."
