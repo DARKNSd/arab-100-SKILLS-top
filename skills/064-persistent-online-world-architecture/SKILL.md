@@ -16,6 +16,8 @@ Design a persistent online world whose authoritative state survives process rest
 - Partition large worlds into zones, cells, shards, or regions.
 - Support server restarts, migrations, and recovery without duplicating world state.
 
+### Not for
+
 Do not use this skill for a single-player save file (054), transient match session (061–063), or moment-to-moment replication (059).
 
 ## Required inputs
