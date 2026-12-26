@@ -1,5 +1,5 @@
 ---
-name: character-rigging-pipeline
+name: 046-character-rigging-pipeline
 description: >
   Prepares animation-ready character rigs: joint hierarchy, bone axes, bind/rest
   poses, skin weights, deformation zones, naming, retarget profiles, and export
