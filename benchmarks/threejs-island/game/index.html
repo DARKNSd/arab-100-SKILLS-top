@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d211e" />
+    <meta name="description" content="Explore a stylized island, gather resources, and restore the beacon." />
+    <title>Islebound — Three.js Island Benchmark</title>
+  </head>
+  <body>
+    <div id="game-root">
+      <div id="loading-screen" class="loading-screen">
+        <div class="loading-mark">I</div>
+        <p>Preparing the island</p>
+        <div class="loading-track"><span></span></div>
+      </div>
+      <div id="game-ui" class="game-ui" aria-live="polite">
+        <header class="topbar">
+          <div class="brand"><span class="brand-mark">I</span><span><b>ISLEBOUND</b><small>THE LOST SHORE</small></span></div>
+          <div class="top-actions">
+            <button id="inventory-toggle" class="icon-button" aria-label="Open inventory">Bag <kbd>I</kbd></button>
+            <button id="sound-toggle" class="icon-button" aria-label="Toggle sound">Sound: On</button>
+          </div>
+        </header>
+        <section class="objective-card">
+          <div class="eyebrow">YOUR FIRST JOURNEY</div>
+          <h1>Restore the beacon</h1>
+          <p>Gather what the island offers and bring the old signal back to life.</p>
+          <div class="objective-lines">
+            <div><span class="resource-dot wood"></span><span>Wood</span><b id="wood-count">0 / 6</b></div>
+            <div><span class="resource-dot stone"></span><span>Stone</span><b id="stone-count">0 / 4</b></div>
+            <div><span class="resource-dot crystal"></span><span>Crystal</span><b id="crystal-count">0 / 2</b></div>
+          </div>
+        </section>
+        <div class="crosshair" aria-hidden="true"></div>
+        <div id="interaction-prompt" class="interaction-prompt" hidden></div>
+        <div id="toast" class="toast" role="status"></div>
+        <section id="inventory-panel" class="inventory-panel" hidden>
+          <div class="panel-heading"><div><div class="eyebrow">YOUR BELONGINGS</div><h2>Backpack</h2></div><button id="inventory-close" class="close-button" aria-label="Close inventory">×</button></div>
+          <div id="inventory-items" class="inventory-items"></div>
+          <div class="inventory-footer"><span>Items collected</span><b id="inventory-total">0</b></div>
+        </section>
+        <div class="controls-hint"><kbd>W A S D</kbd> Move <kbd>SPACE</kbd> Jump <kbd>E</kbd> Gather <kbd>I</kbd> Backpack</div>
+        <div id="mobile-controls" class="mobile-controls">
+          <div id="joystick" class="joystick"><div id="joystick-knob"></div></div>
+          <button id="mobile-jump" class="mobile-action">↑</button>
+          <button id="mobile-interact" class="mobile-action interact-action">E</button>
+        </div>
+        <div class="bottom-note">Explore • Gather • Restore</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
