@@ -96,7 +96,17 @@ This repository is being built as a set of independent specialist skills for age
     ├── 068-spatial-audio-and-acoustics/
     ├── 069-interactive-music-systems/
     ├── 070-footstep-and-surface-audio/
-    └── ... (remaining planned specialists)
+    ├── 071-voice-and-dialogue-audio-pipeline/
+    ├── 072-environmental-soundscapes/
+    ├── 073-audio-performance-optimization/
+    ├── 074-accessibility-engineering/
+    ├── 075-haptics-and-controller-feedback/
+    ├── 076-cpu-performance-optimization/
+    ├── 077-gpu-performance-optimization/
+    ├── 078-memory-and-resource-optimization/
+    ├── 079-mobile-game-optimization/
+    ├── 080-loading-and-asset-streaming-optimization/
+    └── ... (20 remaining planned specialists)
 ```
 
 ## Supported environments
@@ -123,11 +133,11 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author 70 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–070.
+- [x] Author 80 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–080.
 - [x] Apply the current required section structure to newly authored IDs 011–060.
 - [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
-- [ ] Author and review the remaining 30 specialist skills.
+- [ ] Author and review the remaining 20 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
