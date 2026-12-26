@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crowd Simulation"
+  short_description: "Coordinate large groups and avoid crowd congestion"
+  default_prompt: "Use $025-crowd-simulation to design, debug, or optimize multi-agent crowd movement."
