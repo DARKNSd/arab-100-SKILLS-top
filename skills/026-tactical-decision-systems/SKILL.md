@@ -82,6 +82,10 @@ A team assignment should carry:
 
 The system must reject stale updates and re-evaluate when prerequisites or objective state changes. Do not let each client independently decide authoritative team assignments.
 
+## Technical guidance
+
+Represent objectives, role slots, priorities, and assignment costs as explicit game data. Use deterministic tie-breaking where repeatability matters, prevent several agents from claiming one exclusive role, and keep all decisions within abstract fictional game rules.
+
 ## Engine integration
 
 - **Unity:** store objective and role definitions in project data assets; keep assignment calculation in testable C# logic and use the navigation owner for actual routes.
@@ -90,7 +94,12 @@ The system must reject stale updates and re-evaluate when prerequisites or objec
 - **Unreal Engine:** inspect Gameplay Tags, AI Controller/Blackboard, StateTree or Behavior Tree usage in the pinned version; keep squad assignment as a distinct owner above individual behavior.
 - **Three.js/web:** implement scoring/assignment in application modules and send goal snapshots to the rendering/agent layer; do not encode team authority in mesh objects.
 
-## Validation and acceptance
+## Examples
+
+- A squad assigns one agent to a defend role and another to a support role based on available slots and current game-state scores.
+- When an objective becomes invalid, assignments are released before a new allocation pass.
+
+## Validation
 
 - Every active objective has explicit eligibility, capacity, completion, and expiry rules.
 - Agents do not repeatedly switch between nearly equal objectives.
