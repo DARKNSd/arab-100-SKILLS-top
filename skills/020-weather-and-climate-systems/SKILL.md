@@ -72,6 +72,10 @@ Do not let a rain particle system determine whether the ground is slippery. The 
 - Keep forecast generation and current-state evaluation on the same rules so predictions remain coherent.
 - Clamp gameplay effects and provide safe fallback values when regional data is missing.
 
+## Technical guidance
+
+Separate regional climate baselines, current weather state, transition scheduling, and presentation. Define units and coordinate conventions, use bounded interpolation for transitions, and expose gameplay modifiers through stable data contracts.
+
 ## Engine integration
 
 - **Unity:** connect weather state to the project's time, volume, particle, material, and physics systems through explicit adapters; inspect render-pipeline-specific effects for the pinned version.
@@ -80,7 +84,12 @@ Do not let a rain particle system determine whether the ground is slippery. The 
 - **Unreal Engine:** inspect WorldSubsystem/GameState ownership, Niagara, Sky Atmosphere, Volumetric Clouds, and replicated state needs for the pinned release. Visual features do not substitute for gameplay weather data.
 - **Three.js/web:** store weather simulation in application state and update shader uniforms/particles as presentation. Account for browser-tab suspension and reconstruct visuals from a snapshot on resume.
 
-## Validation and acceptance
+## Examples
+
+- A regional forecast schedules rain as a weather-state transition while particle/rain visuals follow the resulting intensity value.
+- A storm modifies movement or visibility only through documented gameplay parameters, not through arbitrary visual effect values.
+
+## Validation
 
 - Climate identity remains stable while weather changes.
 - Weather transitions follow allowed rules and do not flicker at thresholds.
