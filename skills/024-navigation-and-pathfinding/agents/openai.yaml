@@ -1,0 +1,4 @@
+interface:
+  display_name: "Navigation and Pathfinding"
+  short_description: "Build and debug route data and path queries"
+  default_prompt: "Use $024-navigation-and-pathfinding to inspect, build, or debug game navigation and pathfinding."
