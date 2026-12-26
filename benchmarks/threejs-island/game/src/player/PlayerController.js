@@ -15,6 +15,8 @@ export class PlayerController {
     this.grounded = true;
     this.keys = new Set();
     this.mobileInput = new THREE.Vector2();
+    this.inputEnabled = true;
+    this.touchLook = null;
     this.yaw = 0;
     this.pitch = 0.42;
     this.cameraDistance = 8.5;
@@ -62,15 +64,43 @@ export class PlayerController {
         this.domElement.requestPointerLock?.();
       }
     };
+    this.onTouchStart = (event) => {
+      if (event.pointerType !== "touch") return;
+      this.touchLook = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    };
+    this.onTouchMove = (event) => {
+      if (!this.touchLook || event.pointerId !== this.touchLook.id) return;
+      const dx = event.clientX - this.touchLook.x;
+      const dy = event.clientY - this.touchLook.y;
+      this.touchLook.x = event.clientX;
+      this.touchLook.y = event.clientY;
+      this.yaw -= dx * 0.006;
+      this.pitch = THREE.MathUtils.clamp(this.pitch + dy * 0.004, 0.12, 0.95);
+    };
+    this.onTouchEnd = (event) => {
+      if (this.touchLook && event.pointerId === this.touchLook.id) this.touchLook = null;
+    };
     window.addEventListener("keydown", this.onKeyDown);
     window.addEventListener("keyup", this.onKeyUp);
     window.addEventListener("blur", this.onBlur);
     document.addEventListener("mousemove", this.onMouseMove);
     this.domElement.addEventListener("click", this.onCanvasClick);
+    this.domElement.addEventListener("pointerdown", this.onTouchStart);
+    this.domElement.addEventListener("pointermove", this.onTouchMove);
+    this.domElement.addEventListener("pointerup", this.onTouchEnd);
+    this.domElement.addEventListener("pointercancel", this.onTouchEnd);
   }
 
   setMobileInput(x, y) {
     this.mobileInput.set(x, y);
+  }
+
+  setInputEnabled(enabled) {
+    this.inputEnabled = enabled;
+    if (!enabled) {
+      this.keys.clear();
+      this.mobileInput.set(0, 0);
+    }
   }
 
   jump() {
@@ -81,9 +111,9 @@ export class PlayerController {
   }
 
   update(delta) {
-    const forward = (this.keys.has("KeyW") ? 1 : 0) - (this.keys.has("KeyS") ? 1 : 0) + this.mobileInput.y;
-    const strafe = (this.keys.has("KeyD") ? 1 : 0) - (this.keys.has("KeyA") ? 1 : 0) + this.mobileInput.x;
-    if ((this.keys.has("Space")) && this.grounded) this.jump();
+    const forward = this.inputEnabled ? (this.keys.has("KeyW") ? 1 : 0) - (this.keys.has("KeyS") ? 1 : 0) + this.mobileInput.y : 0;
+    const strafe = this.inputEnabled ? (this.keys.has("KeyD") ? 1 : 0) - (this.keys.has("KeyA") ? 1 : 0) + this.mobileInput.x : 0;
+    if (this.inputEnabled && this.keys.has("Space") && this.grounded) this.jump();
     const direction = new THREE.Vector3(strafe, 0, forward);
     if (direction.lengthSq() > 1) direction.normalize();
     const forwardVector = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
@@ -127,6 +157,10 @@ export class PlayerController {
     window.removeEventListener("blur", this.onBlur);
     document.removeEventListener("mousemove", this.onMouseMove);
     this.domElement.removeEventListener("click", this.onCanvasClick);
+    this.domElement.removeEventListener("pointerdown", this.onTouchStart);
+    this.domElement.removeEventListener("pointermove", this.onTouchMove);
+    this.domElement.removeEventListener("pointerup", this.onTouchEnd);
+    this.domElement.removeEventListener("pointercancel", this.onTouchEnd);
     this.scene.remove(this.group);
     this.group.traverse((object) => {
       if (object.isMesh) {
