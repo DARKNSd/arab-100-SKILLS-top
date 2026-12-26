@@ -54,6 +54,7 @@ export class GameUI {
   toggleInventory(force) {
     const open = typeof force === "boolean" ? force : this.inventoryPanel.hidden;
     this.inventoryPanel.hidden = !open;
+    this.player.setInputEnabled(!open);
     if (open) this.renderInventory(this.state);
   }
 
