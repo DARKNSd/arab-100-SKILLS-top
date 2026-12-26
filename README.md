@@ -46,6 +46,16 @@ This repository is being built as a set of independent specialist skills for age
     ├── 018-open-world-streaming/
     ├── 019-world-state-simulation/
     ├── 020-weather-and-climate-systems/
+    ├── 021-npc-behavior-architecture/
+    ├── 022-enemy-encounter-ai/
+    ├── 023-boss-encounter-design/
+    ├── 024-navigation-and-pathfinding/
+    ├── 025-crowd-simulation/
+    ├── 026-tactical-decision-systems/
+    ├── 027-companion-and-pet-ai/
+    ├── 028-procedural-animation/
+    ├── 029-motion-matching-systems/
+    ├── 030-facial-animation-and-expression/
     └── ... (remaining planned specialists)
 ```
 
@@ -73,11 +83,11 @@ A skill is not considered complete merely because its folder exists. It must hav
 - [x] Repository initialized.
 - [x] Initial project structure and authoring standard.
 - [x] Define and review the 100-specialty catalog.
-- [x] Author 20 specialist skills with individual `SKILL.md` files and agent discovery metadata.
-- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–020.
-- [x] Apply the current required section structure to newly authored IDs 011–020.
+- [x] Author 30 specialist skills with individual `SKILL.md` files and agent discovery metadata.
+- [x] Verify SKILL.md and agents/openai.yaml presence, matching names, and line limits for IDs 001–030.
+- [x] Apply the current required section structure to newly authored IDs 011–030.
 - [ ] Normalize legacy heading labels in IDs 001–010 to the current template.
-- [ ] Author and review the remaining 80 specialist skills.
+- [ ] Author and review the remaining 70 specialist skills.
 - [ ] Add automated repository-wide validation and trigger/outcome evaluations.
 
 ## Language
