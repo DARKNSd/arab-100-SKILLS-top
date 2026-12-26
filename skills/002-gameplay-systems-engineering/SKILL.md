@@ -12,11 +12,15 @@ description: >
 
 # Gameplay Systems Engineering
 
+## Outcome
+
 Turn a gameplay requirement into explicit rules, authoritative state transitions, and testable behavior. A gameplay system owns the rule outcome; engine objects, UI, animation, audio, and networking should request or display that outcome rather than reimplement it.
 
 ## When to use
 
 Use this skill for mechanics such as doors, switches, interaction rules, round phases, checkpoints, damage rules, timers, cooldowns, scoring, abilities, and feature-level state machines.
+
+### Not for
 
 Do not use it as the owner for inventory, crafting, economy, quests, dialogue, vehicle dynamics, character movement, save architecture, or multiplayer transport. Define the feature boundary, then hand the specialized portion to its catalog skill.
 
@@ -107,7 +111,16 @@ Do not publish `SwitchActivated` before validation and commit. If persistence or
 - **Unreal Engine:** keep gameplay rules in the appropriate actor/component/gameplay framework owner; use engine gameplay systems only after checking the project's version and existing architecture.
 - **Three.js/web:** use explicit application modules and state stores; the render loop should read state and render it, not become the only place where gameplay rules exist.
 
-## Test design
+## Technical guidance
+
+Use a visible command → validation → state transition → event sequence. Give each mutable fact one authority, define idempotency for retries, separate rules from presentation, and specify which clock controls every timed mechanic.
+
+## Examples
+
+- A switch interaction validates actor eligibility, commits the switch state once, and only then emits the accepted activation event.
+- A cooldown test injects a deterministic clock and verifies pause, expiry, duplicate request, and reconnect behavior.
+
+## Validation
 
 At minimum test:
 - Each legal transition.
