@@ -73,6 +73,10 @@ Capture both quantitative and qualitative observations:
 
 A metric is useful only when its interpretation is clear. Do not label hesitation as confusion without checking what the player was doing.
 
+## Technical guidance
+
+Design around player goals, sightlines, landmarks, risk/reward choices, and pacing beats. Prototype with blockout geometry first, validate routes through observation, and distinguish intended challenge from navigation confusion.
+
 ## Engine integration
 
 - **Unity:** use ProBuilder or the project's blockout tools, Gizmos, profiler, and play mode; preserve scale and collider behavior when replacing blockout art.
@@ -81,7 +85,12 @@ A metric is useful only when its interpretation is clear. Do not label hesitatio
 - **Unreal Engine:** use blockout geometry, editor viewport/player start testing, navigation visualization, and World Partition only where map scale requires it.
 - **Three.js/web:** build an explicit debug/blockout mode, visible bounds and collision proxies, and repeatable route replay or input scripts for browser playtests.
 
-## Validation and acceptance
+## Examples
+
+- A blockout test compares the intended critical path with actual player routes and notes where players miss the next landmark.
+- An exploration loop offers a visible return route and a meaningful optional detour without blocking the main objective.
+
+## Validation
 
 - New players can identify the primary goal without an unexplained verbal instruction.
 - Critical paths are traversable with the shipped movement and camera systems.
