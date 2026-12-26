@@ -1,5 +1,5 @@
 ---
-name: post-processing-and-color-pipeline
+name: 042-post-processing-and-color-pipeline
 description: >
   Designs the post-render image pipeline: tone/display transforms, color grading,
   bloom, depth of field, motion blur, vignette, distortion, and effect ordering.
