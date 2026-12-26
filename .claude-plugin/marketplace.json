@@ -1,0 +1,25 @@
+{
+  "name": "gameforge-studio",
+  "owner": {
+    "name": "DARKNSd"
+  },
+  "metadata": {
+    "description": "GameForge AI — 100 game-development specialists and local project tools"
+  },
+  "plugins": [
+    {
+      "name": "gameforge-studio",
+      "source": "./",
+      "description": "100 game-development skills with an executable local MCP toolkit",
+      "version": "2.0.0",
+      "category": "development",
+      "tags": [
+        "game-development",
+        "roblox",
+        "unity",
+        "godot",
+        "mcp"
+      ]
+    }
+  ]
+}
