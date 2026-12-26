@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rendering Architecture"
+  short_description: "Design render passes, resource lifetimes and renderer flow"
+  default_prompt: "Use $033-rendering-architecture to design or debug a game's render pipeline, pass dependencies and GPU resource lifecycle."
