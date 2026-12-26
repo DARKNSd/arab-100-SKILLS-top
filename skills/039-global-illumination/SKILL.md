@@ -1,5 +1,5 @@
 ---
-name: global-illumination
+name: 039-global-illumination
 description: >
   Chooses, configures, and validates indirect-lighting workflows: baked lightmaps,
   probes, voxel/signed-distance methods, and real-time radiance approximations.
