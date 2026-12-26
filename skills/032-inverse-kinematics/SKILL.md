@@ -87,7 +87,9 @@ This skill owns solving skeletal reach constraints, not deciding what gameplay a
 - **Unreal Engine:** IK Rig and Control Rig provide editor/runtime rigging workflows. Keep goals, chains, retargeting, and graph integration explicit.
 - **Three.js:** core Three.js does not provide a universal character IK stack. Use a project-owned solver or compatible package and verify its write order relative to AnimationMixer.
 
-### Example: reach clamp
+## Examples
+
+### Reach clamp
 
 Illustrative pseudocode:
 
