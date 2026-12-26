@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shadow Systems"
+  short_description: "Tune shadow maps, cascades, bias and filtering"
+  default_prompt: "Use $038-shadow-systems to diagnose, design or optimize real-time and baked game shadow systems."
