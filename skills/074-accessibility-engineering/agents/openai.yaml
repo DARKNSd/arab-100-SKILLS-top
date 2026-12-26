@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accessibility Engineering"
+  short_description: "Engineer and verify product-wide accessibility capabilities, assistive compatibility, alternative interaction,"
+  default_prompt: "Apply Accessibility Engineering to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
