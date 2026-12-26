@@ -72,6 +72,10 @@ The movement owner must report whether it actually follows the route. A valid pa
 - Keep agent dimensions and nav-data build settings consistent.
 - Revalidate special-link endpoints after scene/region changes.
 
+## Technical guidance
+
+Separate navigation data generation, route queries, agent dimensions, dynamic obstacle updates, and movement execution. Validate paths against the real collision/traversal contract and provide explicit failure/recovery results for unreachable goals.
+
 ## Engine integration
 
 - **Unity:** AI Navigation provides NavMesh surfaces, agents, obstacles, and links; inspect package version and build settings. NavMeshAgent can report stale/partial routes—do not ignore path status.
@@ -80,7 +84,12 @@ The movement owner must report whether it actually follows the route. A valid pa
 - **Unreal Engine:** inspect Navigation System, NavMesh bounds, supported agent configs, links, and dynamic runtime generation settings for the pinned release.
 - **Three.js/web:** Three.js core is a renderer, not a complete navigation solution. Select a maintained pathfinding/navmesh library or implement a project-specific grid/graph; document coordinate conversion and movement integration.
 
-## Validation and acceptance
+## Examples
+
+- A route query for a large agent rejects a passage that is valid only for a smaller agent radius.
+- A newly blocked corridor invalidates affected routes and triggers a bounded replanning attempt.
+
+## Validation
 
 - Routes match the agent's real collision dimensions and locomotion limits.
 - Successful, partial, invalid, and unreachable outcomes are distinguished.
