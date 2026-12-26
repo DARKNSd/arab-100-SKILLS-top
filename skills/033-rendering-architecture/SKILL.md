@@ -89,7 +89,9 @@ This skill owns how rendering work is scheduled and composed, not the visual mat
 - **Unreal Engine:** understand Render Dependency Graph conventions before writing engine-level passes. Prefer supported material, post-process, and plugin extension points over engine source modifications.
 - **Three.js:** WebGLRenderer owns frame submission. Use render targets and explicit pass orchestration while respecting WebGL capabilities and browser context lifecycle.
 
-### Example: pass contract
+## Examples
+
+### Pass contract
 
 ~~~text
 Pass: SceneDepthPrepass
