@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multiplayer Observability"
+  short_description: "Instrument multiplayer sessions with correlated logs, metrics, traces, network-quality indicators, and actionable d"
+  default_prompt: "Apply Multiplayer Observability to the provided game project. Inspect constraints, define the design, and validate acceptance criteria."
