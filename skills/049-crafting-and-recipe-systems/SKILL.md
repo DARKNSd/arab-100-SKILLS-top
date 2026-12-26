@@ -1,5 +1,5 @@
 ---
-name: crafting-and-recipe-systems
+name: 049-crafting-and-recipe-systems
 description: >
   Designs recipe data and crafting execution: ingredient matching, station
   requirements, queues, time/progress, outputs, byproducts, cancellation, and
