@@ -141,6 +141,21 @@ Treat these as clues, not proof. Monorepos may contain multiple games. Follow th
 | Support user-made mods and content with package validation, capability limits, compatibility, and moderation | `089-modding-and-user-generated-content` | Untrusted community content, not trusted software plugins |
 | Design trusted plugin APIs, registration, dependencies, lifecycle, teardown, and compatibility contracts | `090-plugin-and-extension-architecture` | Executable extension architecture, not user-submitted content |
 
+## Localization, research, simulation, data, and project lifecycle routes
+
+| User task or symptom | Primary skill | Boundary |
+|---|---|---|
+| Prepare text, fonts, layouts, locale formatting, RTL behavior, and translation workflows for multiple languages | `091-localization-and-internationalization` | Locale-ready content infrastructure, not branching conversation logic or accessibility auditing |
+| Define gameplay events, funnels, cohorts, retention, progression metrics, and privacy-aware product measurement | `092-game-analytics-and-telemetry` | Product/gameplay analytics, not server health and operational traces |
+| Break a game goal into milestones, dependencies, estimates, risks, owners, and acceptance gates | `093-game-production-and-task-planning` | Production planning and coordination, not mechanic implementation |
+| Research reference games, compare player journeys, benchmark mechanics, and form testable design recommendations | `094-game-design-research-and-benchmarking` | Evidence-based design research, not live telemetry or production scheduling |
+| Generate coherent stories, narrative beats, rumors, and mission premises from authored fragments and world state | `095-procedural-narrative-systems` | Runtime narrative generation, not dialogue sessions or quest objective execution |
+| Implement fictional gameplay needs, decay/recovery rules, shelter modifiers, and survival pacing | `096-survival-and-needs-simulation` | Fictional survival game simulation, not real-world survival or health advice |
+| Simulate creature populations, habitats, migration, resource cycles, and ecological feedback | `097-ecosystem-and-creature-simulation` | Population/ecosystem simulation, not individual NPC decision AI or biome authoring |
+| Design transparent pricing, optional offers, cosmetic value, and fair player-respecting monetization | `098-game-monetization-design` | Offer/business design, not payment processing or reward randomness |
+| Structure typed game definitions, schemas, validation, configuration layering, and data migrations | `099-game-data-and-configuration-architecture` | Game definitions/configuration, not player saves or asset import processing |
+| Recover damaged projects, preserve source work, restore dependencies, and migrate engines/data safely | `100-game-project-recovery-and-migration` | Backup-first project recovery/migration, not routine CI build/release operations |
+
 ## Selection rules
 
 - Prefer one precise skill over a large bundle.
