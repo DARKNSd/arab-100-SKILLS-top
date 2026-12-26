@@ -74,6 +74,10 @@ Do not let the avoidance solver silently rewrite the global destination or gamep
 - Use stable IDs and deterministic update ordering when identical input must produce repeatable results.
 - Define what happens when crowd density exceeds capacity: queue, reroute, slow, despawn cosmetic agents, or reject additional spawns.
 
+## Technical guidance
+
+Use a clear fidelity hierarchy: global flow, group/formation coordination, local avoidance, and individual movement. Bound neighbor queries and update frequency; prevent separation forces from overriding hard navigation and collision constraints.
+
 ## Engine integration
 
 - **Unity:** inspect AI Navigation plus any local-avoidance package in use. Profile NavMeshAgent avoidance quality and agent count; do not assume it solves arbitrary high-density crowds.
@@ -82,7 +86,12 @@ Do not let the avoidance solver silently rewrite the global destination or gamep
 - **Unreal Engine:** inspect Detour Crowd, Mass Entity/related systems if enabled, and project-specific agent support; verify which features are available in the shipping target and plugin setup.
 - **Three.js/web:** Three.js is not a crowd simulator. Implement spatial neighbor indexing and steering in application code or use a verified library; batch visual agents with instancing and keep simulation data independent of meshes.
 
-## Validation and acceptance
+## Examples
+
+- A crowd flows toward an exit while local avoidance prevents overlap and preserves a reserved accessible lane.
+- Distant crowd groups update at a lower rate but retain stable density and route intent when players approach.
+
+## Validation
 
 - Agents avoid overlap within the declared tolerance without jittering or freezing.
 - Opposing flows and bottlenecks resolve using a documented queue/yield policy.
