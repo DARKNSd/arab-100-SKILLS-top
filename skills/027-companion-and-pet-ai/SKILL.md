@@ -75,6 +75,10 @@ Every command needs:
 
 Do not trust client-only command state for an authoritative multiplayer reward, inventory change, or damage-like outcome.
 
+## Technical guidance
+
+Use a small explicit command set, follow-distance bands, owner identity, and bounded recovery states. Preserve player control and prevent companions from blocking routes, duplicating rewards, or acting on stale owner/target references.
+
 ## Engine integration
 
 - **Unity:** use the existing controller and AI/navigation package; keep the owner/follow service separate from NavMeshAgent movement. Test prefab pooling and scene teardown.
@@ -83,7 +87,12 @@ Do not trust client-only command state for an authoritative multiplayer reward, 
 - **Unreal Engine:** inspect AI Controller, Behavior Tree/StateTree, Gameplay Tags, possession/ownership, and replication setup; keep follow-slot calculations distinct from animation.
 - **Three.js/web:** keep owner/companion state in application data, use a pathfinding/controller library for movement, and interpolate visual transforms separately. Rebind references after scene rebuilds.
 
-## Validation and acceptance
+## Examples
+
+- A companion follows within a preferred distance band, waits when the owner interacts, and catches up through a safe navigation path.
+- A recall command cancels a stale combat action and restores the companion to the current owner.
+
+## Validation
 
 - Companion binds to the correct owner and never silently changes ownership.
 - Follow motion remains stable at walking, running, jumping, and vehicle speeds.
