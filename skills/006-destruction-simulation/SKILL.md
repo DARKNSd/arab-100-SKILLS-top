@@ -11,11 +11,15 @@ description: >
 
 # Destruction Simulation
 
+## Outcome
+
 Create controlled, game-ready destruction that is readable, repeatable, and bounded in cost. This skill covers virtual objects and environments in games. It does not design real-world demolition or provide real-world structural failure guidance.
 
 ## When to use
 
 Use when a game needs breakable props, walls, barriers, destructible cover, fractured set pieces, debris, staged collapse, or resettable damaged environments.
+
+### Not for
 
 Do not own general contact/constraint debugging, cloth and deformable bodies, vehicle collisions, or the visual art direction of non-interactive damage. Coordinate with the physics, VFX, audio, save, and multiplayer owners where needed.
 
@@ -81,6 +85,15 @@ Keep render geometry, collision geometry, and gameplay state separate. A high-de
 - **Godot:** determine whether the project needs staged mesh replacement or custom rigid-body fragments. Avoid creating large numbers of high-complexity dynamic collision shapes without profiling.
 - **Unreal Engine:** inspect whether the project uses Chaos Destruction and Geometry Collections. Set cluster, damage, cache, and debris expectations deliberately; confirm plugin and engine version before using specific features.
 - **Three.js/web:** Three.js renders meshes but does not provide the full destruction solver. Pair it with the project's physics library or use a staged visual breakup. Keep the authoritative break state separate from mesh fragments.
+
+## Technical guidance
+
+Keep the gameplay break transition authoritative and idempotent; treat fragments, particles, and sound as downstream presentation. Bound fragment count and lifetime before enabling break events, preserve stable object IDs, and persist compact break state rather than transient debris unless the design requires otherwise.
+
+## Examples
+
+- A breakable gate commits one gameplay state change when its configured game-damage threshold is met; clients may render different debris while agreeing that the gate is passable.
+- A resettable prop restores its mesh, collision, state, and pooled-fragment ownership as one lifecycle operation.
 
 ## Validation
 
