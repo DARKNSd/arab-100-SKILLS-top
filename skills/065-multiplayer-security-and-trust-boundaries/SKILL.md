@@ -16,6 +16,8 @@ Establish clear trust boundaries and defensive controls so clients can request g
 - Prevent duplicate grants, replayed actions, forged ownership claims, and invalid state transitions.
 - Build rate limits, audit trails, moderation hooks, and incident response.
 
+### Not for
+
 Do not use this skill for matchmaking fairness policy (061), generic network topology (058), or security testing against systems without authorization.
 
 ## Required inputs
