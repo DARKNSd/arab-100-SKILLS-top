@@ -9,10 +9,11 @@ const smoothstep = (a, b, x) => {
 
 export function terrainHeight(x, z) {
   const r = Math.sqrt(x * x + z * z);
+  if (r >= WORLD_RADIUS) return -3.2;
   const island = 1 - smoothstep(48, WORLD_RADIUS, r);
   const hills = Math.sin(x * 0.075) * 2.4 + Math.cos(z * 0.09) * 1.8 + Math.sin((x + z) * 0.045) * 3.2;
   const ridge = Math.max(0, Math.sin((x * 0.7 - z * 0.42) * 0.07)) * 7;
-  return Math.max(-1.8, island * (2.5 + hills + ridge) - 2.4);
+  return Math.max(-2.4, island * (2.5 + hills + ridge) - 2.4);
 }
 
 function seededRandom(seed = 19) {
