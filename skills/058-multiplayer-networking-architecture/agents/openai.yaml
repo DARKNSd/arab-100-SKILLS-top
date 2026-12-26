@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multiplayer Networking Architecture"
+  short_description: "Design client-server authority, transports and message contracts"
+  default_prompt: "Use $058-multiplayer-networking-architecture to plan or review multiplayer topology, authority boundaries, transport and network message contracts."
