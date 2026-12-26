@@ -131,7 +131,7 @@ This is a project profile example, not an engine API.
 - [Godot 4.5 Environment](https://docs.godotengine.org/en/4.5/classes/class_environment.html) — volumetric fog parameters and renderer limitations.
 - [Godot internal rendering architecture](https://docs.godotengine.org/en/4.5/engine_details/architecture/internal_rendering_architecture.html) — froxel-based volumetric fog notes.
 - [Unreal Engine Volumetric Fog](https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine) — Exponential Height Fog integration.
-- [Unity HDRP Volumetric Fog](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@latest/manual/ volumetric-fog.html) — verify the package URL/path in the installed HDRP docs before use.
+- [Unity HDRP global fog](https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.high-definition/Documentation~/create-a-global-fog-effect.md) — HDRP volume-based fog and its volumetric grid.
 - [Three.js ShaderMaterial](https://threejs.org/docs/pages/ShaderMaterial.html) — custom shader foundation for project-owned volume effects.
 
 ## Related skills
@@ -143,4 +143,4 @@ This is a project profile example, not an engine API.
 
 ## Version notes
 
-Last reviewed: 2026-12-26. Godot 4.5 and current Unreal volumetric references were checked. The Unity HDRP resource link is a package-specific starting point and must be verified against the installed package. Roblox custom local volume rendering is restricted compared with full shader engines. No volume effect was runtime-tested.
+Last reviewed: 2026-12-26. Godot 4.5 and current Unreal volumetric references were checked. The Unity HDRP reference points to the official Graphics documentation; confirm package behavior against the installed HDRP release. Roblox custom local volume rendering is restricted compared with full shader engines. No volume effect was runtime-tested.
