@@ -1,0 +1,1308 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Golden test prompts for evaluating whether a routing agent selects the narrowest primary game-development skill.",
+  "evaluation_note": "These are authored test cases, not measured model results. Run them against the target router and record actual selected skill IDs before calculating accuracy.",
+  "expected_case_count": 100,
+  "cases": [
+    {
+      "case_id": "route-001",
+      "prompt": "Review my game project and propose clean module boundaries, state ownership, and dependency direction.",
+      "expected_primary_skill": {
+        "id": "001",
+        "slug": "game-engine-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "002",
+        "058"
+      ],
+      "rationale": "The requested primary outcome is owned by 001-game-engine-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-002",
+      "prompt": "Implement a checkpoint interaction with explicit eligibility rules, state transitions, cooldowns, and tests.",
+      "expected_primary_skill": {
+        "id": "002",
+        "slug": "gameplay-systems-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "001",
+        "052"
+      ],
+      "rationale": "The requested primary outcome is owned by 002-gameplay-systems-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-003",
+      "prompt": "My player controller jitters on slopes and misses jumps; diagnose grounding, step handling, and air control.",
+      "expected_primary_skill": {
+        "id": "003",
+        "slug": "character-controller-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "024",
+        "005"
+      ],
+      "rationale": "The requested primary outcome is owned by 003-character-controller-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-004",
+      "prompt": "Tune my arcade car's suspension, steering, traction, and braking so handling stays stable over bumps.",
+      "expected_primary_skill": {
+        "id": "004",
+        "slug": "vehicle-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "003",
+        "005"
+      ],
+      "rationale": "The requested primary outcome is owned by 004-vehicle-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-005",
+      "prompt": "A pushable crate jitters, trigger plates double-fire, and physical constraints detach; inspect interaction physics.",
+      "expected_primary_skill": {
+        "id": "005",
+        "slug": "physics-interaction-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "004",
+        "006"
+      ],
+      "rationale": "The requested primary outcome is owned by 005-physics-interaction-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-006",
+      "prompt": "Design a breakable game wall with one authoritative break event, bounded debris, and reset behavior.",
+      "expected_primary_skill": {
+        "id": "006",
+        "slug": "destruction-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "005",
+        "040"
+      ],
+      "rationale": "The requested primary outcome is owned by 006-destruction-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-007",
+      "prompt": "Make a character cape deform with wind and movement while keeping stable anchors and low-cost distant simulation.",
+      "expected_primary_skill": {
+        "id": "007",
+        "slug": "cloth-and-soft-body-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "008",
+        "028"
+      ],
+      "rationale": "The requested primary outcome is owned by 007-cloth-and-soft-body-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-008",
+      "prompt": "Build a character ragdoll that blends from animation into physics and safely recovers to standing.",
+      "expected_primary_skill": {
+        "id": "008",
+        "slug": "ragdoll-and-procedural-rig-physics"
+      },
+      "confusing_neighbor_ids": [
+        "007",
+        "032"
+      ],
+      "rationale": "The requested primary outcome is owned by 008-ragdoll-and-procedural-rig-physics; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-009",
+      "prompt": "Create a gameplay water volume with currents, buoyancy, splashes, and explicit fluid state.",
+      "expected_primary_skill": {
+        "id": "009",
+        "slug": "fluid-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "036",
+        "005"
+      ],
+      "rationale": "The requested primary outcome is owned by 009-fluid-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-010",
+      "prompt": "Build editable block terrain with chunk storage, face meshing, negative coordinates, and persistent edits.",
+      "expected_primary_skill": {
+        "id": "010",
+        "slug": "voxel-and-block-world-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "011",
+        "012"
+      ],
+      "rationale": "The requested primary outcome is owned by 010-voxel-and-block-world-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-011",
+      "prompt": "Generate a deterministic overworld from a seed with region placement, connectivity constraints, and reproducible retries.",
+      "expected_primary_skill": {
+        "id": "011",
+        "slug": "procedural-world-generation"
+      },
+      "confusing_neighbor_ids": [
+        "012",
+        "018"
+      ],
+      "rationale": "The requested primary outcome is owned by 011-procedural-world-generation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-012",
+      "prompt": "Create heightmap terrain chunks with sculpting, terrain LOD, ground sampling, and collision updates.",
+      "expected_primary_skill": {
+        "id": "012",
+        "slug": "terrain-and-landscape-systems"
+      },
+      "confusing_neighbor_ids": [
+        "010",
+        "011"
+      ],
+      "rationale": "The requested primary outcome is owned by 012-terrain-and-landscape-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-013",
+      "prompt": "Generate a connected cave network with shafts, chambers, traversable passages, and guaranteed entrances.",
+      "expected_primary_skill": {
+        "id": "013",
+        "slug": "cave-and-underground-generation"
+      },
+      "confusing_neighbor_ids": [
+        "016",
+        "010"
+      ],
+      "rationale": "The requested primary outcome is owned by 013-cave-and-underground-generation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-014",
+      "prompt": "Define forest, desert, tundra, and marsh profiles with resource suitability and gradual biome transitions.",
+      "expected_primary_skill": {
+        "id": "014",
+        "slug": "biome-and-ecology-design"
+      },
+      "confusing_neighbor_ids": [
+        "020",
+        "097"
+      ],
+      "rationale": "The requested primary outcome is owned by 014-biome-and-ecology-design; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-015",
+      "prompt": "Generate a town layout with connected roads, blocks, parcels, and building footprints fitted to terrain.",
+      "expected_primary_skill": {
+        "id": "015",
+        "slug": "city-and-settlement-generation"
+      },
+      "confusing_neighbor_ids": [
+        "016",
+        "011"
+      ],
+      "rationale": "The requested primary outcome is owned by 015-city-and-settlement-generation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-016",
+      "prompt": "Generate a dungeon room graph with corridors, doors, keys, locks, and reachable exits.",
+      "expected_primary_skill": {
+        "id": "016",
+        "slug": "dungeon-and-interior-generation"
+      },
+      "confusing_neighbor_ids": [
+        "013",
+        "017"
+      ],
+      "rationale": "The requested primary outcome is owned by 016-dungeon-and-interior-generation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-017",
+      "prompt": "Improve this level's player route, landmarks, challenge rhythm, optional detours, and checkpoint placement.",
+      "expected_primary_skill": {
+        "id": "017",
+        "slug": "level-design-and-spatial-pacing"
+      },
+      "confusing_neighbor_ids": [
+        "016",
+        "094"
+      ],
+      "rationale": "The requested primary outcome is owned by 017-level-design-and-spatial-pacing; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-018",
+      "prompt": "Stream world regions around multiple players, prioritize nearby cells, cancel stale loads, and unload safely.",
+      "expected_primary_skill": {
+        "id": "018",
+        "slug": "open-world-streaming"
+      },
+      "confusing_neighbor_ids": [
+        "080",
+        "064"
+      ],
+      "rationale": "The requested primary outcome is owned by 018-open-world-streaming; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-019",
+      "prompt": "Model persistent settlement ownership, resource depletion, scheduled changes, and world-state transitions.",
+      "expected_primary_skill": {
+        "id": "019",
+        "slug": "world-state-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "054",
+        "064"
+      ],
+      "rationale": "The requested primary outcome is owned by 019-world-state-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-020",
+      "prompt": "Implement regional weather states, seasonal transitions, forecasts, and gameplay-facing weather modifiers.",
+      "expected_primary_skill": {
+        "id": "020",
+        "slug": "weather-and-climate-systems"
+      },
+      "confusing_neighbor_ids": [
+        "014",
+        "072"
+      ],
+      "rationale": "The requested primary outcome is owned by 020-weather-and-climate-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-021",
+      "prompt": "Design a reusable NPC decision framework for perception, memory, tasks, action selection, and interruption recovery.",
+      "expected_primary_skill": {
+        "id": "021",
+        "slug": "npc-behavior-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "022",
+        "024"
+      ],
+      "rationale": "The requested primary outcome is owned by 021-npc-behavior-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-022",
+      "prompt": "Create fair ordinary enemy behavior with readable attack telegraphs, cooldowns, target changes, and recovery.",
+      "expected_primary_skill": {
+        "id": "022",
+        "slug": "enemy-encounter-ai"
+      },
+      "confusing_neighbor_ids": [
+        "021",
+        "023"
+      ],
+      "rationale": "The requested primary outcome is owned by 022-enemy-encounter-ai; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-023",
+      "prompt": "Design a multi-phase boss fight with clear phase triggers, fair tells, checkpoints, and transition rules.",
+      "expected_primary_skill": {
+        "id": "023",
+        "slug": "boss-encounter-design"
+      },
+      "confusing_neighbor_ids": [
+        "022",
+        "031"
+      ],
+      "rationale": "The requested primary outcome is owned by 023-boss-encounter-design; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-024",
+      "prompt": "My NPCs get stuck when doors close; inspect navigation data, path queries, and unreachable-route recovery.",
+      "expected_primary_skill": {
+        "id": "024",
+        "slug": "navigation-and-pathfinding"
+      },
+      "confusing_neighbor_ids": [
+        "021",
+        "025"
+      ],
+      "rationale": "The requested primary outcome is owned by 024-navigation-and-pathfinding; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-025",
+      "prompt": "Coordinate hundreds of civilians through a station with local avoidance, density control, and group flow.",
+      "expected_primary_skill": {
+        "id": "025",
+        "slug": "crowd-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "024",
+        "021"
+      ],
+      "rationale": "The requested primary outcome is owned by 025-crowd-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-026",
+      "prompt": "Coordinate a fictional game squad around objectives, role slots, priorities, and reassignment when goals change.",
+      "expected_primary_skill": {
+        "id": "026",
+        "slug": "tactical-decision-systems"
+      },
+      "confusing_neighbor_ids": [
+        "021",
+        "022"
+      ],
+      "rationale": "The requested primary outcome is owned by 026-tactical-decision-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-027",
+      "prompt": "Make a pet follow its owner, accept recall and stay commands, and recover when it loses the path.",
+      "expected_primary_skill": {
+        "id": "027",
+        "slug": "companion-and-pet-ai"
+      },
+      "confusing_neighbor_ids": [
+        "021",
+        "024"
+      ],
+      "rationale": "The requested primary outcome is owned by 027-companion-and-pet-ai; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-028",
+      "prompt": "Add procedural foot placement and secondary body motion over authored locomotion without pose conflicts.",
+      "expected_primary_skill": {
+        "id": "028",
+        "slug": "procedural-animation"
+      },
+      "confusing_neighbor_ids": [
+        "032",
+        "031"
+      ],
+      "rationale": "The requested primary outcome is owned by 028-procedural-animation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-029",
+      "prompt": "Build an animation pose database and runtime search using current pose and predicted movement trajectory.",
+      "expected_primary_skill": {
+        "id": "029",
+        "slug": "motion-matching-systems"
+      },
+      "confusing_neighbor_ids": [
+        "028",
+        "031"
+      ],
+      "rationale": "The requested primary outcome is owned by 029-motion-matching-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-030",
+      "prompt": "Connect visemes, gaze, and facial expressions to dialogue playback with reliable neutral reset on interruption.",
+      "expected_primary_skill": {
+        "id": "030",
+        "slug": "facial-animation-and-expression"
+      },
+      "confusing_neighbor_ids": [
+        "046",
+        "071"
+      ],
+      "rationale": "The requested primary outcome is owned by 030-facial-animation-and-expression; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-031",
+      "prompt": "Refactor my character animation graph so locomotion, actions, interruptions, and transitions have explicit states.",
+      "expected_primary_skill": {
+        "id": "031",
+        "slug": "animation-state-machine-design"
+      },
+      "confusing_neighbor_ids": [
+        "028",
+        "032"
+      ],
+      "rationale": "The requested primary outcome is owned by 031-animation-state-machine-design; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-032",
+      "prompt": "Keep a character's feet planted on uneven ground using leg-chain IK and joint constraints.",
+      "expected_primary_skill": {
+        "id": "032",
+        "slug": "inverse-kinematics"
+      },
+      "confusing_neighbor_ids": [
+        "028",
+        "003"
+      ],
+      "rationale": "The requested primary outcome is owned by 032-inverse-kinematics; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-033",
+      "prompt": "Review the renderer's pass order, render targets, camera composition, and GPU resource ownership.",
+      "expected_primary_skill": {
+        "id": "033",
+        "slug": "rendering-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "035",
+        "042"
+      ],
+      "rationale": "The requested primary outcome is owned by 033-rendering-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-034",
+      "prompt": "Tune scene lighting, exposure adaptation, and environment contribution for a day-to-night level.",
+      "expected_primary_skill": {
+        "id": "034",
+        "slug": "lighting-and-exposure"
+      },
+      "confusing_neighbor_ids": [
+        "039",
+        "042"
+      ],
+      "rationale": "The requested primary outcome is owned by 034-lighting-and-exposure; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-035",
+      "prompt": "Write and debug a custom shader/material with stable coordinate spaces, parameters, and render states.",
+      "expected_primary_skill": {
+        "id": "035",
+        "slug": "shader-and-material-programming"
+      },
+      "confusing_neighbor_ids": [
+        "033",
+        "042"
+      ],
+      "rationale": "The requested primary outcome is owned by 035-shader-and-material-programming; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-036",
+      "prompt": "Improve water surface appearance with reflections, refraction, depth tint, waves, and shoreline foam.",
+      "expected_primary_skill": {
+        "id": "036",
+        "slug": "water-rendering"
+      },
+      "confusing_neighbor_ids": [
+        "009",
+        "035"
+      ],
+      "rationale": "The requested primary outcome is owned by 036-water-rendering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-037",
+      "prompt": "Render volumetric fog and light shafts with controlled density, scattering, and temporal stability.",
+      "expected_primary_skill": {
+        "id": "037",
+        "slug": "volumetric-rendering"
+      },
+      "confusing_neighbor_ids": [
+        "034",
+        "040"
+      ],
+      "rationale": "The requested primary outcome is owned by 037-volumetric-rendering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-038",
+      "prompt": "Fix shadow cascade seams, acne, bias, filtering, and shadow-map performance in my scene.",
+      "expected_primary_skill": {
+        "id": "038",
+        "slug": "shadow-systems"
+      },
+      "confusing_neighbor_ids": [
+        "039",
+        "033"
+      ],
+      "rationale": "The requested primary outcome is owned by 038-shadow-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-039",
+      "prompt": "Choose between baked and real-time indirect lighting, probes, and lightmaps for my environments.",
+      "expected_primary_skill": {
+        "id": "039",
+        "slug": "global-illumination"
+      },
+      "confusing_neighbor_ids": [
+        "034",
+        "038"
+      ],
+      "rationale": "The requested primary outcome is owned by 039-global-illumination; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-040",
+      "prompt": "Build pooled impact bursts, trails, and particle effects with LOD and maximum active-effect budgets.",
+      "expected_primary_skill": {
+        "id": "040",
+        "slug": "particle-and-vfx-systems"
+      },
+      "confusing_neighbor_ids": [
+        "006",
+        "037"
+      ],
+      "rationale": "The requested primary outcome is owned by 040-particle-and-vfx-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-041",
+      "prompt": "Implement a third-person follow camera with collision avoidance, orbit input, and cutscene handoff.",
+      "expected_primary_skill": {
+        "id": "041",
+        "slug": "cinematic-camera-systems"
+      },
+      "confusing_neighbor_ids": [
+        "042",
+        "003"
+      ],
+      "rationale": "The requested primary outcome is owned by 041-cinematic-camera-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-042",
+      "prompt": "Tune bloom, color grading, tone mapping, and depth-of-field order in the final image pipeline.",
+      "expected_primary_skill": {
+        "id": "042",
+        "slug": "post-processing-and-color-pipeline"
+      },
+      "confusing_neighbor_ids": [
+        "034",
+        "033"
+      ],
+      "rationale": "The requested primary outcome is owned by 042-post-processing-and-color-pipeline; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-043",
+      "prompt": "Import a character model and verify transforms, hierarchy, materials, colliders, LODs, and stable references.",
+      "expected_primary_skill": {
+        "id": "043",
+        "slug": "3d-asset-integration"
+      },
+      "confusing_neighbor_ids": [
+        "044",
+        "088"
+      ],
+      "rationale": "The requested primary outcome is owned by 043-3d-asset-integration; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-044",
+      "prompt": "Create a modular game-ready mesh and review topology, silhouette, pivots, and geometric LOD.",
+      "expected_primary_skill": {
+        "id": "044",
+        "slug": "3d-modeling-pipeline"
+      },
+      "confusing_neighbor_ids": [
+        "043",
+        "045"
+      ],
+      "rationale": "The requested primary outcome is owned by 044-3d-modeling-pipeline; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-045",
+      "prompt": "Create UV layouts and PBR texture maps, bake details, and pack surface channels consistently.",
+      "expected_primary_skill": {
+        "id": "045",
+        "slug": "texture-and-surface-authoring"
+      },
+      "confusing_neighbor_ids": [
+        "044",
+        "035"
+      ],
+      "rationale": "The requested primary outcome is owned by 045-texture-and-surface-authoring; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-046",
+      "prompt": "Prepare a character skeleton, bind pose, skin weights, deformation, and retarget profiles.",
+      "expected_primary_skill": {
+        "id": "046",
+        "slug": "character-rigging-pipeline"
+      },
+      "confusing_neighbor_ids": [
+        "030",
+        "032"
+      ],
+      "rationale": "The requested primary outcome is owned by 046-character-rigging-pipeline; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-047",
+      "prompt": "Build a responsive HUD and menu flow with focus navigation, input states, and readable layout.",
+      "expected_primary_skill": {
+        "id": "047",
+        "slug": "ui-and-hud-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "074",
+        "048"
+      ],
+      "rationale": "The requested primary outcome is owned by 047-ui-and-hud-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-048",
+      "prompt": "Implement item instances, stacks, containers, equipment slots, and atomic inventory transfers.",
+      "expected_primary_skill": {
+        "id": "048",
+        "slug": "inventory-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "049",
+        "051"
+      ],
+      "rationale": "The requested primary outcome is owned by 048-inventory-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-049",
+      "prompt": "Create recipe definitions, ingredient allocation, station requirements, and safe crafting transactions.",
+      "expected_primary_skill": {
+        "id": "049",
+        "slug": "crafting-and-recipe-systems"
+      },
+      "confusing_neighbor_ids": [
+        "048",
+        "050"
+      ],
+      "rationale": "The requested primary outcome is owned by 049-crafting-and-recipe-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-050",
+      "prompt": "Balance currency sources, sinks, progression prices, and economic inflation across game modes.",
+      "expected_primary_skill": {
+        "id": "050",
+        "slug": "in-game-economy-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "098",
+        "055"
+      ],
+      "rationale": "The requested primary outcome is owned by 050-in-game-economy-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-051",
+      "prompt": "Implement a player-to-player trade session with reservations, mutual confirmation, and atomic item ownership transfer.",
+      "expected_primary_skill": {
+        "id": "051",
+        "slug": "trading-and-ownership-systems"
+      },
+      "confusing_neighbor_ids": [
+        "048",
+        "065"
+      ],
+      "rationale": "The requested primary outcome is owned by 051-trading-and-ownership-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-052",
+      "prompt": "Build quest prerequisites, objective progress events, completion, cancellation, and idempotent reward handoff.",
+      "expected_primary_skill": {
+        "id": "052",
+        "slug": "quest-and-objective-frameworks"
+      },
+      "confusing_neighbor_ids": [
+        "053",
+        "055"
+      ],
+      "rationale": "The requested primary outcome is owned by 052-quest-and-objective-frameworks; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-053",
+      "prompt": "Create branching conversations with speaker sessions, conditional choices, and interruption cleanup.",
+      "expected_primary_skill": {
+        "id": "053",
+        "slug": "dialogue-and-conversation-systems"
+      },
+      "confusing_neighbor_ids": [
+        "095",
+        "071"
+      ],
+      "rationale": "The requested primary outcome is owned by 053-dialogue-and-conversation-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-054",
+      "prompt": "Design durable save slots, snapshots, asynchronous writes, schema migration, and corruption recovery.",
+      "expected_primary_skill": {
+        "id": "054",
+        "slug": "save-and-load-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "099",
+        "100"
+      ],
+      "rationale": "The requested primary outcome is owned by 054-save-and-load-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-055",
+      "prompt": "Define reward eligibility and loot tables with deterministic tests and protection against duplicate grants.",
+      "expected_primary_skill": {
+        "id": "055",
+        "slug": "loot-and-reward-distribution"
+      },
+      "confusing_neighbor_ids": [
+        "050",
+        "052"
+      ],
+      "rationale": "The requested primary outcome is owned by 055-loot-and-reward-distribution; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-056",
+      "prompt": "Create XP curves, skill nodes, unlock prerequisites, upgrade ranks, and respec rules.",
+      "expected_primary_skill": {
+        "id": "056",
+        "slug": "progression-and-skill-trees"
+      },
+      "confusing_neighbor_ids": [
+        "050",
+        "052"
+      ],
+      "rationale": "The requested primary outcome is owned by 056-progression-and-skill-trees; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-057",
+      "prompt": "Design an interactive first-session tutorial that teaches controls, supports skip/replay, and measures completion.",
+      "expected_primary_skill": {
+        "id": "057",
+        "slug": "tutorial-and-onboarding-design"
+      },
+      "confusing_neighbor_ids": [
+        "074",
+        "047"
+      ],
+      "rationale": "The requested primary outcome is owned by 057-tutorial-and-onboarding-design; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-058",
+      "prompt": "Choose client-server topology, authority boundaries, transport, session lifecycle, and message contracts.",
+      "expected_primary_skill": {
+        "id": "058",
+        "slug": "multiplayer-networking-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "059",
+        "063"
+      ],
+      "rationale": "The requested primary outcome is owned by 058-multiplayer-networking-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-059",
+      "prompt": "Replicate authoritative entity snapshots and deltas so two clients converge on the same world state.",
+      "expected_primary_skill": {
+        "id": "059",
+        "slug": "state-replication-and-synchronization"
+      },
+      "confusing_neighbor_ids": [
+        "058",
+        "060"
+      ],
+      "rationale": "The requested primary outcome is owned by 059-state-replication-and-synchronization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-060",
+      "prompt": "Implement client input prediction, server correction, replay, and smoothing for latency-sensitive movement.",
+      "expected_primary_skill": {
+        "id": "060",
+        "slug": "multiplayer-prediction-and-reconciliation"
+      },
+      "confusing_neighbor_ids": [
+        "059",
+        "003"
+      ],
+      "rationale": "The requested primary outcome is owned by 060-multiplayer-prediction-and-reconciliation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-061",
+      "prompt": "Build ranked queues that expand matching constraints and allocate a dedicated server for each formed match.",
+      "expected_primary_skill": {
+        "id": "061",
+        "slug": "matchmaking-and-session-allocation"
+      },
+      "confusing_neighbor_ids": [
+        "062",
+        "063"
+      ],
+      "rationale": "The requested primary outcome is owned by 061-matchmaking-and-session-allocation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-062",
+      "prompt": "Implement party invites, ready checks, leader transfer, lobby state, and handoff into a match.",
+      "expected_primary_skill": {
+        "id": "062",
+        "slug": "lobby-and-party-systems"
+      },
+      "confusing_neighbor_ids": [
+        "061",
+        "058"
+      ],
+      "rationale": "The requested primary outcome is owned by 062-lobby-and-party-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-063",
+      "prompt": "Operate headless authoritative game servers with readiness, health checks, graceful drain, and fleet rollout.",
+      "expected_primary_skill": {
+        "id": "063",
+        "slug": "dedicated-server-operations"
+      },
+      "confusing_neighbor_ids": [
+        "084",
+        "066"
+      ],
+      "rationale": "The requested primary outcome is owned by 063-dedicated-server-operations; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-064",
+      "prompt": "Design a shared online world that persists region ownership, scheduled simulation, and state across server restarts.",
+      "expected_primary_skill": {
+        "id": "064",
+        "slug": "persistent-online-world-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "019",
+        "018"
+      ],
+      "rationale": "The requested primary outcome is owned by 064-persistent-online-world-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-065",
+      "prompt": "Review untrusted client requests to prevent forged rewards, replayed actions, invalid ownership, and unauthorized state changes.",
+      "expected_primary_skill": {
+        "id": "065",
+        "slug": "multiplayer-security-and-trust-boundaries"
+      },
+      "confusing_neighbor_ids": [
+        "058",
+        "051"
+      ],
+      "rationale": "The requested primary outcome is owned by 065-multiplayer-security-and-trust-boundaries; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-066",
+      "prompt": "Correlate disconnects and desync reports with server logs, metrics, traces, network health, and build identity.",
+      "expected_primary_skill": {
+        "id": "066",
+        "slug": "multiplayer-observability"
+      },
+      "confusing_neighbor_ids": [
+        "092",
+        "063"
+      ],
+      "rationale": "The requested primary outcome is owned by 066-multiplayer-observability; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-067",
+      "prompt": "Design audio buses, event routing, mixer ownership, voice budgets, and sound-source cleanup.",
+      "expected_primary_skill": {
+        "id": "067",
+        "slug": "game-audio-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "068",
+        "073"
+      ],
+      "rationale": "The requested primary outcome is owned by 067-game-audio-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-068",
+      "prompt": "Implement positional emitters, distance attenuation, occlusion, room portals, and reverberation zones.",
+      "expected_primary_skill": {
+        "id": "068",
+        "slug": "spatial-audio-and-acoustics"
+      },
+      "confusing_neighbor_ids": [
+        "067",
+        "072"
+      ],
+      "rationale": "The requested primary outcome is owned by 068-spatial-audio-and-acoustics; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-069",
+      "prompt": "Make the music transition between exploration, combat, and boss layers on beat with interruption recovery.",
+      "expected_primary_skill": {
+        "id": "069",
+        "slug": "interactive-music-systems"
+      },
+      "confusing_neighbor_ids": [
+        "067",
+        "072"
+      ],
+      "rationale": "The requested primary outcome is owned by 069-interactive-music-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-070",
+      "prompt": "Trigger footstep and landing sounds from character contacts using surface-specific variants and movement context.",
+      "expected_primary_skill": {
+        "id": "070",
+        "slug": "footstep-and-surface-audio"
+      },
+      "confusing_neighbor_ids": [
+        "067",
+        "071"
+      ],
+      "rationale": "The requested primary outcome is owned by 070-footstep-and-surface-audio; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-071",
+      "prompt": "Organize recorded voice lines, editing quality checks, locale-specific voice banks, cue manifests, and subtitle timing.",
+      "expected_primary_skill": {
+        "id": "071",
+        "slug": "voice-and-dialogue-audio-pipeline"
+      },
+      "confusing_neighbor_ids": [
+        "053",
+        "091"
+      ],
+      "rationale": "The requested primary outcome is owned by 071-voice-and-dialogue-audio-pipeline; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-072",
+      "prompt": "Compose forest, cave, and city ambience with reactive layers and smooth transitions between world zones.",
+      "expected_primary_skill": {
+        "id": "072",
+        "slug": "environmental-soundscapes"
+      },
+      "confusing_neighbor_ids": [
+        "068",
+        "020"
+      ],
+      "rationale": "The requested primary outcome is owned by 072-environmental-soundscapes; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-073",
+      "prompt": "Profile audio CPU usage, decoding, concurrent voices, buffer latency, streaming, and audio memory.",
+      "expected_primary_skill": {
+        "id": "073",
+        "slug": "audio-performance-optimization"
+      },
+      "confusing_neighbor_ids": [
+        "067",
+        "079"
+      ],
+      "rationale": "The requested primary outcome is owned by 073-audio-performance-optimization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-074",
+      "prompt": "Audit my game for access barriers and implement alternative input, captions, sensory options, and assistive support.",
+      "expected_primary_skill": {
+        "id": "074",
+        "slug": "accessibility-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "047",
+        "057"
+      ],
+      "rationale": "The requested primary outcome is owned by 074-accessibility-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-075",
+      "prompt": "Add configurable vibration patterns for impacts and interactions with device capability detection and user controls.",
+      "expected_primary_skill": {
+        "id": "075",
+        "slug": "haptics-and-controller-feedback"
+      },
+      "confusing_neighbor_ids": [
+        "048",
+        "067"
+      ],
+      "rationale": "The requested primary outcome is owned by 075-haptics-and-controller-feedback; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-076",
+      "prompt": "Profile main-thread spikes from simulation, scripts, physics, animation, and job scheduling.",
+      "expected_primary_skill": {
+        "id": "076",
+        "slug": "cpu-performance-optimization"
+      },
+      "confusing_neighbor_ids": [
+        "077",
+        "078"
+      ],
+      "rationale": "The requested primary outcome is owned by 076-cpu-performance-optimization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-077",
+      "prompt": "Reduce GPU frame time by profiling shader cost, overdraw, geometry, shadows, and render bandwidth.",
+      "expected_primary_skill": {
+        "id": "077",
+        "slug": "gpu-performance-optimization"
+      },
+      "confusing_neighbor_ids": [
+        "076",
+        "038"
+      ],
+      "rationale": "The requested primary outcome is owned by 077-gpu-performance-optimization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-078",
+      "prompt": "Find retained objects and resource leaks, bound pools and caches, and manage CPU/GPU lifetimes.",
+      "expected_primary_skill": {
+        "id": "078",
+        "slug": "memory-and-resource-optimization"
+      },
+      "confusing_neighbor_ids": [
+        "080",
+        "079"
+      ],
+      "rationale": "The requested primary outcome is owned by 078-memory-and-resource-optimization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-079",
+      "prompt": "Optimize sustained frame pacing, thermals, battery, touch, and app pause/resume across low-end phones.",
+      "expected_primary_skill": {
+        "id": "079",
+        "slug": "mobile-game-optimization"
+      },
+      "confusing_neighbor_ids": [
+        "076",
+        "077"
+      ],
+      "rationale": "The requested primary outcome is owned by 079-mobile-game-optimization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-080",
+      "prompt": "Reduce startup and scene-transition stalls with dependency-aware async loading, prefetch, cancellation, and unload.",
+      "expected_primary_skill": {
+        "id": "080",
+        "slug": "loading-and-asset-streaming-optimization"
+      },
+      "confusing_neighbor_ids": [
+        "018",
+        "078"
+      ],
+      "rationale": "The requested primary outcome is owned by 080-loading-and-asset-streaming-optimization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-081",
+      "prompt": "Write deterministic automated gameplay tests for an inventory transfer, including edge cases and assertions.",
+      "expected_primary_skill": {
+        "id": "081",
+        "slug": "automated-gameplay-testing"
+      },
+      "confusing_neighbor_ids": [
+        "082",
+        "083"
+      ],
+      "rationale": "The requested primary outcome is owned by 081-automated-gameplay-testing; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-082",
+      "prompt": "A game crashes only after the second scene entry; reproduce it, isolate the first bad state, and verify a minimal fix.",
+      "expected_primary_skill": {
+        "id": "082",
+        "slug": "debugging-and-root-cause-analysis"
+      },
+      "confusing_neighbor_ids": [
+        "081",
+        "100"
+      ],
+      "rationale": "The requested primary outcome is owned by 082-debugging-and-root-cause-analysis; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-083",
+      "prompt": "Create a release test matrix across engine versions, devices, operating systems, graphics backends, and controllers.",
+      "expected_primary_skill": {
+        "id": "083",
+        "slug": "regression-and-compatibility-testing"
+      },
+      "confusing_neighbor_ids": [
+        "081",
+        "084"
+      ],
+      "rationale": "The requested primary outcome is owned by 083-regression-and-compatibility-testing; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-084",
+      "prompt": "Set up reproducible CI builds, artifact validation, build numbering, signing coordination, and rollback readiness.",
+      "expected_primary_skill": {
+        "id": "084",
+        "slug": "build-and-release-engineering"
+      },
+      "confusing_neighbor_ids": [
+        "083",
+        "085"
+      ],
+      "rationale": "The requested primary outcome is owned by 084-build-and-release-engineering; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-085",
+      "prompt": "Port my desktop game to mobile while adapting touch input, storage, lifecycle, rendering, and platform services.",
+      "expected_primary_skill": {
+        "id": "085",
+        "slug": "cross-platform-porting"
+      },
+      "confusing_neighbor_ids": [
+        "079",
+        "084"
+      ],
+      "rationale": "The requested primary outcome is owned by 085-cross-platform-porting; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-086",
+      "prompt": "Build a custom editor window that audits scenes and safely fixes missing spawn markers with preview and undo.",
+      "expected_primary_skill": {
+        "id": "086",
+        "slug": "editor-and-developer-tooling"
+      },
+      "confusing_neighbor_ids": [
+        "087",
+        "088"
+      ],
+      "rationale": "The requested primary outcome is owned by 086-editor-and-developer-tooling; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-087",
+      "prompt": "Refactor a visual scripting graph into reusable nodes with clear execution flow, typed data, and debug paths.",
+      "expected_primary_skill": {
+        "id": "087",
+        "slug": "visual-scripting-and-node-graphs"
+      },
+      "confusing_neighbor_ids": [
+        "086",
+        "002"
+      ],
+      "rationale": "The requested primary outcome is owned by 087-visual-scripting-and-node-graphs; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-088",
+      "prompt": "Automate model and texture import validation, naming, conversion settings, metadata checks, and repeatable outputs.",
+      "expected_primary_skill": {
+        "id": "088",
+        "slug": "asset-pipeline-automation"
+      },
+      "confusing_neighbor_ids": [
+        "043",
+        "086"
+      ],
+      "rationale": "The requested primary outcome is owned by 088-asset-pipeline-automation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-089",
+      "prompt": "Design a safe custom-map package format with dependency checks, content validation, and capability restrictions.",
+      "expected_primary_skill": {
+        "id": "089",
+        "slug": "modding-and-user-generated-content"
+      },
+      "confusing_neighbor_ids": [
+        "090",
+        "088"
+      ],
+      "rationale": "The requested primary outcome is owned by 089-modding-and-user-generated-content; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-090",
+      "prompt": "Design a trusted plugin API with registration, dependency versions, initialization, teardown, and compatibility contracts.",
+      "expected_primary_skill": {
+        "id": "090",
+        "slug": "plugin-and-extension-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "089",
+        "086"
+      ],
+      "rationale": "The requested primary outcome is owned by 090-plugin-and-extension-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-091",
+      "prompt": "Prepare my game for Arabic, English, and Japanese with locale-aware formatting, RTL layout, font coverage, and translation keys.",
+      "expected_primary_skill": {
+        "id": "091",
+        "slug": "localization-and-internationalization"
+      },
+      "confusing_neighbor_ids": [
+        "074",
+        "071"
+      ],
+      "rationale": "The requested primary outcome is owned by 091-localization-and-internationalization; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-092",
+      "prompt": "Define privacy-aware gameplay events and dashboards for onboarding completion, retention cohorts, and progression funnels.",
+      "expected_primary_skill": {
+        "id": "092",
+        "slug": "game-analytics-and-telemetry"
+      },
+      "confusing_neighbor_ids": [
+        "066",
+        "050"
+      ],
+      "rationale": "The requested primary outcome is owned by 092-game-analytics-and-telemetry; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-093",
+      "prompt": "Break our game roadmap into milestones, task owners, dependencies, risk reviews, and measurable acceptance gates.",
+      "expected_primary_skill": {
+        "id": "093",
+        "slug": "game-production-and-task-planning"
+      },
+      "confusing_neighbor_ids": [
+        "094",
+        "001"
+      ],
+      "rationale": "The requested primary outcome is owned by 093-game-production-and-task-planning; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-094",
+      "prompt": "Compare three current reference games' extraction loops using consistent criteria and turn findings into prototype hypotheses.",
+      "expected_primary_skill": {
+        "id": "094",
+        "slug": "game-design-research-and-benchmarking"
+      },
+      "confusing_neighbor_ids": [
+        "093",
+        "092"
+      ],
+      "rationale": "The requested primary outcome is owned by 094-game-design-research-and-benchmarking; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-095",
+      "prompt": "Generate replayable mission premises and world rumors from authored story fragments, faction state, and deterministic seeds.",
+      "expected_primary_skill": {
+        "id": "095",
+        "slug": "procedural-narrative-systems"
+      },
+      "confusing_neighbor_ids": [
+        "053",
+        "052"
+      ],
+      "rationale": "The requested primary outcome is owned by 095-procedural-narrative-systems; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-096",
+      "prompt": "Create fictional hunger, warmth, rest, and shelter gameplay variables with bounded decay and recoverable thresholds.",
+      "expected_primary_skill": {
+        "id": "096",
+        "slug": "survival-and-needs-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "097",
+        "020"
+      ],
+      "rationale": "The requested primary outcome is owned by 096-survival-and-needs-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-097",
+      "prompt": "Simulate regional creature populations, migration, habitats, resource cycles, and spawn handoff to active NPCs.",
+      "expected_primary_skill": {
+        "id": "097",
+        "slug": "ecosystem-and-creature-simulation"
+      },
+      "confusing_neighbor_ids": [
+        "014",
+        "021"
+      ],
+      "rationale": "The requested primary outcome is owned by 097-ecosystem-and-creature-simulation; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-098",
+      "prompt": "Review cosmetic offers and premium expansions for clear pricing, transparent entitlements, and fair core progression.",
+      "expected_primary_skill": {
+        "id": "098",
+        "slug": "game-monetization-design"
+      },
+      "confusing_neighbor_ids": [
+        "050",
+        "092"
+      ],
+      "rationale": "The requested primary outcome is owned by 098-game-monetization-design; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-099",
+      "prompt": "Design versioned schemas for item and enemy definitions, stable IDs, validation, and platform configuration overrides.",
+      "expected_primary_skill": {
+        "id": "099",
+        "slug": "game-data-and-configuration-architecture"
+      },
+      "confusing_neighbor_ids": [
+        "054",
+        "088"
+      ],
+      "rationale": "The requested primary outcome is owned by 099-game-data-and-configuration-architecture; adjacent skills may collaborate only for separately scoped deliverables."
+    },
+    {
+      "case_id": "route-100",
+      "prompt": "Recover my broken game repository safely, compare backups, restore dependencies, and plan an engine-version migration.",
+      "expected_primary_skill": {
+        "id": "100",
+        "slug": "game-project-recovery-and-migration"
+      },
+      "confusing_neighbor_ids": [
+        "082",
+        "084"
+      ],
+      "rationale": "The requested primary outcome is owned by 100-game-project-recovery-and-migration; adjacent skills may collaborate only for separately scoped deliverables."
+    }
+  ]
+}
