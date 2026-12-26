@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inventory Architecture"
+  short_description: "Design item identity, stacking, containers and equipment"
+  default_prompt: "Use $048-inventory-architecture to design or debug item definitions, inventory containers, stacking, equipment and transfer rules."
