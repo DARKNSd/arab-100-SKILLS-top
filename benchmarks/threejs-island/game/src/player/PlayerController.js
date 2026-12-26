@@ -84,7 +84,7 @@ export class PlayerController {
     const forward = (this.keys.has("KeyW") ? 1 : 0) - (this.keys.has("KeyS") ? 1 : 0) + this.mobileInput.y;
     const strafe = (this.keys.has("KeyD") ? 1 : 0) - (this.keys.has("KeyA") ? 1 : 0) + this.mobileInput.x;
     if ((this.keys.has("Space")) && this.grounded) this.jump();
-    const direction = new THREE.Vector3(strafe, 0, -forward);
+    const direction = new THREE.Vector3(strafe, 0, forward);
     if (direction.lengthSq() > 1) direction.normalize();
     const forwardVector = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
     const rightVector = new THREE.Vector3(Math.cos(this.yaw), 0, -Math.sin(this.yaw));
