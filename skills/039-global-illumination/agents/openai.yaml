@@ -1,0 +1,4 @@
+interface:
+  display_name: "Global Illumination"
+  short_description: "Design baked and real-time indirect lighting workflows"
+  default_prompt: "Use $039-global-illumination to choose, configure or validate indirect lighting, lightmaps and probes for a game scene."
