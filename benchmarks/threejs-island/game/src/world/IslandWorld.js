@@ -193,7 +193,7 @@ export class IslandWorld {
     for (const [id, type, x, z] of placements) {
       const node = makeResourceNode(id, type, x, z, this.palette);
       this.resourceNodes.push(node);
-      this.solidColliders.push({ x, z, radius: 0.82 });
+      this.solidColliders.push({ id, x, z, radius: 0.82 });
       this.scene.add(node);
     }
   }
