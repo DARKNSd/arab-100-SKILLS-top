@@ -56,7 +56,7 @@ function createScene() {
   sun.shadow.normalBias = 0.035;
   scene.add(sun);
   world = new IslandWorld(scene);
-  player = new PlayerController(scene, camera, renderer.domElement);
+  player = new PlayerController(scene, camera, renderer.domElement, world.solidColliders);
   return { scene, camera };
 }
 
