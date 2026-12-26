@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI and HUD Engineering"
+  short_description: "Build responsive game interfaces, HUDs and navigation"
+  default_prompt: "Use $047-ui-and-hud-engineering to design or debug game UI architecture, HUDs, responsive layouts and input navigation."
