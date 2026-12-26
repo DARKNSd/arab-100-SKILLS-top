@@ -73,6 +73,10 @@ Keep per-character mapping data versioned. Different meshes may need different c
 - Missing/late timing data should fall back to a neutral or simplified mouth state rather than leaving a stale pose.
 - Eye gaze needs target validation and a safe neutral direction after target loss.
 
+## Technical guidance
+
+Define one source of truth for each facial control and an explicit blend priority for speech, expression, gaze, and gameplay reactions. Validate jaw/viseme ranges, expression conflicts, and neutral recovery when dialogue or audio is interrupted.
+
 ## Engine integration
 
 - **Unity:** inspect SkinnedMeshRenderer blendshapes, Animator update mode, Timeline, and any facial animation package. Keep semantic mapping separate from mesh-specific blendshape indices.
@@ -81,7 +85,12 @@ Keep per-character mapping data versioned. Different meshes may need different c
 - **Unreal Engine:** inspect Morph Targets, Control Rig, Animation Blueprint layers, MetaHuman tooling if present, and audio/sequence timing. Separate asset-specific rig controls from semantic gameplay expressions.
 - **Three.js/web:** use morphTargetInfluences and the selected animation runtime; align updates to the audio element/Web Audio clock and keep mesh-specific index mapping in validated data.
 
-## Validation and acceptance
+## Examples
+
+- A dialogue viseme track drives mouth shapes while an expression layer adds a compatible emotion without overriding eye or jaw ownership.
+- Muting or interrupting a voice line clears speech-driven facial controls and returns them to a neutral pose.
+
+## Validation
 
 - Every semantic facial control maps to a valid rig control and neutral value.
 - Speech mouth motion remains synchronized after pause, seek, interruption, and playback-rate changes.
