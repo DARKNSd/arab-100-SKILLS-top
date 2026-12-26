@@ -31,7 +31,7 @@ Status key: **Authored · structural checks passed** = the skill file and discov
 | 023 | Boss Encounter Design | Structure multi-phase boss encounters, telegraphs, transitions, and fair challenge. | Authored · structural checks passed |
 | 024 | Navigation and Pathfinding | Build navigation data, path queries, dynamic obstacles, and route recovery. | Authored · structural checks passed |
 | 025 | Crowd Simulation | Coordinate large groups, local avoidance, density, and crowd movement. | Authored · structural checks passed |
-| 026 | Tactical Decision Systems | Make agents reason about cover-like spaces, objectives, priorities, and team tactics in game worlds. | Authored · structural checks passed |
+| 026 | Tactical Decision Systems | Coordinate fictional game agents around objectives, role assignments, and team priorities. | Authored · structural checks passed |
 | 027 | Companion and Pet AI | Build follower behavior, companion commands, and helpful autonomous actions. | Authored · structural checks passed |
 | 028 | Procedural Animation | Generate motion procedurally and blend it with authored animation. | Authored · structural checks passed |
 | 029 | Motion Matching Systems | Build animation search, pose databases, runtime matching, and transition quality checks. | Authored · structural checks passed |
