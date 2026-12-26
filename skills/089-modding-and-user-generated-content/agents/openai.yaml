@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modding and User-Generated Content"
+  short_description: "Own safe mod formats, creator submission rules, content validation, sandbox boundaries, and compatibility"
+  default_prompt: "Apply Modding and User-Generated Content to the provided game project. Inspect constraints, define the design, implement in reviewable steps, and validate acceptance criteria."
